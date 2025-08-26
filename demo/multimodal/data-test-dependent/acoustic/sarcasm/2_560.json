@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "48e63de6-9302-4784-9963-9b4510048cdd",
+        "sha256": "90a44560e93fefaff0f399c82606a7b187cf13cfeb810bfacb8ef5b7092c7793",
+        "created": "2025-08-10T16:46:02.752Z",
+        "duration": 3.817375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "so now i have to go so he'll think that i'm totally okay with seeing",
+                        "confidence": 0.99028987,
+                        "words": [
+                            {
+                                "word": "so",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.9266212
+                            },
+                            {
+                                "word": "now",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.8329199
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.04,
+                                "end": 1.12,
+                                "confidence": 0.83515906
+                            },
+                            {
+                                "word": "have",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.99745256
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9974986
+                            },
+                            {
+                                "word": "go",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.80300134
+                            },
+                            {
+                                "word": "so",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99807334
+                            },
+                            {
+                                "word": "he'll",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9962518
+                            },
+                            {
+                                "word": "think",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.99511623
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.995265
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.95726514
+                            },
+                            {
+                                "word": "totally",
+                                "start": 2.72,
+                                "end": 3.04,
+                                "confidence": 0.9974292
+                            },
+                            {
+                                "word": "okay",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.99028987
+                            },
+                            {
+                                "word": "with",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.98216885
+                            },
+                            {
+                                "word": "seeing",
+                                "start": 3.4399998,
+                                "end": 3.817375,
+                                "confidence": 0.94592685
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

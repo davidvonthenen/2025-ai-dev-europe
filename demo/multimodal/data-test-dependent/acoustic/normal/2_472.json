@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4cf51e13-30a7-4888-aa99-6026dd3de7d1",
+        "sha256": "1f2dc927e889465de5bc13f7e43e50c64a12d71376bc0bc5f58814c1ab40741f",
+        "created": "2025-08-10T16:56:38.279Z",
+        "duration": 2.2509375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i just want a million dollars",
+                        "confidence": 0.97614527,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.56709033
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.99143106
+                            },
+                            {
+                                "word": "want",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.6857783
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9674383
+                            },
+                            {
+                                "word": "million",
+                                "start": 1.04,
+                                "end": 1.4399999,
+                                "confidence": 0.997924
+                            },
+                            {
+                                "word": "dollars",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.97614527
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

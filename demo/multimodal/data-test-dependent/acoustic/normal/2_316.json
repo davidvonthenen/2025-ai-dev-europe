@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4923b5c1-e5a2-483e-bc4e-ca1d89dd71b3",
+        "sha256": "99e1bd40624aa4a9bb417bc1c1975cda7e13e04c862cbc4fa4fcc7fa1f627238",
+        "created": "2025-08-10T16:56:31.862Z",
+        "duration": 2.196,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah i'm fine",
+                        "confidence": 0.9982097,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.08,
+                                "end": 0.58,
+                                "confidence": 0.9499583
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9982097
+                            },
+                            {
+                                "word": "fine",
+                                "start": 0.88,
+                                "end": 1.38,
+                                "confidence": 0.99964684
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

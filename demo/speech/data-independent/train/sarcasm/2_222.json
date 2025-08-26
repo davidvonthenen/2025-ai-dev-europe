@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ed477876-7636-4921-944f-b957f9076b05",
+        "sha256": "bbf02640e91cc51856a35eb8e1c0443e1c4137c71854400eec3a267b50cfb133",
+        "created": "2025-08-10T16:44:09.620Z",
+        "duration": 4.0620623,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "the little man who lives in there who turns the light on and off he'll tell",
+                        "confidence": 0.99880075,
+                        "words": [
+                            {
+                                "word": "the",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9465836
+                            },
+                            {
+                                "word": "little",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9989021
+                            },
+                            {
+                                "word": "man",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.99880075
+                            },
+                            {
+                                "word": "who",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.99657923
+                            },
+                            {
+                                "word": "lives",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.9991829
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99960047
+                            },
+                            {
+                                "word": "there",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9995184
+                            },
+                            {
+                                "word": "who",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.74576247
+                            },
+                            {
+                                "word": "turns",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.9989913
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9987985
+                            },
+                            {
+                                "word": "light",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.9995247
+                            },
+                            {
+                                "word": "on",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9991485
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.9978119
+                            },
+                            {
+                                "word": "off",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.9379424
+                            },
+                            {
+                                "word": "he'll",
+                                "start": 3.52,
+                                "end": 3.76,
+                                "confidence": 0.9899518
+                            },
+                            {
+                                "word": "tell",
+                                "start": 3.76,
+                                "end": 4.0620623,
+                                "confidence": 0.8669459
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

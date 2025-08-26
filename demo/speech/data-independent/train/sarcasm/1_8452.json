@@ -1,0 +1,202 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "745f791d-e4b1-4dd6-8c55-63c1b9ce7f8f",
+        "sha256": "4023a1071d0c376ffe8ffb66b42efec89338d06cdd5b49a849ad617935b8a176",
+        "created": "2025-08-10T17:11:02.852Z",
+        "duration": 9.193375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i think i'm gonna go thank you for the burrito and the pork rinds and the twenty minute lecture on why monster trucks are better than regular trucks",
+                        "confidence": 0.9986766,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.8938461
+                            },
+                            {
+                                "word": "think",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9968876
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9979501
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.97556055
+                            },
+                            {
+                                "word": "go",
+                                "start": 1.76,
+                                "end": 2.08,
+                                "confidence": 0.99100083
+                            },
+                            {
+                                "word": "thank",
+                                "start": 2.08,
+                                "end": 2.3999999,
+                                "confidence": 0.9880023
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.3999999,
+                                "end": 2.8,
+                                "confidence": 0.99942374
+                            },
+                            {
+                                "word": "for",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.9985667
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.9996481
+                            },
+                            {
+                                "word": "burrito",
+                                "start": 3.12,
+                                "end": 3.6,
+                                "confidence": 0.999184
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.9094661
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.76,
+                                "end": 4.0,
+                                "confidence": 0.99821824
+                            },
+                            {
+                                "word": "pork",
+                                "start": 4.0,
+                                "end": 4.3199997,
+                                "confidence": 0.999602
+                            },
+                            {
+                                "word": "rinds",
+                                "start": 4.3199997,
+                                "end": 4.64,
+                                "confidence": 0.9998395
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.64,
+                                "end": 4.7999997,
+                                "confidence": 0.95838904
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.7999997,
+                                "end": 4.96,
+                                "confidence": 0.9986766
+                            },
+                            {
+                                "word": "twenty",
+                                "start": 4.96,
+                                "end": 5.2,
+                                "confidence": 0.9997656
+                            },
+                            {
+                                "word": "minute",
+                                "start": 5.2,
+                                "end": 5.44,
+                                "confidence": 0.9975146
+                            },
+                            {
+                                "word": "lecture",
+                                "start": 5.44,
+                                "end": 5.7599998,
+                                "confidence": 0.9997079
+                            },
+                            {
+                                "word": "on",
+                                "start": 5.7599998,
+                                "end": 5.92,
+                                "confidence": 0.9992873
+                            },
+                            {
+                                "word": "why",
+                                "start": 5.92,
+                                "end": 6.16,
+                                "confidence": 0.99311984
+                            },
+                            {
+                                "word": "monster",
+                                "start": 6.16,
+                                "end": 6.48,
+                                "confidence": 0.98596185
+                            },
+                            {
+                                "word": "trucks",
+                                "start": 6.48,
+                                "end": 6.72,
+                                "confidence": 0.9994548
+                            },
+                            {
+                                "word": "are",
+                                "start": 6.72,
+                                "end": 6.8799996,
+                                "confidence": 0.9995254
+                            },
+                            {
+                                "word": "better",
+                                "start": 6.8799996,
+                                "end": 7.12,
+                                "confidence": 0.9997547
+                            },
+                            {
+                                "word": "than",
+                                "start": 7.12,
+                                "end": 7.2799997,
+                                "confidence": 0.9996947
+                            },
+                            {
+                                "word": "regular",
+                                "start": 7.2799997,
+                                "end": 7.68,
+                                "confidence": 0.9995938
+                            },
+                            {
+                                "word": "trucks",
+                                "start": 7.68,
+                                "end": 8.18,
+                                "confidence": 0.99599206
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

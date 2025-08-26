@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ade2596a-eb20-4f7f-8912-27e905d64941",
+        "sha256": "51b14b07f10f2e8f6bf8604c4c80e6046303de26b7bb0d16156b7e37baaa59c6",
+        "created": "2025-08-10T17:14:52.576Z",
+        "duration": 5.3746877,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "sheldon if you were a robot and i knew and you didn't",
+                        "confidence": 0.9973103,
+                        "words": [
+                            {
+                                "word": "sheldon",
+                                "start": 0.64,
+                                "end": 1.14,
+                                "confidence": 0.96662855
+                            },
+                            {
+                                "word": "if",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9947461
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.4399999,
+                                "end": 1.52,
+                                "confidence": 0.9995766
+                            },
+                            {
+                                "word": "were",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.8528868
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.9973103
+                            },
+                            {
+                                "word": "robot",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.99962246
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.6799998,
+                                "end": 4.0,
+                                "confidence": 0.6823213
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.0,
+                                "end": 4.24,
+                                "confidence": 0.98585063
+                            },
+                            {
+                                "word": "knew",
+                                "start": 4.24,
+                                "end": 4.56,
+                                "confidence": 0.9981926
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.56,
+                                "end": 4.7999997,
+                                "confidence": 0.88629645
+                            },
+                            {
+                                "word": "you",
+                                "start": 4.7999997,
+                                "end": 4.96,
+                                "confidence": 0.9974146
+                            },
+                            {
+                                "word": "didn't",
+                                "start": 4.96,
+                                "end": 5.3746877,
+                                "confidence": 0.99808097
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

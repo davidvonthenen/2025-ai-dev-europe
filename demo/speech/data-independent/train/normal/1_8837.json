@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c004427d-3a5f-48c4-9c7e-82bbeaa26b54",
+        "sha256": "ab6aa3bbaf2930faf37c6632e2d179062671b64adf47b9270ac6430ab086d27e",
+        "created": "2025-08-10T17:16:03.830Z",
+        "duration": 6.484,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "not as relieved as i'm about to be it's a brave new world little lady",
+                        "confidence": 0.995263,
+                        "words": [
+                            {
+                                "word": "not",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.94078654
+                            },
+                            {
+                                "word": "as",
+                                "start": 0.39999998,
+                                "end": 0.59999996,
+                                "confidence": 0.99842846
+                            },
+                            {
+                                "word": "relieved",
+                                "start": 0.59999996,
+                                "end": 0.79999995,
+                                "confidence": 0.9972128
+                            },
+                            {
+                                "word": "as",
+                                "start": 0.79999995,
+                                "end": 0.99999994,
+                                "confidence": 0.99808794
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.99999994,
+                                "end": 1.1999999,
+                                "confidence": 0.9969921
+                            },
+                            {
+                                "word": "about",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.9990742
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.9987256
+                            },
+                            {
+                                "word": "be",
+                                "start": 1.5999999,
+                                "end": 2.1,
+                                "confidence": 0.9802817
+                            },
+                            {
+                                "word": "it's",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.92190224
+                            },
+                            {
+                                "word": "a",
+                                "start": 4.0,
+                                "end": 4.08,
+                                "confidence": 0.9730611
+                            },
+                            {
+                                "word": "brave",
+                                "start": 4.08,
+                                "end": 4.4,
+                                "confidence": 0.9934923
+                            },
+                            {
+                                "word": "new",
+                                "start": 4.4,
+                                "end": 4.56,
+                                "confidence": 0.9871787
+                            },
+                            {
+                                "word": "world",
+                                "start": 4.56,
+                                "end": 4.88,
+                                "confidence": 0.9041774
+                            },
+                            {
+                                "word": "little",
+                                "start": 4.88,
+                                "end": 5.04,
+                                "confidence": 0.9969715
+                            },
+                            {
+                                "word": "lady",
+                                "start": 5.04,
+                                "end": 5.54,
+                                "confidence": 0.995263
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

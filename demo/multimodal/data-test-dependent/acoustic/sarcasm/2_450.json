@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "746ccba7-3e70-4649-8615-2be3a30c59fc",
+        "sha256": "219044ac404dbe21cfe1ed364fe273a56873bb278f2a8ad4935502623f6dc8e9",
+        "created": "2025-08-10T16:48:58.096Z",
+        "duration": 3.13325,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "if only there was something in your head to control the things you say",
+                        "confidence": 0.99806994,
+                        "words": [
+                            {
+                                "word": "if",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.5184981
+                            },
+                            {
+                                "word": "only",
+                                "start": 0.32,
+                                "end": 0.56,
+                                "confidence": 0.87618846
+                            },
+                            {
+                                "word": "there",
+                                "start": 0.56,
+                                "end": 0.79999995,
+                                "confidence": 0.9708237
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.7103767
+                            },
+                            {
+                                "word": "something",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9997273
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.9990822
+                            },
+                            {
+                                "word": "your",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99981636
+                            },
+                            {
+                                "word": "head",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9996327
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99806994
+                            },
+                            {
+                                "word": "control",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.9994686
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9973079
+                            },
+                            {
+                                "word": "things",
+                                "start": 2.32,
+                                "end": 2.6399999,
+                                "confidence": 0.9991709
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.99629116
+                            },
+                            {
+                                "word": "say",
+                                "start": 2.8,
+                                "end": 3.13325,
+                                "confidence": 0.9340911
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

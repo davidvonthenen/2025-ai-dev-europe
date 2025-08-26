@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "874bab78-e4dc-480d-9cbb-0cb039896630",
+        "sha256": "7645a9ba49acf5a619554089634210b3e4264a82b2d6b0ef95412def733c58f3",
+        "created": "2025-08-10T16:43:07.611Z",
+        "duration": 3.8530624,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no blanche she's upset because they keep changing the taste of coke",
+                        "confidence": 0.99936897,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.9751055
+                            },
+                            {
+                                "word": "blanche",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9812171
+                            },
+                            {
+                                "word": "she's",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9964477
+                            },
+                            {
+                                "word": "upset",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.9998919
+                            },
+                            {
+                                "word": "because",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.98231643
+                            },
+                            {
+                                "word": "they",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.99936897
+                            },
+                            {
+                                "word": "keep",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9995555
+                            },
+                            {
+                                "word": "changing",
+                                "start": 2.1599998,
+                                "end": 2.48,
+                                "confidence": 0.9997502
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.9994603
+                            },
+                            {
+                                "word": "taste",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.99780566
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9995486
+                            },
+                            {
+                                "word": "coke",
+                                "start": 3.1999998,
+                                "end": 3.6999998,
+                                "confidence": 0.8537463
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "df575b5f-c40f-46dd-adee-8b3775124afc",
+        "sha256": "4fde3693e4d4a010ccf67d98279cece5136f1f46d1562ae80f5eb3e57940f07a",
+        "created": "2025-08-10T17:15:30.868Z",
+        "duration": 4.7986875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "go out with me on one date and i promise you you'll see",
+                        "confidence": 0.9955688,
+                        "words": [
+                            {
+                                "word": "go",
+                                "start": 1.12,
+                                "end": 1.4399999,
+                                "confidence": 0.98383844
+                            },
+                            {
+                                "word": "out",
+                                "start": 1.4399999,
+                                "end": 1.52,
+                                "confidence": 0.97799563
+                            },
+                            {
+                                "word": "with",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.9861065
+                            },
+                            {
+                                "word": "me",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9994468
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9952271
+                            },
+                            {
+                                "word": "one",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9977373
+                            },
+                            {
+                                "word": "date",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.9408933
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.99800164
+                            },
+                            {
+                                "word": "i",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.9980281
+                            },
+                            {
+                                "word": "promise",
+                                "start": 3.4399998,
+                                "end": 3.76,
+                                "confidence": 0.9990496
+                            },
+                            {
+                                "word": "you",
+                                "start": 3.76,
+                                "end": 4.0,
+                                "confidence": 0.9955688
+                            },
+                            {
+                                "word": "you'll",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.7482345
+                            },
+                            {
+                                "word": "see",
+                                "start": 4.16,
+                                "end": 4.66,
+                                "confidence": 0.99694383
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

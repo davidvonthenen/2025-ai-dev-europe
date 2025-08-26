@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "89d01745-1713-45bb-87f1-5f2fedca7bef",
+        "sha256": "8230c788ae7abc343f25431eadb4a1867b90792362dbd968105a5bf6330d874b",
+        "created": "2025-08-10T17:14:26.513Z",
+        "duration": 4.9906874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "let the dead man talk so why do you think that",
+                        "confidence": 0.99774075,
+                        "words": [
+                            {
+                                "word": "let",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.98288375
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99836284
+                            },
+                            {
+                                "word": "dead",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99774075
+                            },
+                            {
+                                "word": "man",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99057883
+                            },
+                            {
+                                "word": "talk",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.99266183
+                            },
+                            {
+                                "word": "so",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.9638976
+                            },
+                            {
+                                "word": "why",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.99415004
+                            },
+                            {
+                                "word": "do",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.9990163
+                            },
+                            {
+                                "word": "you",
+                                "start": 3.36,
+                                "end": 3.4399998,
+                                "confidence": 0.9994142
+                            },
+                            {
+                                "word": "think",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.9994999
+                            },
+                            {
+                                "word": "that",
+                                "start": 3.6,
+                                "end": 4.1,
+                                "confidence": 0.9981855
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

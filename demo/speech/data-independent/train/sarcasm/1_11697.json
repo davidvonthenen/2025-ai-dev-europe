@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "af8b19fb-3d81-4700-9235-0449aa8252ee",
+        "sha256": "0f916dab07375296a196d9e4d059f1f0836d0d7d75e67a12c13c06fdc82ff745",
+        "created": "2025-08-10T17:09:10.546Z",
+        "duration": 4.628,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "the answer's in this puzzle box let's see if you can open it",
+                        "confidence": 0.9994863,
+                        "words": [
+                            {
+                                "word": "the",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9868047
+                            },
+                            {
+                                "word": "answer's",
+                                "start": 0.71999997,
+                                "end": 1.1999999,
+                                "confidence": 0.8276521
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9993801
+                            },
+                            {
+                                "word": "this",
+                                "start": 1.4399999,
+                                "end": 1.76,
+                                "confidence": 0.9994863
+                            },
+                            {
+                                "word": "puzzle",
+                                "start": 1.76,
+                                "end": 2.1599998,
+                                "confidence": 0.9995364
+                            },
+                            {
+                                "word": "box",
+                                "start": 2.1599998,
+                                "end": 2.48,
+                                "confidence": 0.9857363
+                            },
+                            {
+                                "word": "let's",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.9995284
+                            },
+                            {
+                                "word": "see",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.99986196
+                            },
+                            {
+                                "word": "if",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.9996896
+                            },
+                            {
+                                "word": "you",
+                                "start": 3.04,
+                                "end": 3.12,
+                                "confidence": 0.99980825
+                            },
+                            {
+                                "word": "can",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.9953042
+                            },
+                            {
+                                "word": "open",
+                                "start": 3.36,
+                                "end": 3.6,
+                                "confidence": 0.9997172
+                            },
+                            {
+                                "word": "it",
+                                "start": 3.6,
+                                "end": 4.1,
+                                "confidence": 0.99829173
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

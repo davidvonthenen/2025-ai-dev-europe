@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c7e5d3b9-31b6-45b8-a8bc-e9f1d1e5a4ba",
+        "sha256": "fc7498d70fd479f3621d22f3b1fc5537c718414844095276afcba3ff7b3be2e3",
+        "created": "2025-08-10T16:57:50.995Z",
+        "duration": 3.1986876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "look i never shoulda kissed your girlfriend and i'm",
+                        "confidence": 0.9911084,
+                        "words": [
+                            {
+                                "word": "look",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.8147145
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.99837685
+                            },
+                            {
+                                "word": "never",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.99946517
+                            },
+                            {
+                                "word": "shoulda",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.68971807
+                            },
+                            {
+                                "word": "kissed",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9911084
+                            },
+                            {
+                                "word": "your",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.99840385
+                            },
+                            {
+                                "word": "girlfriend",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.94740456
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.9954863
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.9392078
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

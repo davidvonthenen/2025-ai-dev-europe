@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d971c204-ef39-4b73-befd-49bdd9a0a4f7",
+        "sha256": "14191df1a6ba8bb53ce662628b8f2a0e63ea3b59823d7dcfb391a4f828e36be9",
+        "created": "2025-08-10T16:56:01.205Z",
+        "duration": 2.4946876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and then for forgetting to invite you to it",
+                        "confidence": 0.9879199,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.71465683
+                            },
+                            {
+                                "word": "then",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.6229706
+                            },
+                            {
+                                "word": "for",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9547731
+                            },
+                            {
+                                "word": "forgetting",
+                                "start": 0.96,
+                                "end": 1.36,
+                                "confidence": 0.9846482
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9994578
+                            },
+                            {
+                                "word": "invite",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.99967337
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9991899
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9991474
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.1599998,
+                                "end": 2.4946876,
+                                "confidence": 0.9879199
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

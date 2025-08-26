@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c357a15c-8ddd-4459-a203-ce9ed01cc534",
+        "sha256": "1326ddecbdfd3b3ebc82976be0015d968e2d8a365207fc3c662cfbe729642669",
+        "created": "2025-08-10T16:51:38.563Z",
+        "duration": 1.044,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "alright i wouldn't",
+                        "confidence": 0.7357173,
+                        "words": [
+                            {
+                                "word": "alright",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.7357173
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.48,
+                                "end": 0.73,
+                                "confidence": 0.4452457
+                            },
+                            {
+                                "word": "wouldn't",
+                                "start": 0.73,
+                                "end": 1.044,
+                                "confidence": 0.78103685
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

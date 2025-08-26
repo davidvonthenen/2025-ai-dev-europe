@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7814fd9d-9498-4b31-bf75-0a07c5cfd16f",
+        "sha256": "56cbfab6f47cc3ffeb114b7fbc8fe73005e2873c1566893bce4ccb90dbc65e6d",
+        "created": "2025-08-10T17:14:07.882Z",
+        "duration": 4.116,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "think we were looking at creepy in the rear view mirror when i put up that camera",
+                        "confidence": 0.9982869,
+                        "words": [
+                            {
+                                "word": "think",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.99916005
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99604166
+                            },
+                            {
+                                "word": "were",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9958311
+                            },
+                            {
+                                "word": "looking",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.99850863
+                            },
+                            {
+                                "word": "at",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9333586
+                            },
+                            {
+                                "word": "creepy",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.987739
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.28,
+                                "end": 1.36,
+                                "confidence": 0.99861693
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.36,
+                                "end": 1.4399999,
+                                "confidence": 0.9992843
+                            },
+                            {
+                                "word": "rear",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99916065
+                            },
+                            {
+                                "word": "view",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.5367447
+                            },
+                            {
+                                "word": "mirror",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99951375
+                            },
+                            {
+                                "word": "when",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.99630165
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.24,
+                                "end": 2.32,
+                                "confidence": 0.9985008
+                            },
+                            {
+                                "word": "put",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.9993338
+                            },
+                            {
+                                "word": "up",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.9982869
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.99656266
+                            },
+                            {
+                                "word": "camera",
+                                "start": 2.72,
+                                "end": 3.22,
+                                "confidence": 0.9965769
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

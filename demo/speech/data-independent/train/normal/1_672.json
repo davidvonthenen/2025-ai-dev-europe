@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "247bbfad-5ae2-483f-b171-0d2e4f210f56",
+        "sha256": "015ad16155a8c6409a4814f972dad99ce8eeb79af3a746eb22970c4c29751d54",
+        "created": "2025-08-10T17:12:54.419Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "do you think penny will come here and take care of us",
+                        "confidence": 0.99898046,
+                        "words": [
+                            {
+                                "word": "do",
+                                "start": 0.56,
+                                "end": 0.88,
+                                "confidence": 0.9859744
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9991978
+                            },
+                            {
+                                "word": "think",
+                                "start": 0.96,
+                                "end": 1.36,
+                                "confidence": 0.99964666
+                            },
+                            {
+                                "word": "penny",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.4415318
+                            },
+                            {
+                                "word": "will",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9960347
+                            },
+                            {
+                                "word": "come",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9998209
+                            },
+                            {
+                                "word": "here",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9987281
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.99820125
+                            },
+                            {
+                                "word": "take",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99961436
+                            },
+                            {
+                                "word": "care",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9996588
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.99898046
+                            },
+                            {
+                                "word": "us",
+                                "start": 3.04,
+                                "end": 3.54,
+                                "confidence": 0.9981818
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

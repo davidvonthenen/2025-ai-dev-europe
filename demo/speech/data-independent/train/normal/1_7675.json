@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "65df232b-f739-4a26-ba3c-6ce54868fefc",
+        "sha256": "643f8df03e6c1f681067347bc7ea2f155d399d886132c9494e6e781dced99425",
+        "created": "2025-08-10T17:19:34.636Z",
+        "duration": 4.137375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "hey to this day i still can't see a box of crayons without crossing my legs",
+                        "confidence": 0.9989077,
+                        "words": [
+                            {
+                                "word": "hey",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.6080257
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9571382
+                            },
+                            {
+                                "word": "this",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.9993087
+                            },
+                            {
+                                "word": "day",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.98032796
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.99954647
+                            },
+                            {
+                                "word": "still",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.998701
+                            },
+                            {
+                                "word": "can't",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9998087
+                            },
+                            {
+                                "word": "see",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.9992094
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.68,
+                                "end": 1.76,
+                                "confidence": 0.9989077
+                            },
+                            {
+                                "word": "box",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.9978296
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.0,
+                                "end": 2.08,
+                                "confidence": 0.998575
+                            },
+                            {
+                                "word": "crayons",
+                                "start": 2.08,
+                                "end": 2.3999999,
+                                "confidence": 0.9987336
+                            },
+                            {
+                                "word": "without",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.9990884
+                            },
+                            {
+                                "word": "crossing",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.99992704
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.99960405
+                            },
+                            {
+                                "word": "legs",
+                                "start": 3.12,
+                                "end": 3.62,
+                                "confidence": 0.9951593
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

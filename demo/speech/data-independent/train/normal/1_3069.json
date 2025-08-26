@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f60f7738-5ea2-4e4c-82d2-f18870018b1e",
+        "sha256": "f3ebd27f28717ef2eddb7a7e6332ba70a227ff327d3830d6eb3c64234c3056af",
+        "created": "2025-08-10T17:14:01.673Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "seems like an awful lot of trouble to go through for intercourse",
+                        "confidence": 0.99956304,
+                        "words": [
+                            {
+                                "word": "seems",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.57110757
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.99861956
+                            },
+                            {
+                                "word": "an",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9996885
+                            },
+                            {
+                                "word": "awful",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9998779
+                            },
+                            {
+                                "word": "lot",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9976419
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.99943537
+                            },
+                            {
+                                "word": "trouble",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.9998394
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.1599998,
+                                "end": 2.24,
+                                "confidence": 0.9995189
+                            },
+                            {
+                                "word": "go",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.99956304
+                            },
+                            {
+                                "word": "through",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.99994445
+                            },
+                            {
+                                "word": "for",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9997373
+                            },
+                            {
+                                "word": "intercourse",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.99894536
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

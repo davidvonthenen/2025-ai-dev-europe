@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ec8d4c53-8783-4d5d-848f-e453ef0c9fa0",
+        "sha256": "ad29e82691a1862ccb963e341a8b4a89eb174e9e55d11c9f34d298d36e168a05",
+        "created": "2025-08-10T16:52:20.158Z",
+        "duration": 4.9444375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "hello joey's got a really bad hernia but it's nothing that a little laser eye surgery won't face",
+                        "confidence": 0.9974139,
+                        "words": [
+                            {
+                                "word": "hello",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.7028352
+                            },
+                            {
+                                "word": "joey's",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.97199684
+                            },
+                            {
+                                "word": "got",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9982917
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9943375
+                            },
+                            {
+                                "word": "really",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9992415
+                            },
+                            {
+                                "word": "bad",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9998093
+                            },
+                            {
+                                "word": "hernia",
+                                "start": 1.36,
+                                "end": 1.76,
+                                "confidence": 0.96891993
+                            },
+                            {
+                                "word": "but",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.9996457
+                            },
+                            {
+                                "word": "it's",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.99017
+                            },
+                            {
+                                "word": "nothing",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.98448193
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.95974964
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.99737513
+                            },
+                            {
+                                "word": "little",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9974139
+                            },
+                            {
+                                "word": "laser",
+                                "start": 2.8,
+                                "end": 3.12,
+                                "confidence": 0.99937326
+                            },
+                            {
+                                "word": "eye",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.9981365
+                            },
+                            {
+                                "word": "surgery",
+                                "start": 3.28,
+                                "end": 3.6799998,
+                                "confidence": 0.9998355
+                            },
+                            {
+                                "word": "won't",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.9993894
+                            },
+                            {
+                                "word": "face",
+                                "start": 3.9199998,
+                                "end": 4.42,
+                                "confidence": 0.74799055
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

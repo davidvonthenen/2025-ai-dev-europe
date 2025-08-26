@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "33a63b63-6a24-4c57-9bae-4b9676153d9a",
+        "sha256": "50f98761a46f9553c89532d54ba2be2eda63d9fdddd51512efd380fe59ca13e1",
+        "created": "2025-08-10T16:53:53.246Z",
+        "duration": 1.62,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'm so happy for them",
+                        "confidence": 0.9960483,
+                        "words": [
+                            {
+                                "word": "i'm",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.98994875
+                            },
+                            {
+                                "word": "so",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.9960483
+                            },
+                            {
+                                "word": "happy",
+                                "start": 0.79999995,
+                                "end": 1.1999999,
+                                "confidence": 0.9988134
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9983211
+                            },
+                            {
+                                "word": "them",
+                                "start": 1.36,
+                                "end": 1.62,
+                                "confidence": 0.94814885
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

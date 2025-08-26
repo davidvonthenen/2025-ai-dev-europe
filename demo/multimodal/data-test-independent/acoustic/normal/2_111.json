@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7302761a-6c0b-4291-b86d-96866d88b769",
+        "sha256": "57160b97caada5c1fb15cd7ae834221cba51fa7c47c1467f259fc6b5934518a8",
+        "created": "2025-08-10T16:57:39.995Z",
+        "duration": 1.577375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what was that",
+                        "confidence": 0.99280775,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.32,
+                                "end": 0.79999995,
+                                "confidence": 0.9836653
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.99280775
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.998268
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

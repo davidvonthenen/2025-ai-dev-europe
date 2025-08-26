@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f4d2df25-c82d-42dd-aff7-068829dceffe",
+        "sha256": "a195e7c7ef774731fec1420d82dd236936b51234e9ae542577b57b3acc4c40e3",
+        "created": "2025-08-10T17:01:43.128Z",
+        "duration": 2.324,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "hey somebody wanna hand me one of those tiles",
+                        "confidence": 0.9987533,
+                        "words": [
+                            {
+                                "word": "hey",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.97552264
+                            },
+                            {
+                                "word": "somebody",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.98903286
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9887106
+                            },
+                            {
+                                "word": "hand",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9996712
+                            },
+                            {
+                                "word": "me",
+                                "start": 1.1999999,
+                                "end": 1.2349999,
+                                "confidence": 0.9997149
+                            },
+                            {
+                                "word": "one",
+                                "start": 1.2349999,
+                                "end": 1.27,
+                                "confidence": 0.99957615
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.27,
+                                "end": 1.52,
+                                "confidence": 0.9989201
+                            },
+                            {
+                                "word": "those",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.9987533
+                            },
+                            {
+                                "word": "tiles",
+                                "start": 1.8399999,
+                                "end": 2.324,
+                                "confidence": 0.8357024
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

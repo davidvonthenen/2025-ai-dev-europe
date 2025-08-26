@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ca835ae2-3b23-47a0-a6e3-a7a3e89f6fcc",
+        "sha256": "9a6ba558a253f2eaf78c9b922eaf58e0fdab1bf8140b6731df03209d98a9617e",
+        "created": "2025-08-10T17:03:58.268Z",
+        "duration": 3.476,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "maybe it's a good thing we came here it's like a lesson in what not to do",
+                        "confidence": 0.99665725,
+                        "words": [
+                            {
+                                "word": "maybe",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.56379336
+                            },
+                            {
+                                "word": "it's",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9976025
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.99665725
+                            },
+                            {
+                                "word": "good",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99981827
+                            },
+                            {
+                                "word": "thing",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9992711
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.990776
+                            },
+                            {
+                                "word": "came",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9989208
+                            },
+                            {
+                                "word": "here",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.91393185
+                            },
+                            {
+                                "word": "it's",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.8903427
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.8876328
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9918426
+                            },
+                            {
+                                "word": "lesson",
+                                "start": 2.08,
+                                "end": 2.48,
+                                "confidence": 0.99814224
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.79930764
+                            },
+                            {
+                                "word": "what",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9996728
+                            },
+                            {
+                                "word": "not",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.99821633
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.99854493
+                            },
+                            {
+                                "word": "do",
+                                "start": 3.1999998,
+                                "end": 3.476,
+                                "confidence": 0.9931777
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

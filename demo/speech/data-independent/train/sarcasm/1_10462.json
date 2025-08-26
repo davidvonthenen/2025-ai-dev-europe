@@ -1,0 +1,166 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "aafdf7a0-ff4e-41e4-bee0-07fc32ae332e",
+        "sha256": "10d5ec45e347d38c3cd18c24ec32bfc0288bc1971f62512de70539b701d13ed1",
+        "created": "2025-08-10T17:11:34.073Z",
+        "duration": 6.633375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "know if you're really serious about that i hear there are some exciting opportunities in home care for the old and fat",
+                        "confidence": 0.99838245,
+                        "words": [
+                            {
+                                "word": "know",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.962133
+                            },
+                            {
+                                "word": "if",
+                                "start": 0.24,
+                                "end": 0.32,
+                                "confidence": 0.99399334
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9983541
+                            },
+                            {
+                                "word": "really",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9987847
+                            },
+                            {
+                                "word": "serious",
+                                "start": 0.71999997,
+                                "end": 1.12,
+                                "confidence": 0.99982834
+                            },
+                            {
+                                "word": "about",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9997311
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.98421574
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.9992373
+                            },
+                            {
+                                "word": "hear",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.99838245
+                            },
+                            {
+                                "word": "there",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9979138
+                            },
+                            {
+                                "word": "are",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99859315
+                            },
+                            {
+                                "word": "some",
+                                "start": 2.48,
+                                "end": 2.8799999,
+                                "confidence": 0.99891675
+                            },
+                            {
+                                "word": "exciting",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.99986243
+                            },
+                            {
+                                "word": "opportunities",
+                                "start": 3.52,
+                                "end": 4.02,
+                                "confidence": 0.9995629
+                            },
+                            {
+                                "word": "in",
+                                "start": 4.24,
+                                "end": 4.4,
+                                "confidence": 0.97695553
+                            },
+                            {
+                                "word": "home",
+                                "start": 4.4,
+                                "end": 4.72,
+                                "confidence": 0.9950464
+                            },
+                            {
+                                "word": "care",
+                                "start": 4.72,
+                                "end": 4.96,
+                                "confidence": 0.97264457
+                            },
+                            {
+                                "word": "for",
+                                "start": 4.96,
+                                "end": 5.12,
+                                "confidence": 0.99808216
+                            },
+                            {
+                                "word": "the",
+                                "start": 5.12,
+                                "end": 5.2799997,
+                                "confidence": 0.9995109
+                            },
+                            {
+                                "word": "old",
+                                "start": 5.2799997,
+                                "end": 5.6,
+                                "confidence": 0.99936146
+                            },
+                            {
+                                "word": "and",
+                                "start": 5.6,
+                                "end": 5.68,
+                                "confidence": 0.9840873
+                            },
+                            {
+                                "word": "fat",
+                                "start": 5.68,
+                                "end": 6.18,
+                                "confidence": 0.9885007
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

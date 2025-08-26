@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a0955e69-bf38-4060-8957-b47f56997b69",
+        "sha256": "851cc51057250c845bbc1b5bb72919e20f109283cc3b9682acf38acf978e94dc",
+        "created": "2025-08-10T16:56:17.011Z",
+        "duration": 2.004,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "not always have okay",
+                        "confidence": 0.73487574,
+                        "words": [
+                            {
+                                "word": "not",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.72993475
+                            },
+                            {
+                                "word": "always",
+                                "start": 0.24,
+                                "end": 0.74,
+                                "confidence": 0.98913133
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.8016,
+                                "end": 1.3016,
+                                "confidence": 0.4402465
+                            },
+                            {
+                                "word": "okay",
+                                "start": 1.754,
+                                "end": 2.004,
+                                "confidence": 0.9711736
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

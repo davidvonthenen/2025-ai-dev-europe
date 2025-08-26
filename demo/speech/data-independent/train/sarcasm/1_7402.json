@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "1bc5f495-3cbe-43ca-98f6-bbb1cbb44dd5",
+        "sha256": "042906bf938ba85a7325424fa5e37e962408b17309934d4f456f7bab316fa72b",
+        "created": "2025-08-10T17:10:53.498Z",
+        "duration": 3.71375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i didn't know they gave nobel prizes for making boom boom into potty",
+                        "confidence": 0.9760868,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.0,
+                                "end": 0.08,
+                                "confidence": 0.63642967
+                            },
+                            {
+                                "word": "didn't",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.9971726
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.99863654
+                            },
+                            {
+                                "word": "they",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.98192203
+                            },
+                            {
+                                "word": "gave",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9974843
+                            },
+                            {
+                                "word": "nobel",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9617226
+                            },
+                            {
+                                "word": "prizes",
+                                "start": 1.1999999,
+                                "end": 1.5999999,
+                                "confidence": 0.7603175
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9975193
+                            },
+                            {
+                                "word": "making",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.99907625
+                            },
+                            {
+                                "word": "boom",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.60264087
+                            },
+                            {
+                                "word": "boom",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.9760868
+                            },
+                            {
+                                "word": "into",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.6525635
+                            },
+                            {
+                                "word": "potty",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.91121125
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

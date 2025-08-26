@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "1a49cab9-faae-48f0-ae69-dc6d500fab48",
+        "sha256": "583e383289e105568d1234c1d0fa6eb44fc6fbf43c4ab757e0c64dc3c1fd29e6",
+        "created": "2025-08-10T17:00:52.913Z",
+        "duration": 5.780375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you lost the ring you're the worst best man ever",
+                        "confidence": 0.99301755,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.94873834
+                            },
+                            {
+                                "word": "lost",
+                                "start": 2.96,
+                                "end": 3.28,
+                                "confidence": 0.99392843
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.9988367
+                            },
+                            {
+                                "word": "ring",
+                                "start": 3.4399998,
+                                "end": 3.84,
+                                "confidence": 0.97665954
+                            },
+                            {
+                                "word": "you're",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.99301755
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.9993569
+                            },
+                            {
+                                "word": "worst",
+                                "start": 4.16,
+                                "end": 4.48,
+                                "confidence": 0.9849172
+                            },
+                            {
+                                "word": "best",
+                                "start": 4.48,
+                                "end": 4.72,
+                                "confidence": 0.6662797
+                            },
+                            {
+                                "word": "man",
+                                "start": 4.72,
+                                "end": 5.12,
+                                "confidence": 0.9984469
+                            },
+                            {
+                                "word": "ever",
+                                "start": 5.12,
+                                "end": 5.62,
+                                "confidence": 0.98507345
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

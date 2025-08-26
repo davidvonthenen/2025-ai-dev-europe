@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "934f6088-02af-45c0-bdc6-fcc45dcf0f99",
+        "sha256": "127ecbb3946eb6930ee69b434793e36bf1368aeeb54c9ae2db79ec0790db1ac9",
+        "created": "2025-08-10T17:19:45.144Z",
+        "duration": 3.113375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "not much but he seemed to be in a pretty good place",
+                        "confidence": 0.9994387,
+                        "words": [
+                            {
+                                "word": "not",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.48693374
+                            },
+                            {
+                                "word": "much",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.91417205
+                            },
+                            {
+                                "word": "but",
+                                "start": 0.96,
+                                "end": 1.36,
+                                "confidence": 0.9995377
+                            },
+                            {
+                                "word": "he",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9974419
+                            },
+                            {
+                                "word": "seemed",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.9181507
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.9997569
+                            },
+                            {
+                                "word": "be",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.99988115
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9994387
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.9991518
+                            },
+                            {
+                                "word": "pretty",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.9996045
+                            },
+                            {
+                                "word": "good",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99959904
+                            },
+                            {
+                                "word": "place",
+                                "start": 2.6399999,
+                                "end": 3.113375,
+                                "confidence": 0.9981477
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

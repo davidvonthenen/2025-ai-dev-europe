@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4baca0ac-9303-44e8-8e4f-4f1710ac1e16",
+        "sha256": "59d9224e7d463549e62b39e3b8c400aba933b487135b9be87f6c2803580d7902",
+        "created": "2025-08-10T16:45:56.366Z",
+        "duration": 3.063625,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what's doofus spelled backward",
+                        "confidence": 0.89593,
+                        "words": [
+                            {
+                                "word": "what's",
+                                "start": 1.4399999,
+                                "end": 1.8399999,
+                                "confidence": 0.96309
+                            },
+                            {
+                                "word": "doofus",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.89593
+                            },
+                            {
+                                "word": "spelled",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.6209597
+                            },
+                            {
+                                "word": "backward",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.79106975
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

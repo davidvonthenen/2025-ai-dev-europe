@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "dc69e8c8-61cc-4983-85f8-1a5981ad6b0c",
+        "sha256": "1539510c4a570abcdc1a1156ff90f204520027339f984c102eec60b328db5706",
+        "created": "2025-08-10T17:20:44.125Z",
+        "duration": 2.6226876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "alright alright he can buy his own desk and",
+                        "confidence": 0.9909458,
+                        "words": [
+                            {
+                                "word": "alright",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.89816225
+                            },
+                            {
+                                "word": "alright",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.9816022
+                            },
+                            {
+                                "word": "he",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.9909458
+                            },
+                            {
+                                "word": "can",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9977877
+                            },
+                            {
+                                "word": "buy",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99596894
+                            },
+                            {
+                                "word": "his",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9973737
+                            },
+                            {
+                                "word": "own",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9968714
+                            },
+                            {
+                                "word": "desk",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9382776
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.24,
+                                "end": 2.6226876,
+                                "confidence": 0.9322161
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

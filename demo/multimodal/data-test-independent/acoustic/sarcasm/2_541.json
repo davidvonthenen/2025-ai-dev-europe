@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "addf8f5f-8dea-494c-b81d-c6504f27d952",
+        "sha256": "79e01745427be5288789a5f9ae1e679fc871c8bfd02b83ad3b0b26606804a5eb",
+        "created": "2025-08-10T16:52:37.075Z",
+        "duration": 4.7354374,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh yeah right what would my opening line be excuse me",
+                        "confidence": 0.9905199,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.919294
+                            },
+                            {
+                                "word": "yeah",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.8055079
+                            },
+                            {
+                                "word": "right",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.991514
+                            },
+                            {
+                                "word": "what",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.8249685
+                            },
+                            {
+                                "word": "would",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99884063
+                            },
+                            {
+                                "word": "my",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9984232
+                            },
+                            {
+                                "word": "opening",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9865589
+                            },
+                            {
+                                "word": "line",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9980849
+                            },
+                            {
+                                "word": "be",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.9905199
+                            },
+                            {
+                                "word": "excuse",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.9941188
+                            },
+                            {
+                                "word": "me",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.92509365
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

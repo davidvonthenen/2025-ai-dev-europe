@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "36a3f9e9-16ec-4b3f-a0b6-7d59037ce9c2",
+        "sha256": "91fe837a7bd04ce6f3c038e5e570ec87a82aa13652f16bfbdb74784af2fdae36",
+        "created": "2025-08-10T17:11:39.072Z",
+        "duration": 3.8386874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "boy when you met bernadette the field of robotics really took a hit",
+                        "confidence": 0.99666566,
+                        "words": [
+                            {
+                                "word": "boy",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9404307
+                            },
+                            {
+                                "word": "when",
+                                "start": 0.48,
+                                "end": 0.59999996,
+                                "confidence": 0.9962889
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.59999996,
+                                "end": 0.71999997,
+                                "confidence": 0.99883014
+                            },
+                            {
+                                "word": "met",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9755445
+                            },
+                            {
+                                "word": "bernadette",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.99299455
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.9964233
+                            },
+                            {
+                                "word": "field",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.99346393
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.9984725
+                            },
+                            {
+                                "word": "robotics",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.99981457
+                            },
+                            {
+                                "word": "really",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.9989002
+                            },
+                            {
+                                "word": "took",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9998184
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.8799999,
+                                "end": 2.96,
+                                "confidence": 0.99666566
+                            },
+                            {
+                                "word": "hit",
+                                "start": 2.96,
+                                "end": 3.46,
+                                "confidence": 0.9980743
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

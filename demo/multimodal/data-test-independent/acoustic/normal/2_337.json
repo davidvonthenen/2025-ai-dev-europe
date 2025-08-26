@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d05ee1de-b576-4726-aa7d-7288180dad5d",
+        "sha256": "f8c84658714a7ebcad04cc14f9a4fe0f37f44eef91703d9f5f9816d5c08a4c11",
+        "created": "2025-08-10T16:58:06.940Z",
+        "duration": 2.8146875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "so i need that broiling pan that joy brought the other day",
+                        "confidence": 0.9890971,
+                        "words": [
+                            {
+                                "word": "so",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.46606714
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9563039
+                            },
+                            {
+                                "word": "need",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99534154
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9991898
+                            },
+                            {
+                                "word": "broiling",
+                                "start": 0.71999997,
+                                "end": 1.1999999,
+                                "confidence": 0.9964028
+                            },
+                            {
+                                "word": "pan",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9952756
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.5224865
+                            },
+                            {
+                                "word": "joy",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.5131116
+                            },
+                            {
+                                "word": "brought",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.2584932
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9890971
+                            },
+                            {
+                                "word": "other",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9996629
+                            },
+                            {
+                                "word": "day",
+                                "start": 2.32,
+                                "end": 2.8146875,
+                                "confidence": 0.8952763
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

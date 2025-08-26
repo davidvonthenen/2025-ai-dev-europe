@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "583718c9-f6d6-42ac-b93c-59be1ceae207",
+        "sha256": "6d945410e76582cfc7c6cf3858e1024e976315aceb20ff1fd49430017d3a5acb",
+        "created": "2025-08-10T16:54:30.236Z",
+        "duration": 2.452,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "it's not funny",
+                        "confidence": 0.99102104,
+                        "words": [
+                            {
+                                "word": "it's",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.99102104
+                            },
+                            {
+                                "word": "not",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9988325
+                            },
+                            {
+                                "word": "funny",
+                                "start": 0.79999995,
+                                "end": 1.3,
+                                "confidence": 0.988879
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

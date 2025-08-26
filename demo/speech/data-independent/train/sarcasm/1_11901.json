@@ -1,0 +1,304 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "9dfca17d-609a-4e09-a8f4-03fa7d885441",
+        "sha256": "696e5194e5aea23cc5dd09c21d284bc634208df0b55b89f4708e61fa5a6bfa86",
+        "created": "2025-08-10T17:07:38.824Z",
+        "duration": 14.974688,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "good for you leonard that's a lovely little notion kind of like i wish i could talk to my uncle in chicago yeah now stand back while i invent the telephone hello oh hold on leonard it's your uncle he says you just got burned",
+                        "confidence": 0.99630004,
+                        "words": [
+                            {
+                                "word": "good",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.7638315
+                            },
+                            {
+                                "word": "for",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9994937
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.95415395
+                            },
+                            {
+                                "word": "leonard",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9020567
+                            },
+                            {
+                                "word": "that's",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9983306
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.998374
+                            },
+                            {
+                                "word": "lovely",
+                                "start": 1.52,
+                                "end": 2.0,
+                                "confidence": 0.99967337
+                            },
+                            {
+                                "word": "little",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9892089
+                            },
+                            {
+                                "word": "notion",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.8913757
+                            },
+                            {
+                                "word": "kind",
+                                "start": 3.12,
+                                "end": 3.4399998,
+                                "confidence": 0.9828462
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.4399998,
+                                "end": 3.52,
+                                "confidence": 0.9996344
+                            },
+                            {
+                                "word": "like",
+                                "start": 3.52,
+                                "end": 4.02,
+                                "confidence": 0.8686627
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.08,
+                                "end": 4.3199997,
+                                "confidence": 0.9984775
+                            },
+                            {
+                                "word": "wish",
+                                "start": 4.3199997,
+                                "end": 4.64,
+                                "confidence": 0.9994537
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.64,
+                                "end": 4.7999997,
+                                "confidence": 0.99878985
+                            },
+                            {
+                                "word": "could",
+                                "start": 4.7999997,
+                                "end": 4.96,
+                                "confidence": 0.99630004
+                            },
+                            {
+                                "word": "talk",
+                                "start": 4.96,
+                                "end": 5.2,
+                                "confidence": 0.999666
+                            },
+                            {
+                                "word": "to",
+                                "start": 5.2,
+                                "end": 5.2799997,
+                                "confidence": 0.9992699
+                            },
+                            {
+                                "word": "my",
+                                "start": 5.2799997,
+                                "end": 5.52,
+                                "confidence": 0.9998337
+                            },
+                            {
+                                "word": "uncle",
+                                "start": 5.52,
+                                "end": 5.8399997,
+                                "confidence": 0.9947785
+                            },
+                            {
+                                "word": "in",
+                                "start": 5.8399997,
+                                "end": 6.08,
+                                "confidence": 0.9994929
+                            },
+                            {
+                                "word": "chicago",
+                                "start": 6.08,
+                                "end": 6.58,
+                                "confidence": 0.9883361
+                            },
+                            {
+                                "word": "yeah",
+                                "start": 6.72,
+                                "end": 7.04,
+                                "confidence": 0.7705784
+                            },
+                            {
+                                "word": "now",
+                                "start": 7.04,
+                                "end": 7.2799997,
+                                "confidence": 0.97851175
+                            },
+                            {
+                                "word": "stand",
+                                "start": 7.2799997,
+                                "end": 7.52,
+                                "confidence": 0.98264956
+                            },
+                            {
+                                "word": "back",
+                                "start": 7.52,
+                                "end": 7.9199996,
+                                "confidence": 0.99971086
+                            },
+                            {
+                                "word": "while",
+                                "start": 7.9199996,
+                                "end": 8.16,
+                                "confidence": 0.9271713
+                            },
+                            {
+                                "word": "i",
+                                "start": 8.16,
+                                "end": 8.32,
+                                "confidence": 0.99948114
+                            },
+                            {
+                                "word": "invent",
+                                "start": 8.32,
+                                "end": 8.639999,
+                                "confidence": 0.99835724
+                            },
+                            {
+                                "word": "the",
+                                "start": 8.639999,
+                                "end": 8.8,
+                                "confidence": 0.99608225
+                            },
+                            {
+                                "word": "telephone",
+                                "start": 8.8,
+                                "end": 9.3,
+                                "confidence": 0.99361694
+                            },
+                            {
+                                "word": "hello",
+                                "start": 10.0,
+                                "end": 10.5,
+                                "confidence": 0.87503517
+                            },
+                            {
+                                "word": "oh",
+                                "start": 10.719999,
+                                "end": 11.04,
+                                "confidence": 0.9654896
+                            },
+                            {
+                                "word": "hold",
+                                "start": 11.04,
+                                "end": 11.28,
+                                "confidence": 0.998844
+                            },
+                            {
+                                "word": "on",
+                                "start": 11.28,
+                                "end": 11.679999,
+                                "confidence": 0.78991795
+                            },
+                            {
+                                "word": "leonard",
+                                "start": 11.679999,
+                                "end": 12.0,
+                                "confidence": 0.9860916
+                            },
+                            {
+                                "word": "it's",
+                                "start": 12.0,
+                                "end": 12.24,
+                                "confidence": 0.99593747
+                            },
+                            {
+                                "word": "your",
+                                "start": 12.24,
+                                "end": 12.4,
+                                "confidence": 0.9985012
+                            },
+                            {
+                                "word": "uncle",
+                                "start": 12.4,
+                                "end": 12.88,
+                                "confidence": 0.9856384
+                            },
+                            {
+                                "word": "he",
+                                "start": 12.88,
+                                "end": 13.04,
+                                "confidence": 0.9987947
+                            },
+                            {
+                                "word": "says",
+                                "start": 13.04,
+                                "end": 13.2,
+                                "confidence": 0.99719197
+                            },
+                            {
+                                "word": "you",
+                                "start": 13.2,
+                                "end": 13.44,
+                                "confidence": 0.9725605
+                            },
+                            {
+                                "word": "just",
+                                "start": 13.44,
+                                "end": 13.599999,
+                                "confidence": 0.9992312
+                            },
+                            {
+                                "word": "got",
+                                "start": 13.599999,
+                                "end": 13.84,
+                                "confidence": 0.99928576
+                            },
+                            {
+                                "word": "burned",
+                                "start": 13.84,
+                                "end": 14.34,
+                                "confidence": 0.99772525
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

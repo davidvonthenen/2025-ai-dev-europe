@@ -1,0 +1,154 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "3472ebde-f7e0-4099-bb08-d2500e9af118",
+        "sha256": "aff00584e2d953475fe63520484cbff99d7f1ebf444e7326857911fe000a151b",
+        "created": "2025-08-10T17:03:54.543Z",
+        "duration": 4.436,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you mean for a person whose neck massages feel like an eagle is trying to carry you to its nest",
+                        "confidence": 0.9929348,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.57175666
+                            },
+                            {
+                                "word": "mean",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9923942
+                            },
+                            {
+                                "word": "for",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9233753
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.99769104
+                            },
+                            {
+                                "word": "person",
+                                "start": 0.56,
+                                "end": 0.88,
+                                "confidence": 0.9994837
+                            },
+                            {
+                                "word": "whose",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.94273007
+                            },
+                            {
+                                "word": "neck",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.999175
+                            },
+                            {
+                                "word": "massages",
+                                "start": 1.4399999,
+                                "end": 1.92,
+                                "confidence": 0.9929348
+                            },
+                            {
+                                "word": "feel",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9901664
+                            },
+                            {
+                                "word": "like",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.9968354
+                            },
+                            {
+                                "word": "an",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.9991184
+                            },
+                            {
+                                "word": "eagle",
+                                "start": 2.48,
+                                "end": 2.8,
+                                "confidence": 0.9868656
+                            },
+                            {
+                                "word": "is",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.96386844
+                            },
+                            {
+                                "word": "trying",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.99875474
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.1999998,
+                                "end": 3.28,
+                                "confidence": 0.9990018
+                            },
+                            {
+                                "word": "carry",
+                                "start": 3.28,
+                                "end": 3.6,
+                                "confidence": 0.9586804
+                            },
+                            {
+                                "word": "you",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.99837804
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.76,
+                                "end": 3.84,
+                                "confidence": 0.99853504
+                            },
+                            {
+                                "word": "its",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.98372364
+                            },
+                            {
+                                "word": "nest",
+                                "start": 4.08,
+                                "end": 4.436,
+                                "confidence": 0.98360395
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

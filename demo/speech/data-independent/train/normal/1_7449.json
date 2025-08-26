@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "356b46f2-2b4d-488c-ad06-ee0bf5445da7",
+        "sha256": "dca90f1df31c494e26804ca36e28581b95e3ca58bc466ee865b7ee0afc6793db",
+        "created": "2025-08-10T17:18:50.317Z",
+        "duration": 4.3175,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay the nasa website says howard's final descent has begun",
+                        "confidence": 0.9923979,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.39999998,
+                                "end": 0.9,
+                                "confidence": 0.9923979
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.98166704
+                            },
+                            {
+                                "word": "nasa",
+                                "start": 1.1999999,
+                                "end": 1.5999999,
+                                "confidence": 0.9848695
+                            },
+                            {
+                                "word": "website",
+                                "start": 1.5999999,
+                                "end": 2.08,
+                                "confidence": 0.9977685
+                            },
+                            {
+                                "word": "says",
+                                "start": 2.08,
+                                "end": 2.48,
+                                "confidence": 0.9984837
+                            },
+                            {
+                                "word": "howard's",
+                                "start": 2.48,
+                                "end": 2.96,
+                                "confidence": 0.944201
+                            },
+                            {
+                                "word": "final",
+                                "start": 2.96,
+                                "end": 3.28,
+                                "confidence": 0.9987255
+                            },
+                            {
+                                "word": "descent",
+                                "start": 3.28,
+                                "end": 3.6799998,
+                                "confidence": 0.93669766
+                            },
+                            {
+                                "word": "has",
+                                "start": 3.6799998,
+                                "end": 4.0,
+                                "confidence": 0.9970599
+                            },
+                            {
+                                "word": "begun",
+                                "start": 4.0,
+                                "end": 4.3175,
+                                "confidence": 0.95681274
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

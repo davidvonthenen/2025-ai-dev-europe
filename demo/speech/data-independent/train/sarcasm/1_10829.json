@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "6626917c-a75e-48af-aeba-9cbc553b3658",
+        "sha256": "d03ef2f01055d9ca1c04b76ef2e170c6e7e345b32d91f324c6df173631106236",
+        "created": "2025-08-10T17:04:17.880Z",
+        "duration": 9.684,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "right sai that oxford study was right one friend down i wonder who you're going to lose next",
+                        "confidence": 0.9963304,
+                        "words": [
+                            {
+                                "word": "right",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.6350018
+                            },
+                            {
+                                "word": "sai",
+                                "start": 0.32,
+                                "end": 0.71999997,
+                                "confidence": 0.40163025
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.99716043
+                            },
+                            {
+                                "word": "oxford",
+                                "start": 1.04,
+                                "end": 1.52,
+                                "confidence": 0.9873953
+                            },
+                            {
+                                "word": "study",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.9918743
+                            },
+                            {
+                                "word": "was",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9993813
+                            },
+                            {
+                                "word": "right",
+                                "start": 2.08,
+                                "end": 2.3999999,
+                                "confidence": 0.8444506
+                            },
+                            {
+                                "word": "one",
+                                "start": 2.3999999,
+                                "end": 2.72,
+                                "confidence": 0.9979869
+                            },
+                            {
+                                "word": "friend",
+                                "start": 2.72,
+                                "end": 3.04,
+                                "confidence": 0.99368674
+                            },
+                            {
+                                "word": "down",
+                                "start": 3.04,
+                                "end": 3.54,
+                                "confidence": 0.9963304
+                            },
+                            {
+                                "word": "i",
+                                "start": 6.24,
+                                "end": 6.48,
+                                "confidence": 0.9702753
+                            },
+                            {
+                                "word": "wonder",
+                                "start": 6.48,
+                                "end": 6.7999997,
+                                "confidence": 0.99951446
+                            },
+                            {
+                                "word": "who",
+                                "start": 6.7999997,
+                                "end": 6.96,
+                                "confidence": 0.99929106
+                            },
+                            {
+                                "word": "you're",
+                                "start": 6.96,
+                                "end": 7.12,
+                                "confidence": 0.9953451
+                            },
+                            {
+                                "word": "going",
+                                "start": 7.12,
+                                "end": 7.3599997,
+                                "confidence": 0.99866843
+                            },
+                            {
+                                "word": "to",
+                                "start": 7.3599997,
+                                "end": 7.52,
+                                "confidence": 0.9987103
+                            },
+                            {
+                                "word": "lose",
+                                "start": 7.52,
+                                "end": 7.8399997,
+                                "confidence": 0.9984195
+                            },
+                            {
+                                "word": "next",
+                                "start": 7.8399997,
+                                "end": 8.34,
+                                "confidence": 0.9558244
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

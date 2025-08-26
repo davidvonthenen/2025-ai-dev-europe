@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2725659b-a214-4d48-a4c6-6252076e55f5",
+        "sha256": "5df2ad5b6d44c531d398f30c1d9f07fd7ecbd9d18013a1ab22826d4f3903d964",
+        "created": "2025-08-10T17:01:29.707Z",
+        "duration": 1.9826875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i like it here you go",
+                        "confidence": 0.9629899,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.70701754
+                            },
+                            {
+                                "word": "like",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9629899
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.7869349
+                            },
+                            {
+                                "word": "here",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.40502182
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9678087
+                            },
+                            {
+                                "word": "go",
+                                "start": 1.68,
+                                "end": 1.9826875,
+                                "confidence": 0.98670787
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

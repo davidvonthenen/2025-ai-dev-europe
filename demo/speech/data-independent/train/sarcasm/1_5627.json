@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2c0e469d-3815-4fa2-a354-17d41407cfcb",
+        "sha256": "730f9a0857cb33e773e7a22709fd2aff85f0179538e2b88b9605ecae356a63b0",
+        "created": "2025-08-10T17:04:00.938Z",
+        "duration": 2.9,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh yeah that can only be good for you",
+                        "confidence": 0.9991997,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.8444161
+                            },
+                            {
+                                "word": "yeah",
+                                "start": 0.24,
+                                "end": 0.64444447,
+                                "confidence": 0.9937316
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.64444447,
+                                "end": 0.96,
+                                "confidence": 0.9183913
+                            },
+                            {
+                                "word": "can",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.99889636
+                            },
+                            {
+                                "word": "only",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9992041
+                            },
+                            {
+                                "word": "be",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9997048
+                            },
+                            {
+                                "word": "good",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.99989116
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.9998154
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.9991997
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

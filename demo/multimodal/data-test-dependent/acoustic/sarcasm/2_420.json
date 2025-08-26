@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "00734d1f-8ee0-4964-8571-ceb506cef1b9",
+        "sha256": "7f6937549a7957773d2f2735dc6cd1f1414e6a5ac8bc082456385d02319e7973",
+        "created": "2025-08-10T16:53:10.213Z",
+        "duration": 2.5063126,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no you're not chandler we still love you chandler",
+                        "confidence": 0.99660724,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.5731519
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99392986
+                            },
+                            {
+                                "word": "not",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.8224756
+                            },
+                            {
+                                "word": "chandler",
+                                "start": 0.96,
+                                "end": 1.36,
+                                "confidence": 0.9880378
+                            },
+                            {
+                                "word": "we",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99907196
+                            },
+                            {
+                                "word": "still",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.99942183
+                            },
+                            {
+                                "word": "love",
+                                "start": 1.68,
+                                "end": 1.76,
+                                "confidence": 0.99967396
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.99660724
+                            },
+                            {
+                                "word": "chandler",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.99679667
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

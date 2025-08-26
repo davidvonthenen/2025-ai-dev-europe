@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4f37e617-e0ba-449e-a67d-6019340ba933",
+        "sha256": "b3675e04e0b44e29a6f71d766bd15b15d3701491495cf1626c01d9fc1cba151c",
+        "created": "2025-08-10T16:56:09.823Z",
+        "duration": 2.4946876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "didn't know you and carol were getting divorced i'm sorry",
+                        "confidence": 0.99482507,
+                        "words": [
+                            {
+                                "word": "didn't",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.99732685
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.99913424
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9939686
+                            },
+                            {
+                                "word": "and",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.99811757
+                            },
+                            {
+                                "word": "carol",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.5345558
+                            },
+                            {
+                                "word": "were",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9470358
+                            },
+                            {
+                                "word": "getting",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.99869007
+                            },
+                            {
+                                "word": "divorced",
+                                "start": 1.28,
+                                "end": 1.5999999,
+                                "confidence": 0.72762394
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.98555064
+                            },
+                            {
+                                "word": "sorry",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.99482507
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

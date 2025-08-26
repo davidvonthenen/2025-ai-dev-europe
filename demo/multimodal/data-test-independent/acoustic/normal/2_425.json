@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "13269a30-605a-4443-8644-27bd70196785",
+        "sha256": "13299062123c154fcaba6284631cd51379d3fe9ee7d3a6faa8172789d16ef15e",
+        "created": "2025-08-10T17:00:42.190Z",
+        "duration": 2.793375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and did he i'm a lady monica kiss and tails",
+                        "confidence": 0.8605352,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.9771185
+                            },
+                            {
+                                "word": "did",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.44968948
+                            },
+                            {
+                                "word": "he",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9763187
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99681187
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9598155
+                            },
+                            {
+                                "word": "lady",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.7521601
+                            },
+                            {
+                                "word": "monica",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.81579477
+                            },
+                            {
+                                "word": "kiss",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.62425065
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.8605352
+                            },
+                            {
+                                "word": "tails",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.6783875
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "0f65cafd-92c9-4e94-a6ba-4438f403d626",
+        "sha256": "c61f649d5b3bedbdec32ea3caf282694649d849392655d9c51a934baf66a7da9",
+        "created": "2025-08-10T16:59:54.887Z",
+        "duration": 2.409375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay now how much have you won so far",
+                        "confidence": 0.99794286,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.68493605
+                            },
+                            {
+                                "word": "now",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.84869313
+                            },
+                            {
+                                "word": "how",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99794286
+                            },
+                            {
+                                "word": "much",
+                                "start": 0.48,
+                                "end": 0.5,
+                                "confidence": 0.9991375
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.5,
+                                "end": 0.52,
+                                "confidence": 0.99676573
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.52,
+                                "end": 0.54,
+                                "confidence": 0.99862635
+                            },
+                            {
+                                "word": "won",
+                                "start": 0.54,
+                                "end": 0.56,
+                                "confidence": 0.997951
+                            },
+                            {
+                                "word": "so",
+                                "start": 0.56,
+                                "end": 1.06,
+                                "confidence": 0.9902982
+                            },
+                            {
+                                "word": "far",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.9989232
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7738b23e-f059-44db-82aa-fe50b257a125",
+        "sha256": "88102b1857404a940fb7d59fb7e7ba99601b914f080854fc716189854e0c2d3c",
+        "created": "2025-08-10T16:45:55.781Z",
+        "duration": 2.274125,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "show them your slides of hawaii",
+                        "confidence": 0.99840003,
+                        "words": [
+                            {
+                                "word": "show",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.5440077
+                            },
+                            {
+                                "word": "them",
+                                "start": 0.39999998,
+                                "end": 0.56,
+                                "confidence": 0.99930155
+                            },
+                            {
+                                "word": "your",
+                                "start": 0.56,
+                                "end": 0.79999995,
+                                "confidence": 0.99840003
+                            },
+                            {
+                                "word": "slides",
+                                "start": 0.79999995,
+                                "end": 1.1999999,
+                                "confidence": 0.998801
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.998338
+                            },
+                            {
+                                "word": "hawaii",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.9892348
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

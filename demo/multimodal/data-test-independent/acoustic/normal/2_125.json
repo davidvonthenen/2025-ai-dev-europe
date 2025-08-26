@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "50e762d8-12a7-48a9-8350-b881ed76c7a6",
+        "sha256": "70c5ddbfc72c4b63196bfec001347abb08c4d6b3348d3bc6311c2b1bd3abac1b",
+        "created": "2025-08-10T16:59:10.292Z",
+        "duration": 3.9026875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i mean if you had initiated it i know i wouldn't have",
+                        "confidence": 0.9873549,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.99131763
+                            },
+                            {
+                                "word": "mean",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9873549
+                            },
+                            {
+                                "word": "if",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99630594
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.99969244
+                            },
+                            {
+                                "word": "had",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.6468035
+                            },
+                            {
+                                "word": "initiated",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.9983701
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.99333245
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9809255
+                            },
+                            {
+                                "word": "know",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9899092
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.98556364
+                            },
+                            {
+                                "word": "wouldn't",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.96271193
+                            },
+                            {
+                                "word": "have",
+                                "start": 3.28,
+                                "end": 3.78,
+                                "confidence": 0.8320414
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

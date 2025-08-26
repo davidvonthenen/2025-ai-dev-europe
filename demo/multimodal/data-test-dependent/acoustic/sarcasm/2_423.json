@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8df073c1-21f0-4af5-b8aa-5fb13c00b003",
+        "sha256": "5ec689ade2fb8c788d9c99e6436ef8da17ab0c2e102e63e68e529e9c55e8efd5",
+        "created": "2025-08-10T16:53:29.852Z",
+        "duration": 2.452,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "like i have nothing better to do",
+                        "confidence": 0.99812645,
+                        "words": [
+                            {
+                                "word": "like",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.8879747
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9996425
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9993228
+                            },
+                            {
+                                "word": "nothing",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99961734
+                            },
+                            {
+                                "word": "better",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.99812645
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.99756587
+                            },
+                            {
+                                "word": "do",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.9961313
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

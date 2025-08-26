@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "400672a4-03ed-48af-b5fe-bddc160f4f8a",
+        "sha256": "f967976ce3b6861c185262d16888f091b10738c75ca68815379dcc0bfc65061e",
+        "created": "2025-08-10T17:01:18.431Z",
+        "duration": 7.529375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "take your shirt off and let's see what we're dealing with here what are you doing",
+                        "confidence": 0.99512917,
+                        "words": [
+                            {
+                                "word": "take",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.6456696
+                            },
+                            {
+                                "word": "your",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9497845
+                            },
+                            {
+                                "word": "shirt",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99842983
+                            },
+                            {
+                                "word": "off",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99952185
+                            },
+                            {
+                                "word": "and",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.7820762
+                            },
+                            {
+                                "word": "let's",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.99448234
+                            },
+                            {
+                                "word": "see",
+                                "start": 1.12,
+                                "end": 1.1999999,
+                                "confidence": 0.9996352
+                            },
+                            {
+                                "word": "what",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99844295
+                            },
+                            {
+                                "word": "we're",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.96196795
+                            },
+                            {
+                                "word": "dealing",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.99955565
+                            },
+                            {
+                                "word": "with",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.99843234
+                            },
+                            {
+                                "word": "here",
+                                "start": 2.1599998,
+                                "end": 2.6599998,
+                                "confidence": 0.9880799
+                            },
+                            {
+                                "word": "what",
+                                "start": 5.8399997,
+                                "end": 6.08,
+                                "confidence": 0.9745914
+                            },
+                            {
+                                "word": "are",
+                                "start": 6.08,
+                                "end": 6.16,
+                                "confidence": 0.9898443
+                            },
+                            {
+                                "word": "you",
+                                "start": 6.16,
+                                "end": 6.3199997,
+                                "confidence": 0.9988732
+                            },
+                            {
+                                "word": "doing",
+                                "start": 6.3199997,
+                                "end": 6.8199997,
+                                "confidence": 0.99512917
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

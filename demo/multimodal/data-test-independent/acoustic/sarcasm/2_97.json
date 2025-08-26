@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "992e5f59-53bc-4836-b900-5a79218a007c",
+        "sha256": "bfd2ab5a70fce5e5c140289ffb8099784e09f06dcce9b4a9f9ec52e2ba84d92f",
+        "created": "2025-08-10T16:45:04.631Z",
+        "duration": 1.641375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "be nice to have a little guarantee though",
+                        "confidence": 0.97359383,
+                        "words": [
+                            {
+                                "word": "be",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.3226406
+                            },
+                            {
+                                "word": "nice",
+                                "start": 0.24,
+                                "end": 0.35999998,
+                                "confidence": 0.9963104
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.35999998,
+                                "end": 0.48,
+                                "confidence": 0.93972546
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.99326867
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.56,
+                                "end": 0.64,
+                                "confidence": 0.95562553
+                            },
+                            {
+                                "word": "little",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.97359383
+                            },
+                            {
+                                "word": "guarantee",
+                                "start": 0.88,
+                                "end": 1.36,
+                                "confidence": 0.8227319
+                            },
+                            {
+                                "word": "though",
+                                "start": 1.36,
+                                "end": 1.641375,
+                                "confidence": 0.9950423
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,214 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "de3eb364-f654-4f12-b471-1aada8c7229d",
+        "sha256": "b1f082aade6585f7514242795282bbfba30ace367c2b08cef58b5409ea9ed317",
+        "created": "2025-08-10T17:08:10.421Z",
+        "duration": 11.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "in nineteen seventeen when albert einstein established the theoretic foundation for the laser in his paper sir quontantheri der strahlung his fondest hope was that the resultant device be bitching",
+                        "confidence": 0.9944219,
+                        "words": [
+                            {
+                                "word": "in",
+                                "start": 0.32,
+                                "end": 0.64,
+                                "confidence": 0.91538316
+                            },
+                            {
+                                "word": "nineteen",
+                                "start": 0.64,
+                                "end": 1.14,
+                                "confidence": 0.996506
+                            },
+                            {
+                                "word": "seventeen",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.86752367
+                            },
+                            {
+                                "word": "when",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.99740404
+                            },
+                            {
+                                "word": "albert",
+                                "start": 2.32,
+                                "end": 2.72,
+                                "confidence": 0.9974988
+                            },
+                            {
+                                "word": "einstein",
+                                "start": 2.72,
+                                "end": 3.22,
+                                "confidence": 0.9965888
+                            },
+                            {
+                                "word": "established",
+                                "start": 3.28,
+                                "end": 3.6799998,
+                                "confidence": 0.98820055
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.8372166
+                            },
+                            {
+                                "word": "theoretic",
+                                "start": 3.9199998,
+                                "end": 4.3199997,
+                                "confidence": 0.9743142
+                            },
+                            {
+                                "word": "foundation",
+                                "start": 4.3199997,
+                                "end": 4.7999997,
+                                "confidence": 0.99329996
+                            },
+                            {
+                                "word": "for",
+                                "start": 4.7999997,
+                                "end": 4.96,
+                                "confidence": 0.9979195
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.96,
+                                "end": 5.12,
+                                "confidence": 0.9982004
+                            },
+                            {
+                                "word": "laser",
+                                "start": 5.12,
+                                "end": 5.6,
+                                "confidence": 0.9944219
+                            },
+                            {
+                                "word": "in",
+                                "start": 5.6,
+                                "end": 5.7599998,
+                                "confidence": 0.8781093
+                            },
+                            {
+                                "word": "his",
+                                "start": 5.7599998,
+                                "end": 6.0,
+                                "confidence": 0.99796706
+                            },
+                            {
+                                "word": "paper",
+                                "start": 6.0,
+                                "end": 6.24,
+                                "confidence": 0.7533405
+                            },
+                            {
+                                "word": "sir",
+                                "start": 6.24,
+                                "end": 6.48,
+                                "confidence": 0.64878225
+                            },
+                            {
+                                "word": "quontantheri",
+                                "start": 6.48,
+                                "end": 6.98,
+                                "confidence": 0.49173126
+                            },
+                            {
+                                "word": "der",
+                                "start": 7.2,
+                                "end": 7.44,
+                                "confidence": 0.53155047
+                            },
+                            {
+                                "word": "strahlung",
+                                "start": 7.44,
+                                "end": 7.94,
+                                "confidence": 0.83842295
+                            },
+                            {
+                                "word": "his",
+                                "start": 8.16,
+                                "end": 8.48,
+                                "confidence": 0.995116
+                            },
+                            {
+                                "word": "fondest",
+                                "start": 8.48,
+                                "end": 8.98,
+                                "confidence": 0.9997762
+                            },
+                            {
+                                "word": "hope",
+                                "start": 9.04,
+                                "end": 9.36,
+                                "confidence": 0.99817777
+                            },
+                            {
+                                "word": "was",
+                                "start": 9.36,
+                                "end": 9.5199995,
+                                "confidence": 0.99680316
+                            },
+                            {
+                                "word": "that",
+                                "start": 9.5199995,
+                                "end": 9.679999,
+                                "confidence": 0.9975575
+                            },
+                            {
+                                "word": "the",
+                                "start": 9.679999,
+                                "end": 9.84,
+                                "confidence": 0.99808645
+                            },
+                            {
+                                "word": "resultant",
+                                "start": 9.84,
+                                "end": 10.34,
+                                "confidence": 0.9850193
+                            },
+                            {
+                                "word": "device",
+                                "start": 10.4,
+                                "end": 10.9,
+                                "confidence": 0.9992471
+                            },
+                            {
+                                "word": "be",
+                                "start": 11.12,
+                                "end": 11.36,
+                                "confidence": 0.9888465
+                            },
+                            {
+                                "word": "bitching",
+                                "start": 11.36,
+                                "end": 11.86,
+                                "confidence": 0.88721675
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

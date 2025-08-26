@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "48346299-5d1b-49f7-9984-d57254e07130",
+        "sha256": "03ae572ad210a576311cce9da5cf7a63846d8c8de080c1b695508845542392f6",
+        "created": "2025-08-10T16:58:34.163Z",
+        "duration": 3.433375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay guys just relax",
+                        "confidence": 0.9953855,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.16,
+                                "end": 0.22999999,
+                                "confidence": 0.8884245
+                            },
+                            {
+                                "word": "guys",
+                                "start": 0.22999999,
+                                "end": 0.48,
+                                "confidence": 0.93380314
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.9984534
+                            },
+                            {
+                                "word": "relax",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.9953855
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

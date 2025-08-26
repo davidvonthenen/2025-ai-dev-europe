@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d6da0fbe-2a97-4b8f-875e-a08d79f17bbd",
+        "sha256": "efde34b138116a838bb3724cd5f78ea112df3b7699a7a19f86db6c8fcd4355c0",
+        "created": "2025-08-10T16:51:58.967Z",
+        "duration": 3.3886876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "we think he was trying to spell out monk",
+                        "confidence": 0.99614173,
+                        "words": [
+                            {
+                                "word": "we",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.4983417
+                            },
+                            {
+                                "word": "think",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.998173
+                            },
+                            {
+                                "word": "he",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.83162624
+                            },
+                            {
+                                "word": "was",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9993586
+                            },
+                            {
+                                "word": "trying",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.99614173
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.6399999,
+                                "end": 2.72,
+                                "confidence": 0.99709165
+                            },
+                            {
+                                "word": "spell",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.9989016
+                            },
+                            {
+                                "word": "out",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.9593499
+                            },
+                            {
+                                "word": "monk",
+                                "start": 3.12,
+                                "end": 3.3886876,
+                                "confidence": 0.50457937
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2e30adba-cd8a-4d15-98bd-f9168e82e321",
+        "sha256": "f3b59d427f9078f0a9f355215f5be21072626828df97c551d0b63ab2b4ed3a07",
+        "created": "2025-08-10T16:45:59.136Z",
+        "duration": 3.226125,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i was smoking again today i'm i'm smoking still",
+                        "confidence": 0.9886235,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.9168408
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9886235
+                            },
+                            {
+                                "word": "smoking",
+                                "start": 0.32,
+                                "end": 0.71999997,
+                                "confidence": 0.9992286
+                            },
+                            {
+                                "word": "again",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9726716
+                            },
+                            {
+                                "word": "today",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.97006536
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.99891365
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.9868524
+                            },
+                            {
+                                "word": "smoking",
+                                "start": 2.24,
+                                "end": 2.72,
+                                "confidence": 0.99949193
+                            },
+                            {
+                                "word": "still",
+                                "start": 2.72,
+                                "end": 3.22,
+                                "confidence": 0.9978326
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

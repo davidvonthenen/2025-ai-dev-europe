@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a5bfa921-141a-4f66-88a0-89db4a402092",
+        "sha256": "253f3da3600040fa948b2e46f341c08981cdb86d53467cb270f36ef4f4daa60f",
+        "created": "2025-08-10T17:00:45.511Z",
+        "duration": 4.073375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "so to sum up i'm professor dillard",
+                        "confidence": 0.8881771,
+                        "words": [
+                            {
+                                "word": "so",
+                                "start": 0.08,
+                                "end": 0.48,
+                                "confidence": 0.9820994
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.60878694
+                            },
+                            {
+                                "word": "sum",
+                                "start": 0.56,
+                                "end": 0.88,
+                                "confidence": 0.99961025
+                            },
+                            {
+                                "word": "up",
+                                "start": 0.88,
+                                "end": 1.38,
+                                "confidence": 0.913934
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 2.72,
+                                "end": 3.04,
+                                "confidence": 0.7232572
+                            },
+                            {
+                                "word": "professor",
+                                "start": 3.04,
+                                "end": 3.52,
+                                "confidence": 0.5707709
+                            },
+                            {
+                                "word": "dillard",
+                                "start": 3.52,
+                                "end": 4.02,
+                                "confidence": 0.8881771
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

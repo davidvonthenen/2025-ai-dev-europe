@@ -1,0 +1,154 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "9a892176-0f2c-4fdd-8bd6-f7ae31adf35a",
+        "sha256": "7a9a46c7c8f3cf0bb0afb11ee59cd2dd619e34a0e778ee30e6f7c3c494ad58a0",
+        "created": "2025-08-10T17:03:21.912Z",
+        "duration": 4.8626876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no you're right we should do what you do have our mom send us pants from the walmart in houston",
+                        "confidence": 0.99914825,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.9644424
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.99861884
+                            },
+                            {
+                                "word": "right",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9933891
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9994412
+                            },
+                            {
+                                "word": "should",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9998305
+                            },
+                            {
+                                "word": "do",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9996339
+                            },
+                            {
+                                "word": "what",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.99914825
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9995684
+                            },
+                            {
+                                "word": "do",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.7961174
+                            },
+                            {
+                                "word": "have",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.9983956
+                            },
+                            {
+                                "word": "our",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9996049
+                            },
+                            {
+                                "word": "mom",
+                                "start": 2.1599998,
+                                "end": 2.48,
+                                "confidence": 0.9585504
+                            },
+                            {
+                                "word": "send",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.9964384
+                            },
+                            {
+                                "word": "us",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9998275
+                            },
+                            {
+                                "word": "pants",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.9974233
+                            },
+                            {
+                                "word": "from",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.9995875
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.99942064
+                            },
+                            {
+                                "word": "walmart",
+                                "start": 3.52,
+                                "end": 3.9199998,
+                                "confidence": 0.99829537
+                            },
+                            {
+                                "word": "in",
+                                "start": 3.9199998,
+                                "end": 4.08,
+                                "confidence": 0.99948823
+                            },
+                            {
+                                "word": "houston",
+                                "start": 4.08,
+                                "end": 4.58,
+                                "confidence": 0.99832535
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

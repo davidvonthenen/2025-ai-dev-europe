@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "1941fec9-0535-47f0-bf77-2f19e14284bc",
+        "sha256": "3bdfa1a0e3c2be9df431e5bc5584613807ce3ef0ad3708ec0b1f4e61372f6dd8",
+        "created": "2025-08-10T16:55:20.570Z",
+        "duration": 1.2786875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "really sorry it's just",
+                        "confidence": 0.97597706,
+                        "words": [
+                            {
+                                "word": "really",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.39200726
+                            },
+                            {
+                                "word": "sorry",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.97597706
+                            },
+                            {
+                                "word": "it's",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.8940754
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.96,
+                                "end": 1.2786875,
+                                "confidence": 0.98735994
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

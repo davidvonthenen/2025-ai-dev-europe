@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "1b135c5c-02b6-4658-a446-b849fac96c95",
+        "sha256": "011b2baf7a39fa51c82bb7627798ff49eccc5b990ad81034c5dde9719b858886",
+        "created": "2025-08-10T16:46:14.650Z",
+        "duration": 2.9,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and protected them from a tornado",
+                        "confidence": 0.9986173,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.46663237
+                            },
+                            {
+                                "word": "protected",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.99567527
+                            },
+                            {
+                                "word": "them",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9993969
+                            },
+                            {
+                                "word": "from",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.99932325
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9986173
+                            },
+                            {
+                                "word": "tornado",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.9071099
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

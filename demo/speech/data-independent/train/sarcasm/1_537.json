@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "6ba6e4ec-f810-410a-a737-39827adc89ff",
+        "sha256": "256f7d55684a188fdcbadda8fb5bc055285486d87a13449f61b7d215294d1ad7",
+        "created": "2025-08-10T17:11:50.820Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh you know that is so weird that yours came and mine didn't",
+                        "confidence": 0.9921129,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.6524149
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.98949206
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.8543926
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9954175
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9921129
+                            },
+                            {
+                                "word": "so",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99909234
+                            },
+                            {
+                                "word": "weird",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.9991399
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.9823682
+                            },
+                            {
+                                "word": "yours",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.99725145
+                            },
+                            {
+                                "word": "came",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.99949527
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9686664
+                            },
+                            {
+                                "word": "mine",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.99742305
+                            },
+                            {
+                                "word": "didn't",
+                                "start": 2.72,
+                                "end": 3.22,
+                                "confidence": 0.99183005
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

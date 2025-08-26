@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "649575e6-c334-44f7-865a-f65ebee242ea",
+        "sha256": "528f5a0c1a7be0cae6d5709a1013ca19ff0ee9a609118e0fb0af3957abdd4a60",
+        "created": "2025-08-10T17:18:27.492Z",
+        "duration": 2.665375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and buckle up you're in for a cranky night",
+                        "confidence": 0.9993581,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.23563842
+                            },
+                            {
+                                "word": "buckle",
+                                "start": 0.24,
+                                "end": 0.35999998,
+                                "confidence": 0.7568091
+                            },
+                            {
+                                "word": "up",
+                                "start": 0.35999998,
+                                "end": 0.48,
+                                "confidence": 0.81836283
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99936795
+                            },
+                            {
+                                "word": "in",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9994012
+                            },
+                            {
+                                "word": "for",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9998673
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9993761
+                            },
+                            {
+                                "word": "cranky",
+                                "start": 1.12,
+                                "end": 1.4399999,
+                                "confidence": 0.9993581
+                            },
+                            {
+                                "word": "night",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.9981513
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

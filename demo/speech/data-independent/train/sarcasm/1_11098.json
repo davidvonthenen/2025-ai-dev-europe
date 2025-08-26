@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2812091d-af36-4c52-ad54-c80f1b0c80c4",
+        "sha256": "107a920f243f7406aeac944b4d35131acb3be826376619e70c1070a75b378029",
+        "created": "2025-08-10T17:05:48.336Z",
+        "duration": 5.204,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "habit i just assumed it was balled up in the corner of a barn somewhere",
+                        "confidence": 0.9984126,
+                        "words": [
+                            {
+                                "word": "habit",
+                                "start": 0.16,
+                                "end": 0.65999997,
+                                "confidence": 0.76769733
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.94213945
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9984126
+                            },
+                            {
+                                "word": "assumed",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.99725777
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.99865544
+                            },
+                            {
+                                "word": "was",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9996685
+                            },
+                            {
+                                "word": "balled",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.99819565
+                            },
+                            {
+                                "word": "up",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.99977535
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.99824417
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.72,
+                                "end": 2.8,
+                                "confidence": 0.995631
+                            },
+                            {
+                                "word": "corner",
+                                "start": 2.8,
+                                "end": 3.1999998,
+                                "confidence": 0.99988294
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.1999998,
+                                "end": 3.28,
+                                "confidence": 0.9992341
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.99865
+                            },
+                            {
+                                "word": "barn",
+                                "start": 3.4399998,
+                                "end": 3.76,
+                                "confidence": 0.9997204
+                            },
+                            {
+                                "word": "somewhere",
+                                "start": 3.76,
+                                "end": 4.26,
+                                "confidence": 0.99810505
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

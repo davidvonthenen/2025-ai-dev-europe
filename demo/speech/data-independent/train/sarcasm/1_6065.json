@@ -1,0 +1,196 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "12f6729b-8dc8-4988-8ab9-61ae8b28b7d6",
+        "sha256": "820609a508a2a28b384b7dbd59ae627440beee214bdd677b5c42c6eb2407ff68",
+        "created": "2025-08-10T17:04:08.640Z",
+        "duration": 7.913375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "frankly mom i'm encouraged to see how advanced your group has become you're willing to sail out into the ocean without fear of falling off the edge",
+                        "confidence": 0.9987373,
+                        "words": [
+                            {
+                                "word": "frankly",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.9814508
+                            },
+                            {
+                                "word": "mom",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.857951
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9969504
+                            },
+                            {
+                                "word": "encouraged",
+                                "start": 1.12,
+                                "end": 1.5999999,
+                                "confidence": 0.998648
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9997174
+                            },
+                            {
+                                "word": "see",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.9998528
+                            },
+                            {
+                                "word": "how",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.99959356
+                            },
+                            {
+                                "word": "advanced",
+                                "start": 2.1599998,
+                                "end": 2.56,
+                                "confidence": 0.9982963
+                            },
+                            {
+                                "word": "your",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9992636
+                            },
+                            {
+                                "word": "group",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.999795
+                            },
+                            {
+                                "word": "has",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.99896955
+                            },
+                            {
+                                "word": "become",
+                                "start": 3.12,
+                                "end": 3.62,
+                                "confidence": 0.8481214
+                            },
+                            {
+                                "word": "you're",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.79010344
+                            },
+                            {
+                                "word": "willing",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.9981828
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.08,
+                                "end": 4.24,
+                                "confidence": 0.9997514
+                            },
+                            {
+                                "word": "sail",
+                                "start": 4.24,
+                                "end": 4.48,
+                                "confidence": 0.999181
+                            },
+                            {
+                                "word": "out",
+                                "start": 4.48,
+                                "end": 4.64,
+                                "confidence": 0.9994804
+                            },
+                            {
+                                "word": "into",
+                                "start": 4.64,
+                                "end": 4.88,
+                                "confidence": 0.9974558
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.88,
+                                "end": 5.04,
+                                "confidence": 0.99908125
+                            },
+                            {
+                                "word": "ocean",
+                                "start": 5.04,
+                                "end": 5.44,
+                                "confidence": 0.9997191
+                            },
+                            {
+                                "word": "without",
+                                "start": 5.44,
+                                "end": 5.68,
+                                "confidence": 0.98877585
+                            },
+                            {
+                                "word": "fear",
+                                "start": 5.68,
+                                "end": 6.0,
+                                "confidence": 0.9994746
+                            },
+                            {
+                                "word": "of",
+                                "start": 6.0,
+                                "end": 6.16,
+                                "confidence": 0.9987338
+                            },
+                            {
+                                "word": "falling",
+                                "start": 6.16,
+                                "end": 6.48,
+                                "confidence": 0.99986804
+                            },
+                            {
+                                "word": "off",
+                                "start": 6.48,
+                                "end": 6.64,
+                                "confidence": 0.99847883
+                            },
+                            {
+                                "word": "the",
+                                "start": 6.64,
+                                "end": 6.8799996,
+                                "confidence": 0.9987373
+                            },
+                            {
+                                "word": "edge",
+                                "start": 6.8799996,
+                                "end": 7.3799996,
+                                "confidence": 0.89797485
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

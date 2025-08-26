@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b7c5709c-f24e-4a58-b3ae-9523a51291a5",
+        "sha256": "d827c186eca4d4b28d30d209e7fed55562cbaf6fed90084cfe7da928152076f2",
+        "created": "2025-08-10T16:48:42.662Z",
+        "duration": 2.9939375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "wow you look just like your son missus tribbiani",
+                        "confidence": 0.99773395,
+                        "words": [
+                            {
+                                "word": "wow",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9367204
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99797934
+                            },
+                            {
+                                "word": "look",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99773395
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9983491
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.99947995
+                            },
+                            {
+                                "word": "your",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99931955
+                            },
+                            {
+                                "word": "son",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.9973825
+                            },
+                            {
+                                "word": "missus",
+                                "start": 1.76,
+                                "end": 2.08,
+                                "confidence": 0.9042723
+                            },
+                            {
+                                "word": "tribbiani",
+                                "start": 2.08,
+                                "end": 2.58,
+                                "confidence": 0.93802804
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

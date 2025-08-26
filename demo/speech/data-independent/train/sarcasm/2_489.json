@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7b1791fc-b78d-49ae-a22d-5404000ad852",
+        "sha256": "e904a948f27207e44cdf21fbf9853731f2d308b1108bdfe6624bc6b8a11778e7",
+        "created": "2025-08-10T16:43:24.265Z",
+        "duration": 6.82525,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no it's because i can't make any sense out of those commercials for obsession",
+                        "confidence": 0.9993073,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.991876
+                            },
+                            {
+                                "word": "it's",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.99886566
+                            },
+                            {
+                                "word": "because",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.99940515
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.99868137
+                            },
+                            {
+                                "word": "can't",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9998108
+                            },
+                            {
+                                "word": "make",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9998996
+                            },
+                            {
+                                "word": "any",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.9991543
+                            },
+                            {
+                                "word": "sense",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.9993073
+                            },
+                            {
+                                "word": "out",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.99910223
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.1599998,
+                                "end": 2.24,
+                                "confidence": 0.99970585
+                            },
+                            {
+                                "word": "those",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.9996648
+                            },
+                            {
+                                "word": "commercials",
+                                "start": 2.48,
+                                "end": 2.98,
+                                "confidence": 0.99932134
+                            },
+                            {
+                                "word": "for",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.9990496
+                            },
+                            {
+                                "word": "obsession",
+                                "start": 3.28,
+                                "end": 3.78,
+                                "confidence": 0.9895263
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

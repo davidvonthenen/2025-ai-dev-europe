@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e4ef61f8-36b1-4f51-ba94-ca8fd2b7bb18",
+        "sha256": "683feb7e769c80fcd15e890c74905fa0a61fede3a0fa282c754549112975f676",
+        "created": "2025-08-10T17:03:18.743Z",
+        "duration": 4.692,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "right whereas jewish mothers take a casual la di da approach to their sons",
+                        "confidence": 0.99061966,
+                        "words": [
+                            {
+                                "word": "right",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.6074593
+                            },
+                            {
+                                "word": "whereas",
+                                "start": 0.24,
+                                "end": 0.71999997,
+                                "confidence": 0.99061966
+                            },
+                            {
+                                "word": "jewish",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.8528363
+                            },
+                            {
+                                "word": "mothers",
+                                "start": 1.04,
+                                "end": 1.52,
+                                "confidence": 0.9959525
+                            },
+                            {
+                                "word": "take",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.99293983
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.68,
+                                "end": 1.76,
+                                "confidence": 0.9602344
+                            },
+                            {
+                                "word": "casual",
+                                "start": 1.76,
+                                "end": 2.1599998,
+                                "confidence": 0.99883765
+                            },
+                            {
+                                "word": "la",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.8266671
+                            },
+                            {
+                                "word": "di",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.49946782
+                            },
+                            {
+                                "word": "da",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9535194
+                            },
+                            {
+                                "word": "approach",
+                                "start": 2.8,
+                                "end": 3.12,
+                                "confidence": 0.996332
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.12,
+                                "end": 3.1999998,
+                                "confidence": 0.9985892
+                            },
+                            {
+                                "word": "their",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.9994319
+                            },
+                            {
+                                "word": "sons",
+                                "start": 3.4399998,
+                                "end": 3.9399998,
+                                "confidence": 0.987581
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

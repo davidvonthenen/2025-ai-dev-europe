@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "48fb2c21-18fb-47d1-8a54-4bee7541dd8c",
+        "sha256": "8ec774342182801fa23f7724e9756c63ca5c86472d584dbd24dbf3f600d6dbaf",
+        "created": "2025-08-10T16:58:56.618Z",
+        "duration": 6.697375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "when today some not a lot",
+                        "confidence": 0.99829596,
+                        "words": [
+                            {
+                                "word": "when",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.91805303
+                            },
+                            {
+                                "word": "today",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.9988644
+                            },
+                            {
+                                "word": "some",
+                                "start": 4.88,
+                                "end": 5.3599997,
+                                "confidence": 0.66420233
+                            },
+                            {
+                                "word": "not",
+                                "start": 5.3599997,
+                                "end": 5.6,
+                                "confidence": 0.99829596
+                            },
+                            {
+                                "word": "a",
+                                "start": 5.6,
+                                "end": 5.68,
+                                "confidence": 0.999292
+                            },
+                            {
+                                "word": "lot",
+                                "start": 5.68,
+                                "end": 6.18,
+                                "confidence": 0.9689641
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8b575d97-f06c-4ca9-8579-dce2896ae227",
+        "sha256": "95f2778d78379765aa4360917aa7483c6e3b5ff3ffdf79da482a30da533f70f7",
+        "created": "2025-08-10T16:48:48.272Z",
+        "duration": 4.4335623,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "did you tell her about the magical ride that starts with the flush of every toilet",
+                        "confidence": 0.99942255,
+                        "words": [
+                            {
+                                "word": "did",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.62998146
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9996966
+                            },
+                            {
+                                "word": "tell",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9997149
+                            },
+                            {
+                                "word": "her",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9997471
+                            },
+                            {
+                                "word": "about",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9992331
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.999548
+                            },
+                            {
+                                "word": "magical",
+                                "start": 1.4399999,
+                                "end": 1.92,
+                                "confidence": 0.9992065
+                            },
+                            {
+                                "word": "ride",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.99940586
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.99942255
+                            },
+                            {
+                                "word": "starts",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.9996885
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.999637
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.9944026
+                            },
+                            {
+                                "word": "flush",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.9991474
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.99938893
+                            },
+                            {
+                                "word": "every",
+                                "start": 3.52,
+                                "end": 3.84,
+                                "confidence": 0.9997874
+                            },
+                            {
+                                "word": "toilet",
+                                "start": 3.84,
+                                "end": 4.34,
+                                "confidence": 0.9991565
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

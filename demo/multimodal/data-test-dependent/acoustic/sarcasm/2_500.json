@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "71b6fb91-7365-40cc-9ea2-8e7ab2b5a583",
+        "sha256": "c0fb96e8059f8f0f1a4a31eb563dc0bafd7fca03bba494fe796135c035942fbf",
+        "created": "2025-08-10T16:48:24.746Z",
+        "duration": 6.6395,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh my god i love that really no",
+                        "confidence": 0.98625714,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9518245
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.92919964
+                            },
+                            {
+                                "word": "god",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.976073
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.9980932
+                            },
+                            {
+                                "word": "love",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.98625714
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.9971369
+                            },
+                            {
+                                "word": "really",
+                                "start": 3.1999998,
+                                "end": 3.6999998,
+                                "confidence": 0.99797475
+                            },
+                            {
+                                "word": "no",
+                                "start": 4.08,
+                                "end": 4.58,
+                                "confidence": 0.95730275
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

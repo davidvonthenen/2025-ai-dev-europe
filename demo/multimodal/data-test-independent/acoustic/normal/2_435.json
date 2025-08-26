@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "14aebe02-ce54-4d3e-b54e-75366100cb6e",
+        "sha256": "57cb7c567d43e00abfd63c4a72dd5908efd4cc8772deee774fe653af11384613",
+        "created": "2025-08-10T17:00:56.610Z",
+        "duration": 2.964,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "there's a game on tuesday you wanna",
+                        "confidence": 0.99382603,
+                        "words": [
+                            {
+                                "word": "there's",
+                                "start": 0.56,
+                                "end": 0.88,
+                                "confidence": 0.7093296
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9978398
+                            },
+                            {
+                                "word": "game",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.9983948
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9980509
+                            },
+                            {
+                                "word": "tuesday",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.99382603
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9184657
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 2.56,
+                                "end": 2.964,
+                                "confidence": 0.97761214
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

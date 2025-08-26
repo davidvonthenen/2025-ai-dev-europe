@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "405f7cd7-84b7-46de-86f2-e0ea33aef118",
+        "sha256": "37af1aadad2eab4d5c992b6964bc8dae0f3b0f5a2b094471c9baef2ceac3e2fe",
+        "created": "2025-08-10T16:53:50.272Z",
+        "duration": 3.5826876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "then we went out to this bar and he hooked us up with all these women",
+                        "confidence": 0.9981761,
+                        "words": [
+                            {
+                                "word": "then",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.37368158
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.97408855
+                            },
+                            {
+                                "word": "went",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.999074
+                            },
+                            {
+                                "word": "out",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.98847604
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9972888
+                            },
+                            {
+                                "word": "this",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.9981761
+                            },
+                            {
+                                "word": "bar",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.8635727
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9993006
+                            },
+                            {
+                                "word": "he",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99904865
+                            },
+                            {
+                                "word": "hooked",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9917337
+                            },
+                            {
+                                "word": "us",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99854386
+                            },
+                            {
+                                "word": "up",
+                                "start": 2.08,
+                                "end": 2.1599998,
+                                "confidence": 0.9995351
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.9993063
+                            },
+                            {
+                                "word": "all",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9996061
+                            },
+                            {
+                                "word": "these",
+                                "start": 2.56,
+                                "end": 2.8799999,
+                                "confidence": 0.9952519
+                            },
+                            {
+                                "word": "women",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.98710895
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

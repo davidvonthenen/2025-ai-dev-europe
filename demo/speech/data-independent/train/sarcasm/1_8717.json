@@ -1,0 +1,154 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ba8efb78-3d9c-43e2-b775-f1b3c027ba59",
+        "sha256": "81407c35beaf10b384f697473bb5d198d7adf3a4669a7ddb86fde3e9396a357e",
+        "created": "2025-08-10T17:02:28.811Z",
+        "duration": 5.076,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "because you're in the right lane behind a bus and won't go around it i'm sure she finds it charming",
+                        "confidence": 0.9955123,
+                        "words": [
+                            {
+                                "word": "because",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.6095662
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9920936
+                            },
+                            {
+                                "word": "in",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9988122
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9990544
+                            },
+                            {
+                                "word": "right",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.9996184
+                            },
+                            {
+                                "word": "lane",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99893004
+                            },
+                            {
+                                "word": "behind",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9991129
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.28,
+                                "end": 1.36,
+                                "confidence": 0.76435125
+                            },
+                            {
+                                "word": "bus",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9997303
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.8658745
+                            },
+                            {
+                                "word": "won't",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.9971622
+                            },
+                            {
+                                "word": "go",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.999559
+                            },
+                            {
+                                "word": "around",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.9949862
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.6966764
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99525905
+                            },
+                            {
+                                "word": "sure",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9997336
+                            },
+                            {
+                                "word": "she",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.9955123
+                            },
+                            {
+                                "word": "finds",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.994099
+                            },
+                            {
+                                "word": "it",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.9812955
+                            },
+                            {
+                                "word": "charming",
+                                "start": 3.4399998,
+                                "end": 3.9399998,
+                                "confidence": 0.9939565
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

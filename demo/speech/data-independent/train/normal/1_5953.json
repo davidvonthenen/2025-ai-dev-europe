@@ -1,0 +1,160 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7bc92cbd-9223-4abf-a916-d68ec1b3e472",
+        "sha256": "918e9c675509bae4ed52c3690218381015dbdd170f56904965a44786b1bf8fc0",
+        "created": "2025-08-10T17:20:34.123Z",
+        "duration": 5.929375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "some other fun news on the raj emily front gave her a pair of diamond earrings and leased her a car",
+                        "confidence": 0.9968266,
+                        "words": [
+                            {
+                                "word": "some",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.46213856
+                            },
+                            {
+                                "word": "other",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9974706
+                            },
+                            {
+                                "word": "fun",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9968449
+                            },
+                            {
+                                "word": "news",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.99908483
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.968978
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.99694854
+                            },
+                            {
+                                "word": "raj",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9524012
+                            },
+                            {
+                                "word": "emily",
+                                "start": 1.68,
+                                "end": 2.08,
+                                "confidence": 0.64318836
+                            },
+                            {
+                                "word": "front",
+                                "start": 2.08,
+                                "end": 2.58,
+                                "confidence": 0.6892152
+                            },
+                            {
+                                "word": "gave",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.65185773
+                            },
+                            {
+                                "word": "her",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.99837023
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.12,
+                                "end": 3.1999998,
+                                "confidence": 0.9985727
+                            },
+                            {
+                                "word": "pair",
+                                "start": 3.1999998,
+                                "end": 3.52,
+                                "confidence": 0.99851686
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.9968266
+                            },
+                            {
+                                "word": "diamond",
+                                "start": 3.6799998,
+                                "end": 4.16,
+                                "confidence": 0.99763024
+                            },
+                            {
+                                "word": "earrings",
+                                "start": 4.16,
+                                "end": 4.56,
+                                "confidence": 0.9988146
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.56,
+                                "end": 4.7999997,
+                                "confidence": 0.9497682
+                            },
+                            {
+                                "word": "leased",
+                                "start": 4.7999997,
+                                "end": 5.12,
+                                "confidence": 0.96227133
+                            },
+                            {
+                                "word": "her",
+                                "start": 5.12,
+                                "end": 5.2799997,
+                                "confidence": 0.99794704
+                            },
+                            {
+                                "word": "a",
+                                "start": 5.2799997,
+                                "end": 5.44,
+                                "confidence": 0.99482274
+                            },
+                            {
+                                "word": "car",
+                                "start": 5.44,
+                                "end": 5.929375,
+                                "confidence": 0.98726016
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

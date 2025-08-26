@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "79937f60-ab97-4620-a6de-36254fba09ad",
+        "sha256": "b71077aa373955d870d4518b7d843ec8bbc813624c02e7fb3f18a0fa1dcf3f49",
+        "created": "2025-08-10T16:48:15.839Z",
+        "duration": 4.1085,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i think this is probably why dimon smokes in his cell alone",
+                        "confidence": 0.99595463,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.0,
+                                "end": 0.5,
+                                "confidence": 0.8708209
+                            },
+                            {
+                                "word": "think",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9962529
+                            },
+                            {
+                                "word": "this",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9956508
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.4399999,
+                                "end": 1.52,
+                                "confidence": 0.99595463
+                            },
+                            {
+                                "word": "probably",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.9954798
+                            },
+                            {
+                                "word": "why",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.99845874
+                            },
+                            {
+                                "word": "dimon",
+                                "start": 2.0,
+                                "end": 2.3999999,
+                                "confidence": 0.6172837
+                            },
+                            {
+                                "word": "smokes",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.9962255
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.99891233
+                            },
+                            {
+                                "word": "his",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.60080475
+                            },
+                            {
+                                "word": "cell",
+                                "start": 3.04,
+                                "end": 3.36,
+                                "confidence": 0.99951935
+                            },
+                            {
+                                "word": "alone",
+                                "start": 3.36,
+                                "end": 3.86,
+                                "confidence": 0.83947
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

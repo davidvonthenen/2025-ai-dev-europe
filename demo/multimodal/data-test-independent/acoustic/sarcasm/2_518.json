@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "1831dcd8-2299-4b9d-bbbf-db283435455d",
+        "sha256": "128574805e3ca069ec4d13de3e91878d8047c0caff42170cfdb37bd34823c4eb",
+        "created": "2025-08-10T16:49:04.674Z",
+        "duration": 2.55275,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh tons i'm quite the woodsman",
+                        "confidence": 0.99747026,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.0,
+                                "end": 0.32,
+                                "confidence": 0.82281744
+                            },
+                            {
+                                "word": "tons",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.8961427
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.99747026
+                            },
+                            {
+                                "word": "quite",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9994363
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9989436
+                            },
+                            {
+                                "word": "woodsman",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.9920759
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

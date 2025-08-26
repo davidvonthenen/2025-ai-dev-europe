@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5f144c0e-73f9-4f75-b8e2-0eb5af59ac5b",
+        "sha256": "fb49e1a506445385fb808146755a4c0682f22f88a3ea329af8f8246dbf3fb558",
+        "created": "2025-08-10T16:44:15.050Z",
+        "duration": 4.71225,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh i'm depressed because phyllis george left the morning",
+                        "confidence": 0.9931124,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.7881305
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.99859023
+                            },
+                            {
+                                "word": "depressed",
+                                "start": 0.39999998,
+                                "end": 0.88,
+                                "confidence": 0.99915385
+                            },
+                            {
+                                "word": "because",
+                                "start": 0.88,
+                                "end": 1.28,
+                                "confidence": 0.9920466
+                            },
+                            {
+                                "word": "phyllis",
+                                "start": 1.28,
+                                "end": 1.68,
+                                "confidence": 0.9931124
+                            },
+                            {
+                                "word": "george",
+                                "start": 1.68,
+                                "end": 2.08,
+                                "confidence": 0.99644744
+                            },
+                            {
+                                "word": "left",
+                                "start": 2.08,
+                                "end": 2.3999999,
+                                "confidence": 0.9993474
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9839532
+                            },
+                            {
+                                "word": "morning",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.635592
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

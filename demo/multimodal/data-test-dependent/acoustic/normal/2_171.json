@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ff904ce1-e593-4921-bd85-79c42bb2452f",
+        "sha256": "501467c53c27a5969bc2cc40e105a83f71ee379185eccc7599d705a3ffb67f4c",
+        "created": "2025-08-10T16:55:12.269Z",
+        "duration": 2.665375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what is the matter with your face",
+                        "confidence": 0.99897975,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.98679173
+                            },
+                            {
+                                "word": "is",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9975794
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.71999997,
+                                "end": 0.79999995,
+                                "confidence": 0.99897975
+                            },
+                            {
+                                "word": "matter",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.9996822
+                            },
+                            {
+                                "word": "with",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9993974
+                            },
+                            {
+                                "word": "your",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9990884
+                            },
+                            {
+                                "word": "face",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.9989038
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

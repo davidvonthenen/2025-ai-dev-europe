@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "89cfe584-ee06-4737-b90a-03ea6bdc6235",
+        "sha256": "633324046f0553330b90a4b5bfb61524a8a1095e2facdca4743aa3de2f8bf11e",
+        "created": "2025-08-10T16:54:58.987Z",
+        "duration": 4.596125,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "his legs flail about as if independent from his body",
+                        "confidence": 0.9799351,
+                        "words": [
+                            {
+                                "word": "his",
+                                "start": 0.32,
+                                "end": 0.71999997,
+                                "confidence": 0.9218337
+                            },
+                            {
+                                "word": "legs",
+                                "start": 0.71999997,
+                                "end": 1.12,
+                                "confidence": 0.9991665
+                            },
+                            {
+                                "word": "flail",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.5996383
+                            },
+                            {
+                                "word": "about",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.98695415
+                            },
+                            {
+                                "word": "as",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.9790248
+                            },
+                            {
+                                "word": "if",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9799351
+                            },
+                            {
+                                "word": "independent",
+                                "start": 2.1599998,
+                                "end": 2.6399999,
+                                "confidence": 0.9893003
+                            },
+                            {
+                                "word": "from",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.99625385
+                            },
+                            {
+                                "word": "his",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.97758317
+                            },
+                            {
+                                "word": "body",
+                                "start": 3.12,
+                                "end": 3.62,
+                                "confidence": 0.8551183
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

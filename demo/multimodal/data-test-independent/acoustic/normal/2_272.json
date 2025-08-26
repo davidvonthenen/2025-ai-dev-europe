@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "340752d5-5e75-4160-b0c0-f91f2f618dc8",
+        "sha256": "b77f68fdc91c2a17f5f227f5d08ed2f2041ed0b04fc1ec5d38218ad6786805c9",
+        "created": "2025-08-10T16:57:27.997Z",
+        "duration": 2.324,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "we're not peeking",
+                        "confidence": 0.9952276,
+                        "words": [
+                            {
+                                "word": "we're",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9952276
+                            },
+                            {
+                                "word": "not",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.99940395
+                            },
+                            {
+                                "word": "peeking",
+                                "start": 0.64,
+                                "end": 1.14,
+                                "confidence": 0.8750079
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

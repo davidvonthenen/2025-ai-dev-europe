@@ -1,0 +1,166 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "1b97b2ee-fbcb-499a-a1b1-3db791ffd87e",
+        "sha256": "67b51c5379aa856da3cedca70ffa9ae6b779f69115d2e1ab3f20a37be4def44f",
+        "created": "2025-08-10T16:49:44.149Z",
+        "duration": 4.48,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh i do oh no wait a minute i took it out of my shirt when i put it on this morning",
+                        "confidence": 0.99923193,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 2.0,
+                                "end": 2.01,
+                                "confidence": 0.822119
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.01,
+                                "end": 2.02,
+                                "confidence": 0.9976636
+                            },
+                            {
+                                "word": "do",
+                                "start": 2.02,
+                                "end": 2.03,
+                                "confidence": 0.98489505
+                            },
+                            {
+                                "word": "oh",
+                                "start": 2.03,
+                                "end": 2.04,
+                                "confidence": 0.9721873
+                            },
+                            {
+                                "word": "no",
+                                "start": 2.04,
+                                "end": 2.05,
+                                "confidence": 0.9842105
+                            },
+                            {
+                                "word": "wait",
+                                "start": 2.05,
+                                "end": 2.06,
+                                "confidence": 0.9986541
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.06,
+                                "end": 2.07,
+                                "confidence": 0.9975689
+                            },
+                            {
+                                "word": "minute",
+                                "start": 2.07,
+                                "end": 2.08,
+                                "confidence": 0.9986316
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.9970591
+                            },
+                            {
+                                "word": "took",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9999201
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.3999999,
+                                "end": 2.48,
+                                "confidence": 0.99974376
+                            },
+                            {
+                                "word": "out",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99982953
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.6399999,
+                                "end": 2.72,
+                                "confidence": 0.99923193
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9998647
+                            },
+                            {
+                                "word": "shirt",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.99991107
+                            },
+                            {
+                                "word": "when",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.99971086
+                            },
+                            {
+                                "word": "i",
+                                "start": 3.28,
+                                "end": 3.36,
+                                "confidence": 0.9992986
+                            },
+                            {
+                                "word": "put",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.99994946
+                            },
+                            {
+                                "word": "it",
+                                "start": 3.52,
+                                "end": 3.6,
+                                "confidence": 0.9978104
+                            },
+                            {
+                                "word": "on",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.9997706
+                            },
+                            {
+                                "word": "this",
+                                "start": 3.76,
+                                "end": 3.84,
+                                "confidence": 0.9998148
+                            },
+                            {
+                                "word": "morning",
+                                "start": 3.84,
+                                "end": 4.34,
+                                "confidence": 0.9990126
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e730d000-afad-470f-b14e-3ad4c2c2ac27",
+        "sha256": "c16ef2de65bd0e36fe4245a65cb7a3500d436289c5769bc02282e04aabd5493d",
+        "created": "2025-08-10T16:47:00.271Z",
+        "duration": 2.2276876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "maybe he was nervous",
+                        "confidence": 0.9931596,
+                        "words": [
+                            {
+                                "word": "maybe",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.67848617
+                            },
+                            {
+                                "word": "he",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.98788005
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9996629
+                            },
+                            {
+                                "word": "nervous",
+                                "start": 0.88,
+                                "end": 1.38,
+                                "confidence": 0.9931596
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "055f7a83-52e3-46b2-8ab3-04799d2282a6",
+        "sha256": "b0d01ab249ab7f6af05ec52b236213dcbe62d5bca3a4de9a7b000be81e4aec75",
+        "created": "2025-08-10T17:19:47.604Z",
+        "duration": 2.836,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "after only two hundred thirty two episodes",
+                        "confidence": 0.9493374,
+                        "words": [
+                            {
+                                "word": "after",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.6340083
+                            },
+                            {
+                                "word": "only",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.99778783
+                            },
+                            {
+                                "word": "two",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.99548364
+                            },
+                            {
+                                "word": "hundred",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.6389239
+                            },
+                            {
+                                "word": "thirty",
+                                "start": 1.4399999,
+                                "end": 1.76,
+                                "confidence": 0.8727903
+                            },
+                            {
+                                "word": "two",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.998257
+                            },
+                            {
+                                "word": "episodes",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.9493374
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

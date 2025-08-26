@@ -1,0 +1,166 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "3bd2d5c8-f7de-4ae7-96ec-0213824f9776",
+        "sha256": "882fba1c7ac85b7d57e6f02fd9b11e06e47ad2f364384d05adbf0cb4fb272c3e",
+        "created": "2025-08-10T17:06:15.218Z",
+        "duration": 6.697375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "-oh of course he is she's very interesting did you know when she was fourteen she severed the webbing between her own",
+                        "confidence": 0.9964469,
+                        "words": [
+                            {
+                                "word": "-oh",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.802418
+                            },
+                            {
+                                "word": "of",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.94145787
+                            },
+                            {
+                                "word": "course",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9994103
+                            },
+                            {
+                                "word": "he",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.59633887
+                            },
+                            {
+                                "word": "is",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9845886
+                            },
+                            {
+                                "word": "she's",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.9934751
+                            },
+                            {
+                                "word": "very",
+                                "start": 1.28,
+                                "end": 1.68,
+                                "confidence": 0.9997434
+                            },
+                            {
+                                "word": "interesting",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.9987135
+                            },
+                            {
+                                "word": "did",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.6652795
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9934189
+                            },
+                            {
+                                "word": "know",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.99927896
+                            },
+                            {
+                                "word": "when",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.8611197
+                            },
+                            {
+                                "word": "she",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.99903274
+                            },
+                            {
+                                "word": "was",
+                                "start": 3.52,
+                                "end": 3.76,
+                                "confidence": 0.9981352
+                            },
+                            {
+                                "word": "fourteen",
+                                "start": 3.76,
+                                "end": 4.26,
+                                "confidence": 0.9424975
+                            },
+                            {
+                                "word": "she",
+                                "start": 4.64,
+                                "end": 4.88,
+                                "confidence": 0.9964469
+                            },
+                            {
+                                "word": "severed",
+                                "start": 4.88,
+                                "end": 5.2799997,
+                                "confidence": 0.99901354
+                            },
+                            {
+                                "word": "the",
+                                "start": 5.2799997,
+                                "end": 5.44,
+                                "confidence": 0.9984445
+                            },
+                            {
+                                "word": "webbing",
+                                "start": 5.44,
+                                "end": 5.8399997,
+                                "confidence": 0.99951637
+                            },
+                            {
+                                "word": "between",
+                                "start": 5.8399997,
+                                "end": 6.16,
+                                "confidence": 0.99728036
+                            },
+                            {
+                                "word": "her",
+                                "start": 6.16,
+                                "end": 6.3199997,
+                                "confidence": 0.9954123
+                            },
+                            {
+                                "word": "own",
+                                "start": 6.3199997,
+                                "end": 6.697375,
+                                "confidence": 0.9639129
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

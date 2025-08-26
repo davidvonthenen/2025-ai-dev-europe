@@ -1,0 +1,292 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "afe9058d-1f32-4f3b-abbb-b1f435c7f6ed",
+        "sha256": "82bd9e7dd917c85e1ef37099e12d524fdfd014176e1d2c2da90d19451e52b967",
+        "created": "2025-08-10T17:06:28.189Z",
+        "duration": 11.305375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh sure we have a wonderful idea yeah after that i'll make up my own rules of oral hygiene yeah instead of flossing i'll rub pudding on my gums no i might get the number of the sci fi channel and give them",
+                        "confidence": 0.9934308,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.9483981
+                            },
+                            {
+                                "word": "sure",
+                                "start": 0.16,
+                                "end": 0.42666665,
+                                "confidence": 0.96994615
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.42666665,
+                                "end": 0.69333327,
+                                "confidence": 0.92485183
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.69333327,
+                                "end": 0.96,
+                                "confidence": 0.52241313
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.99284136
+                            },
+                            {
+                                "word": "wonderful",
+                                "start": 1.12,
+                                "end": 1.62,
+                                "confidence": 0.99945456
+                            },
+                            {
+                                "word": "idea",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.9979964
+                            },
+                            {
+                                "word": "yeah",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.8086067
+                            },
+                            {
+                                "word": "after",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.9861508
+                            },
+                            {
+                                "word": "that",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.97591066
+                            },
+                            {
+                                "word": "i'll",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.9968554
+                            },
+                            {
+                                "word": "make",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.9988475
+                            },
+                            {
+                                "word": "up",
+                                "start": 3.76,
+                                "end": 3.9199998,
+                                "confidence": 0.9950157
+                            },
+                            {
+                                "word": "my",
+                                "start": 3.9199998,
+                                "end": 4.0,
+                                "confidence": 0.9991893
+                            },
+                            {
+                                "word": "own",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.99617237
+                            },
+                            {
+                                "word": "rules",
+                                "start": 4.16,
+                                "end": 4.48,
+                                "confidence": 0.9989166
+                            },
+                            {
+                                "word": "of",
+                                "start": 4.48,
+                                "end": 4.64,
+                                "confidence": 0.9973636
+                            },
+                            {
+                                "word": "oral",
+                                "start": 4.64,
+                                "end": 4.96,
+                                "confidence": 0.9993512
+                            },
+                            {
+                                "word": "hygiene",
+                                "start": 4.96,
+                                "end": 5.46,
+                                "confidence": 0.99255526
+                            },
+                            {
+                                "word": "yeah",
+                                "start": 5.6,
+                                "end": 5.8399997,
+                                "confidence": 0.8376467
+                            },
+                            {
+                                "word": "instead",
+                                "start": 5.8399997,
+                                "end": 6.08,
+                                "confidence": 0.99743867
+                            },
+                            {
+                                "word": "of",
+                                "start": 6.08,
+                                "end": 6.3199997,
+                                "confidence": 0.99879897
+                            },
+                            {
+                                "word": "flossing",
+                                "start": 6.3199997,
+                                "end": 6.72,
+                                "confidence": 0.9979682
+                            },
+                            {
+                                "word": "i'll",
+                                "start": 6.72,
+                                "end": 6.8799996,
+                                "confidence": 0.9990954
+                            },
+                            {
+                                "word": "rub",
+                                "start": 6.8799996,
+                                "end": 7.12,
+                                "confidence": 0.999238
+                            },
+                            {
+                                "word": "pudding",
+                                "start": 7.12,
+                                "end": 7.3599997,
+                                "confidence": 0.92651385
+                            },
+                            {
+                                "word": "on",
+                                "start": 7.3599997,
+                                "end": 7.52,
+                                "confidence": 0.99957544
+                            },
+                            {
+                                "word": "my",
+                                "start": 7.52,
+                                "end": 7.7599998,
+                                "confidence": 0.99681157
+                            },
+                            {
+                                "word": "gums",
+                                "start": 7.7599998,
+                                "end": 8.26,
+                                "confidence": 0.9988758
+                            },
+                            {
+                                "word": "no",
+                                "start": 8.48,
+                                "end": 8.96,
+                                "confidence": 0.68173003
+                            },
+                            {
+                                "word": "i",
+                                "start": 8.96,
+                                "end": 9.04,
+                                "confidence": 0.25446603
+                            },
+                            {
+                                "word": "might",
+                                "start": 9.04,
+                                "end": 9.28,
+                                "confidence": 0.43390226
+                            },
+                            {
+                                "word": "get",
+                                "start": 9.28,
+                                "end": 9.36,
+                                "confidence": 0.9968966
+                            },
+                            {
+                                "word": "the",
+                                "start": 9.36,
+                                "end": 9.5199995,
+                                "confidence": 0.9883499
+                            },
+                            {
+                                "word": "number",
+                                "start": 9.5199995,
+                                "end": 9.76,
+                                "confidence": 0.99856985
+                            },
+                            {
+                                "word": "of",
+                                "start": 9.76,
+                                "end": 9.84,
+                                "confidence": 0.5283373
+                            },
+                            {
+                                "word": "the",
+                                "start": 9.84,
+                                "end": 9.92,
+                                "confidence": 0.98725826
+                            },
+                            {
+                                "word": "sci",
+                                "start": 9.92,
+                                "end": 10.16,
+                                "confidence": 0.4194153
+                            },
+                            {
+                                "word": "fi",
+                                "start": 10.16,
+                                "end": 10.4,
+                                "confidence": 0.7809964
+                            },
+                            {
+                                "word": "channel",
+                                "start": 10.4,
+                                "end": 10.719999,
+                                "confidence": 0.5334772
+                            },
+                            {
+                                "word": "and",
+                                "start": 10.719999,
+                                "end": 10.88,
+                                "confidence": 0.94778454
+                            },
+                            {
+                                "word": "give",
+                                "start": 10.88,
+                                "end": 11.04,
+                                "confidence": 0.99727076
+                            },
+                            {
+                                "word": "them",
+                                "start": 11.04,
+                                "end": 11.305375,
+                                "confidence": 0.9934308
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

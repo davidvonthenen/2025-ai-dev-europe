@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "46addbe2-f1da-47b7-8d91-34202cd2dae1",
+        "sha256": "cbe60efa81e6f4604c64176b935e8465bf270f7e610fa319d07b85ca603326bc",
+        "created": "2025-08-10T17:12:33.890Z",
+        "duration": 2.6866875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "that's very thoughtful but i think i'll finish my coffee first",
+                        "confidence": 0.9981346,
+                        "words": [
+                            {
+                                "word": "that's",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.99145365
+                            },
+                            {
+                                "word": "very",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9995722
+                            },
+                            {
+                                "word": "thoughtful",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9473991
+                            },
+                            {
+                                "word": "but",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.99874556
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.12,
+                                "end": 1.1999999,
+                                "confidence": 0.9980178
+                            },
+                            {
+                                "word": "think",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.99954337
+                            },
+                            {
+                                "word": "i'll",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99782324
+                            },
+                            {
+                                "word": "finish",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.99952626
+                            },
+                            {
+                                "word": "my",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.99734604
+                            },
+                            {
+                                "word": "coffee",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.9991698
+                            },
+                            {
+                                "word": "first",
+                                "start": 2.32,
+                                "end": 2.6866875,
+                                "confidence": 0.9981346
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

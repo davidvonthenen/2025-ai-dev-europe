@@ -1,0 +1,292 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d5fede44-3d09-42e4-ade4-da4f76a9fb8c",
+        "sha256": "f4ba855ea0c46111ada72061fcb493efc169d1f63ba7f64ea14880198919895b",
+        "created": "2025-08-10T16:45:18.999Z",
+        "duration": 11.46925,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "our balcony seriously that's so funny because i told monica we should put lights on our balcony and she said no no it's too cold nobody will go out there and i said maybe if we put some lights out there they will",
+                        "confidence": 0.99845207,
+                        "words": [
+                            {
+                                "word": "our",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.9018947
+                            },
+                            {
+                                "word": "balcony",
+                                "start": 0.24,
+                                "end": 0.74,
+                                "confidence": 0.9756094
+                            },
+                            {
+                                "word": "seriously",
+                                "start": 0.79999995,
+                                "end": 1.3,
+                                "confidence": 0.9968154
+                            },
+                            {
+                                "word": "that's",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.8727257
+                            },
+                            {
+                                "word": "so",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9993327
+                            },
+                            {
+                                "word": "funny",
+                                "start": 2.08,
+                                "end": 2.3999999,
+                                "confidence": 0.9999387
+                            },
+                            {
+                                "word": "because",
+                                "start": 2.3999999,
+                                "end": 2.72,
+                                "confidence": 0.850496
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.72,
+                                "end": 2.8,
+                                "confidence": 0.9996082
+                            },
+                            {
+                                "word": "told",
+                                "start": 2.8,
+                                "end": 3.12,
+                                "confidence": 0.99966156
+                            },
+                            {
+                                "word": "monica",
+                                "start": 3.12,
+                                "end": 3.4399998,
+                                "confidence": 0.99915123
+                            },
+                            {
+                                "word": "we",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.9832251
+                            },
+                            {
+                                "word": "should",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.9998419
+                            },
+                            {
+                                "word": "put",
+                                "start": 3.76,
+                                "end": 3.9199998,
+                                "confidence": 0.9994505
+                            },
+                            {
+                                "word": "lights",
+                                "start": 3.9199998,
+                                "end": 4.16,
+                                "confidence": 0.9989503
+                            },
+                            {
+                                "word": "on",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.9993405
+                            },
+                            {
+                                "word": "our",
+                                "start": 4.3199997,
+                                "end": 4.56,
+                                "confidence": 0.9994721
+                            },
+                            {
+                                "word": "balcony",
+                                "start": 4.56,
+                                "end": 5.06,
+                                "confidence": 0.8193531
+                            },
+                            {
+                                "word": "and",
+                                "start": 5.12,
+                                "end": 5.2799997,
+                                "confidence": 0.9951781
+                            },
+                            {
+                                "word": "she",
+                                "start": 5.2799997,
+                                "end": 5.44,
+                                "confidence": 0.99937063
+                            },
+                            {
+                                "word": "said",
+                                "start": 5.44,
+                                "end": 5.7599998,
+                                "confidence": 0.8747005
+                            },
+                            {
+                                "word": "no",
+                                "start": 5.7599998,
+                                "end": 6.0,
+                                "confidence": 0.98398554
+                            },
+                            {
+                                "word": "no",
+                                "start": 6.0,
+                                "end": 6.24,
+                                "confidence": 0.9977692
+                            },
+                            {
+                                "word": "it's",
+                                "start": 6.24,
+                                "end": 6.48,
+                                "confidence": 0.9986875
+                            },
+                            {
+                                "word": "too",
+                                "start": 6.48,
+                                "end": 6.64,
+                                "confidence": 0.9990119
+                            },
+                            {
+                                "word": "cold",
+                                "start": 6.64,
+                                "end": 7.04,
+                                "confidence": 0.99785984
+                            },
+                            {
+                                "word": "nobody",
+                                "start": 7.04,
+                                "end": 7.3599997,
+                                "confidence": 0.99906665
+                            },
+                            {
+                                "word": "will",
+                                "start": 7.3599997,
+                                "end": 7.52,
+                                "confidence": 0.776431
+                            },
+                            {
+                                "word": "go",
+                                "start": 7.52,
+                                "end": 7.68,
+                                "confidence": 0.99972564
+                            },
+                            {
+                                "word": "out",
+                                "start": 7.68,
+                                "end": 7.8399997,
+                                "confidence": 0.99978274
+                            },
+                            {
+                                "word": "there",
+                                "start": 7.8399997,
+                                "end": 8.0,
+                                "confidence": 0.9697866
+                            },
+                            {
+                                "word": "and",
+                                "start": 8.0,
+                                "end": 8.24,
+                                "confidence": 0.9981231
+                            },
+                            {
+                                "word": "i",
+                                "start": 8.24,
+                                "end": 8.4,
+                                "confidence": 0.9994789
+                            },
+                            {
+                                "word": "said",
+                                "start": 8.4,
+                                "end": 8.9,
+                                "confidence": 0.98245084
+                            },
+                            {
+                                "word": "maybe",
+                                "start": 8.96,
+                                "end": 9.28,
+                                "confidence": 0.99845207
+                            },
+                            {
+                                "word": "if",
+                                "start": 9.28,
+                                "end": 9.36,
+                                "confidence": 0.99825555
+                            },
+                            {
+                                "word": "we",
+                                "start": 9.36,
+                                "end": 9.5199995,
+                                "confidence": 0.9996594
+                            },
+                            {
+                                "word": "put",
+                                "start": 9.5199995,
+                                "end": 9.76,
+                                "confidence": 0.9989536
+                            },
+                            {
+                                "word": "some",
+                                "start": 9.76,
+                                "end": 10.0,
+                                "confidence": 0.9992687
+                            },
+                            {
+                                "word": "lights",
+                                "start": 10.0,
+                                "end": 10.24,
+                                "confidence": 0.9994029
+                            },
+                            {
+                                "word": "out",
+                                "start": 10.24,
+                                "end": 10.32,
+                                "confidence": 0.998351
+                            },
+                            {
+                                "word": "there",
+                                "start": 10.32,
+                                "end": 10.559999,
+                                "confidence": 0.9807387
+                            },
+                            {
+                                "word": "they",
+                                "start": 10.559999,
+                                "end": 10.719999,
+                                "confidence": 0.99562657
+                            },
+                            {
+                                "word": "will",
+                                "start": 10.719999,
+                                "end": 11.219999,
+                                "confidence": 0.9916247
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

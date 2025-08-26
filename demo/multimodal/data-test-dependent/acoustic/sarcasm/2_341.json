@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "102591ec-cc24-4541-b559-8e6d685b1ff6",
+        "sha256": "418e932e291aff878393777db9e4ca967aa71a03dc2aa18837e8fe13d0a42fa0",
+        "created": "2025-08-10T16:51:13.244Z",
+        "duration": 5.6946874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "well i gotten judy pregnant i still don't know how that happened",
+                        "confidence": 0.99785405,
+                        "words": [
+                            {
+                                "word": "well",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.6924699
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.24,
+                                "end": 0.32,
+                                "confidence": 0.998838
+                            },
+                            {
+                                "word": "gotten",
+                                "start": 0.32,
+                                "end": 0.71999997,
+                                "confidence": 0.38438815
+                            },
+                            {
+                                "word": "judy",
+                                "start": 0.71999997,
+                                "end": 1.12,
+                                "confidence": 0.9778791
+                            },
+                            {
+                                "word": "pregnant",
+                                "start": 1.12,
+                                "end": 1.62,
+                                "confidence": 0.9929598
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.97273785
+                            },
+                            {
+                                "word": "still",
+                                "start": 4.3199997,
+                                "end": 4.56,
+                                "confidence": 0.9992384
+                            },
+                            {
+                                "word": "don't",
+                                "start": 4.56,
+                                "end": 4.72,
+                                "confidence": 0.9998175
+                            },
+                            {
+                                "word": "know",
+                                "start": 4.72,
+                                "end": 4.88,
+                                "confidence": 0.99785405
+                            },
+                            {
+                                "word": "how",
+                                "start": 4.88,
+                                "end": 5.04,
+                                "confidence": 0.99884146
+                            },
+                            {
+                                "word": "that",
+                                "start": 5.04,
+                                "end": 5.2,
+                                "confidence": 0.9992717
+                            },
+                            {
+                                "word": "happened",
+                                "start": 5.2,
+                                "end": 5.6946874,
+                                "confidence": 0.9947736
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

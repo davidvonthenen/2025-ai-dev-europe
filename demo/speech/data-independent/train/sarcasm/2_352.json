@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e45dd070-74c1-4961-9aa0-33433f5cf732",
+        "sha256": "83c1123b7ebad5f6cc77672578eaa339214711099e5e2ae001dd47ceb43a177b",
+        "created": "2025-08-10T16:44:19.854Z",
+        "duration": 1.879375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "a rose it stands alone",
+                        "confidence": 0.98102283,
+                        "words": [
+                            {
+                                "word": "a",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.4658733
+                            },
+                            {
+                                "word": "rose",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.7922857
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9977743
+                            },
+                            {
+                                "word": "stands",
+                                "start": 0.88,
+                                "end": 1.28,
+                                "confidence": 0.99915504
+                            },
+                            {
+                                "word": "alone",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.98102283
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

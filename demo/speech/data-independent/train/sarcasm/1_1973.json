@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "03588748-5dff-47db-a814-c554e9d7c807",
+        "sha256": "cc5f99da3f57e35dce93228f778ef2c074a696c0403b492c8cfbb4796de51b49",
+        "created": "2025-08-10T17:06:10.547Z",
+        "duration": 4.457375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "eight i hope i'm a waitress at the cheesecake factory for my whole life",
+                        "confidence": 0.99828386,
+                        "words": [
+                            {
+                                "word": "eight",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.78443027
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99786013
+                            },
+                            {
+                                "word": "hope",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99983764
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99828386
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.99685377
+                            },
+                            {
+                                "word": "waitress",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.9999453
+                            },
+                            {
+                                "word": "at",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.99532557
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.63494194
+                            },
+                            {
+                                "word": "cheesecake",
+                                "start": 1.5999999,
+                                "end": 2.0,
+                                "confidence": 0.9999933
+                            },
+                            {
+                                "word": "factory",
+                                "start": 2.0,
+                                "end": 2.3999999,
+                                "confidence": 0.9999732
+                            },
+                            {
+                                "word": "for",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.99826837
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.9998702
+                            },
+                            {
+                                "word": "whole",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.99980813
+                            },
+                            {
+                                "word": "life",
+                                "start": 2.96,
+                                "end": 3.46,
+                                "confidence": 0.9971297
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

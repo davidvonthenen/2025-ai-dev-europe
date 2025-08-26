@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d88d6592-b14b-4b90-adbb-b369ff403d77",
+        "sha256": "4f90972c9b80ac984b260c67886b67d01869ddc4119edb1599e2b9aadf161775",
+        "created": "2025-08-10T17:03:11.377Z",
+        "duration": 1.62,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah what what should i do",
+                        "confidence": 0.99817,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.84313357
+                            },
+                            {
+                                "word": "what",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.9893072
+                            },
+                            {
+                                "word": "what",
+                                "start": 0.24,
+                                "end": 0.32,
+                                "confidence": 0.99790037
+                            },
+                            {
+                                "word": "should",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9992205
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.39999998,
+                                "end": 0.9,
+                                "confidence": 0.9992778
+                            },
+                            {
+                                "word": "do",
+                                "start": 1.1999999,
+                                "end": 1.62,
+                                "confidence": 0.99817
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

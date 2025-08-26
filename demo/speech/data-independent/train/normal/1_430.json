@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "db37b8dc-8ee8-4f8a-8feb-b467a4f1454a",
+        "sha256": "e2e730a19123e1677995f0f391c05985fd8ac09ee34b62c1f4ee28e1ec56dbc7",
+        "created": "2025-08-10T17:17:12.982Z",
+        "duration": 4.18,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "put some feelers out in the meantime listen to this",
+                        "confidence": 0.99535614,
+                        "words": [
+                            {
+                                "word": "put",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.5990236
+                            },
+                            {
+                                "word": "some",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.99535614
+                            },
+                            {
+                                "word": "feelers",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.8760717
+                            },
+                            {
+                                "word": "out",
+                                "start": 0.71999997,
+                                "end": 1.22,
+                                "confidence": 0.98604566
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9962651
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.56,
+                                "end": 2.6399999,
+                                "confidence": 0.99984086
+                            },
+                            {
+                                "word": "meantime",
+                                "start": 2.6399999,
+                                "end": 3.12,
+                                "confidence": 0.99179804
+                            },
+                            {
+                                "word": "listen",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.9990472
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.99887365
+                            },
+                            {
+                                "word": "this",
+                                "start": 3.52,
+                                "end": 4.02,
+                                "confidence": 0.9929447
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

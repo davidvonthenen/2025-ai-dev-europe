@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "568dfec6-386b-4021-a9b4-73de9d285e9c",
+        "sha256": "3592d7723b5d28f65412c00ca29ec5681fe959f177c4feb9a193127076536fcf",
+        "created": "2025-08-10T17:01:37.046Z",
+        "duration": 5.08375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'd miss you if i broke up with you you're just trying to be supportive",
+                        "confidence": 0.9980667,
+                        "words": [
+                            {
+                                "word": "i'd",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.99240947
+                            },
+                            {
+                                "word": "miss",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99901056
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99954945
+                            },
+                            {
+                                "word": "if",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9980667
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9989405
+                            },
+                            {
+                                "word": "broke",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.99924904
+                            },
+                            {
+                                "word": "up",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.9971349
+                            },
+                            {
+                                "word": "with",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99931335
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.9832262
+                            },
+                            {
+                                "word": "you're",
+                                "start": 3.36,
+                                "end": 3.76,
+                                "confidence": 0.7900605
+                            },
+                            {
+                                "word": "just",
+                                "start": 3.76,
+                                "end": 4.0,
+                                "confidence": 0.9996524
+                            },
+                            {
+                                "word": "trying",
+                                "start": 4.0,
+                                "end": 4.24,
+                                "confidence": 0.97908795
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.24,
+                                "end": 4.3199997,
+                                "confidence": 0.9978257
+                            },
+                            {
+                                "word": "be",
+                                "start": 4.3199997,
+                                "end": 4.48,
+                                "confidence": 0.9997315
+                            },
+                            {
+                                "word": "supportive",
+                                "start": 4.48,
+                                "end": 4.98,
+                                "confidence": 0.99621
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

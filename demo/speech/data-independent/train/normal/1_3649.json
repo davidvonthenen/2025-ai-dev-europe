@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ca6eb7e9-4de1-44d0-9705-76015d8e2944",
+        "sha256": "ef185ac35fdf290dfda29a10c4b275c738263c1fd484f9af4b3dfe2a8a531406",
+        "created": "2025-08-10T17:20:38.248Z",
+        "duration": 3.113375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i said i'm inviting you to come with me to stanley's house",
+                        "confidence": 0.99519473,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.5702984
+                            },
+                            {
+                                "word": "said",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.50605524
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.92454123
+                            },
+                            {
+                                "word": "inviting",
+                                "start": 0.64,
+                                "end": 1.14,
+                                "confidence": 0.99935466
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99763215
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.4399999,
+                                "end": 1.52,
+                                "confidence": 0.99519473
+                            },
+                            {
+                                "word": "come",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9994035
+                            },
+                            {
+                                "word": "with",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99818265
+                            },
+                            {
+                                "word": "me",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99910307
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.9897378
+                            },
+                            {
+                                "word": "stanley's",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.97359204
+                            },
+                            {
+                                "word": "house",
+                                "start": 2.8,
+                                "end": 3.113375,
+                                "confidence": 0.7688838
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

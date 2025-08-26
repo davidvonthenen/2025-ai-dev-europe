@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f3f2ee20-6018-48d8-96ba-bd25653c2400",
+        "sha256": "0f0ba1e0fad9f3b1e845ad7823dfdeda598f7f58264e3d2a247dbb576c9f7d03",
+        "created": "2025-08-10T17:10:40.187Z",
+        "duration": 4.948,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah terrific the other astronauts would love to go hurtling through space with a guy named crash",
+                        "confidence": 0.99862075,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.878757
+                            },
+                            {
+                                "word": "terrific",
+                                "start": 0.39999998,
+                                "end": 0.88,
+                                "confidence": 0.8827602
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9983462
+                            },
+                            {
+                                "word": "other",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.99938107
+                            },
+                            {
+                                "word": "astronauts",
+                                "start": 1.28,
+                                "end": 1.68,
+                                "confidence": 0.99862075
+                            },
+                            {
+                                "word": "would",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.99867153
+                            },
+                            {
+                                "word": "love",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9991611
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.08,
+                                "end": 2.1599998,
+                                "confidence": 0.9990085
+                            },
+                            {
+                                "word": "go",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.99949515
+                            },
+                            {
+                                "word": "hurtling",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.95765984
+                            },
+                            {
+                                "word": "through",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9988053
+                            },
+                            {
+                                "word": "space",
+                                "start": 3.1999998,
+                                "end": 3.52,
+                                "confidence": 0.9981117
+                            },
+                            {
+                                "word": "with",
+                                "start": 3.52,
+                                "end": 3.6399999,
+                                "confidence": 0.9964141
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.6399999,
+                                "end": 3.76,
+                                "confidence": 0.9963308
+                            },
+                            {
+                                "word": "guy",
+                                "start": 3.76,
+                                "end": 3.9199998,
+                                "confidence": 0.9998222
+                            },
+                            {
+                                "word": "named",
+                                "start": 3.9199998,
+                                "end": 4.3199997,
+                                "confidence": 0.9989598
+                            },
+                            {
+                                "word": "crash",
+                                "start": 4.3199997,
+                                "end": 4.8199997,
+                                "confidence": 0.97744334
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "48137bff-ebdb-4e23-bbd4-d149283db30d",
+        "sha256": "c0f6ed52a86dd1c749b29685c3c00d5b9cf3de13c019e54f35907c2638459550",
+        "created": "2025-08-10T17:13:37.613Z",
+        "duration": 3.753375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "elaine frequented by liars like you you big liar",
+                        "confidence": 0.9972652,
+                        "words": [
+                            {
+                                "word": "elaine",
+                                "start": 0.08,
+                                "end": 0.48,
+                                "confidence": 0.31855258
+                            },
+                            {
+                                "word": "frequented",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9984071
+                            },
+                            {
+                                "word": "by",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9973013
+                            },
+                            {
+                                "word": "liars",
+                                "start": 1.1999999,
+                                "end": 1.5999999,
+                                "confidence": 0.9993391
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.50676423
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.95646906
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.998409
+                            },
+                            {
+                                "word": "big",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.9972652
+                            },
+                            {
+                                "word": "liar",
+                                "start": 2.6399999,
+                                "end": 3.1399999,
+                                "confidence": 0.97768104
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

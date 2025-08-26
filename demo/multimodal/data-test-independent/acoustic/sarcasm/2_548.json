@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d68834d0-b0e9-44b2-8623-f71683212d6f",
+        "sha256": "348c819412ef09ab22e56e2d521e543fd0d84ecab6b460d3d8308c3d1a66b012",
+        "created": "2025-08-10T16:46:07.327Z",
+        "duration": 2.26,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "almost but first we gotta start",
+                        "confidence": 0.8854695,
+                        "words": [
+                            {
+                                "word": "almost",
+                                "start": 0.24,
+                                "end": 0.71999997,
+                                "confidence": 0.7121243
+                            },
+                            {
+                                "word": "but",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9970214
+                            },
+                            {
+                                "word": "first",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.8854695
+                            },
+                            {
+                                "word": "we",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.6204214
+                            },
+                            {
+                                "word": "gotta",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.63674515
+                            },
+                            {
+                                "word": "start",
+                                "start": 1.5999999,
+                                "end": 2.1,
+                                "confidence": 0.91295296
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4b1ea3c0-a46c-4a5a-8160-93456caf8b60",
+        "sha256": "e23bd08281a91523fb719f9e2c24cf5d755f617721fd6bc948b0f119c9fdd330",
+        "created": "2025-08-10T17:01:33.735Z",
+        "duration": 3.156,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "so ross how how did it go with bonnie",
+                        "confidence": 0.99761164,
+                        "words": [
+                            {
+                                "word": "so",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.8961812
+                            },
+                            {
+                                "word": "ross",
+                                "start": 0.32,
+                                "end": 0.71999997,
+                                "confidence": 0.9388164
+                            },
+                            {
+                                "word": "how",
+                                "start": 0.71999997,
+                                "end": 1.22,
+                                "confidence": 0.9844177
+                            },
+                            {
+                                "word": "how",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.9975986
+                            },
+                            {
+                                "word": "did",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.99761164
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.1599998,
+                                "end": 2.24,
+                                "confidence": 0.9994789
+                            },
+                            {
+                                "word": "go",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9996331
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9994411
+                            },
+                            {
+                                "word": "bonnie",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.99457955
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

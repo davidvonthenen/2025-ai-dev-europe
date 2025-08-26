@@ -1,0 +1,148 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "11023b52-db1a-4a6c-b8dc-3ae78bb4a46f",
+        "sha256": "b8da7ca7f43f1f04dcc37d2edd8e1d50f12cb4435c6ddf1a257ca3cec56564aa",
+        "created": "2025-08-10T16:43:16.044Z",
+        "duration": 6.3144374,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh blanche i'm worried about whether michael jackson will be able to buy the remains of the elephant man",
+                        "confidence": 0.99928147,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.6780844
+                            },
+                            {
+                                "word": "blanche",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.8498395
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9979992
+                            },
+                            {
+                                "word": "worried",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9992906
+                            },
+                            {
+                                "word": "about",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9995334
+                            },
+                            {
+                                "word": "whether",
+                                "start": 1.4399999,
+                                "end": 1.76,
+                                "confidence": 0.9997373
+                            },
+                            {
+                                "word": "michael",
+                                "start": 1.76,
+                                "end": 2.1599998,
+                                "confidence": 0.9985127
+                            },
+                            {
+                                "word": "jackson",
+                                "start": 2.1599998,
+                                "end": 2.6399999,
+                                "confidence": 0.9998222
+                            },
+                            {
+                                "word": "will",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.99931395
+                            },
+                            {
+                                "word": "be",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.99955994
+                            },
+                            {
+                                "word": "able",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9997489
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.1999998,
+                                "end": 3.28,
+                                "confidence": 0.99928147
+                            },
+                            {
+                                "word": "buy",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.9993358
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.52,
+                                "end": 3.76,
+                                "confidence": 0.9992168
+                            },
+                            {
+                                "word": "remains",
+                                "start": 3.76,
+                                "end": 4.16,
+                                "confidence": 0.99962807
+                            },
+                            {
+                                "word": "of",
+                                "start": 4.16,
+                                "end": 4.24,
+                                "confidence": 0.99901783
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.24,
+                                "end": 4.48,
+                                "confidence": 0.9984627
+                            },
+                            {
+                                "word": "elephant",
+                                "start": 4.48,
+                                "end": 4.96,
+                                "confidence": 0.96992224
+                            },
+                            {
+                                "word": "man",
+                                "start": 4.96,
+                                "end": 5.46,
+                                "confidence": 0.8219036
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

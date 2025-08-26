@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a4ff9bc5-c306-4851-8edf-99638df9f2ef",
+        "sha256": "2cb3cf5d104be0bb82ab09b1bce5b55b59902c60ffd2c425f54555774efb41ce",
+        "created": "2025-08-10T16:45:49.416Z",
+        "duration": 3.249375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "neat i'm gonna die alone",
+                        "confidence": 0.9972375,
+                        "words": [
+                            {
+                                "word": "neat",
+                                "start": 0.24,
+                                "end": 0.74,
+                                "confidence": 0.97778934
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9972375
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.96466076
+                            },
+                            {
+                                "word": "die",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99732995
+                            },
+                            {
+                                "word": "alone",
+                                "start": 2.08,
+                                "end": 2.58,
+                                "confidence": 0.9979851
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

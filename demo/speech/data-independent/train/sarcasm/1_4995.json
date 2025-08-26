@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "950b912d-82b9-49ea-b863-5a2dfdc22a0e",
+        "sha256": "6c3d90f8ca57a2f63f2c9529e454815420598c0d98f068d617f749cc3eb9d463",
+        "created": "2025-08-10T17:06:35.306Z",
+        "duration": 4.308,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "hey you taught me something who would have thought it",
+                        "confidence": 0.9949071,
+                        "words": [
+                            {
+                                "word": "hey",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.880854
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9977047
+                            },
+                            {
+                                "word": "taught",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9949071
+                            },
+                            {
+                                "word": "me",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.99987197
+                            },
+                            {
+                                "word": "something",
+                                "start": 1.12,
+                                "end": 1.62,
+                                "confidence": 0.99829483
+                            },
+                            {
+                                "word": "who",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.98515457
+                            },
+                            {
+                                "word": "would",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.97313964
+                            },
+                            {
+                                "word": "have",
+                                "start": 3.4399998,
+                                "end": 3.52,
+                                "confidence": 0.5340113
+                            },
+                            {
+                                "word": "thought",
+                                "start": 3.52,
+                                "end": 3.76,
+                                "confidence": 0.998672
+                            },
+                            {
+                                "word": "it",
+                                "start": 3.76,
+                                "end": 4.26,
+                                "confidence": 0.9939352
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

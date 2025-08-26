@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "79384977-32ec-416c-a807-68113a0a861e",
+        "sha256": "320fc840ee700d83e5378cc1f6b39844c2a6232a6e2067243dc4559e19da91f3",
+        "created": "2025-08-10T16:42:56.896Z",
+        "duration": 2.18125,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "rose that you should do",
+                        "confidence": 0.96232355,
+                        "words": [
+                            {
+                                "word": "rose",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.61723423
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9988366
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.8953529
+                            },
+                            {
+                                "word": "should",
+                                "start": 0.88,
+                                "end": 1.13,
+                                "confidence": 0.99855083
+                            },
+                            {
+                                "word": "do",
+                                "start": 1.13,
+                                "end": 1.63,
+                                "confidence": 0.96232355
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "0d291bfd-d6de-4c43-b1a9-fa308a43661b",
+        "sha256": "8dddb8c05ccd3185c0aa294af3c9f17ac52a4c9e15cda42122bcc4fc9d445d3a",
+        "created": "2025-08-10T17:09:43.187Z",
+        "duration": 5.225375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "too as soon as she flies into california airspace i'll feel the disturbance in the force",
+                        "confidence": 0.99614006,
+                        "words": [
+                            {
+                                "word": "too",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.63707376
+                            },
+                            {
+                                "word": "as",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.98466694
+                            },
+                            {
+                                "word": "soon",
+                                "start": 0.71999997,
+                                "end": 0.79999995,
+                                "confidence": 0.9994437
+                            },
+                            {
+                                "word": "as",
+                                "start": 0.79999995,
+                                "end": 0.88,
+                                "confidence": 0.83513147
+                            },
+                            {
+                                "word": "she",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9992749
+                            },
+                            {
+                                "word": "flies",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.99614006
+                            },
+                            {
+                                "word": "into",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9171436
+                            },
+                            {
+                                "word": "california",
+                                "start": 1.5999999,
+                                "end": 2.1,
+                                "confidence": 0.9979601
+                            },
+                            {
+                                "word": "airspace",
+                                "start": 2.1599998,
+                                "end": 2.6399999,
+                                "confidence": 0.97506595
+                            },
+                            {
+                                "word": "i'll",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9971608
+                            },
+                            {
+                                "word": "feel",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.99719656
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.8150109
+                            },
+                            {
+                                "word": "disturbance",
+                                "start": 3.1999998,
+                                "end": 3.6,
+                                "confidence": 0.99962234
+                            },
+                            {
+                                "word": "in",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.9969056
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.76,
+                                "end": 3.84,
+                                "confidence": 0.9988771
+                            },
+                            {
+                                "word": "force",
+                                "start": 3.84,
+                                "end": 4.34,
+                                "confidence": 0.926052
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

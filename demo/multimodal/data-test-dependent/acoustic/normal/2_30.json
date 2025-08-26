@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4921dfab-4d90-4db9-a3a2-73a064f5fc4e",
+        "sha256": "9316fcbd55c0688b06234c26e58cfa7db5f48f2289ce8ece284612c66c241298",
+        "created": "2025-08-10T16:57:22.232Z",
+        "duration": 1.9186875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "so how'd it go",
+                        "confidence": 0.9978866,
+                        "words": [
+                            {
+                                "word": "so",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.49787712
+                            },
+                            {
+                                "word": "how'd",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.91231513
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.64,
+                                "end": 0.89,
+                                "confidence": 0.9978866
+                            },
+                            {
+                                "word": "go",
+                                "start": 0.89,
+                                "end": 1.39,
+                                "confidence": 0.9985858
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

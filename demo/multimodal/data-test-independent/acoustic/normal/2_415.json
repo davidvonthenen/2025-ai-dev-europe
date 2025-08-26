@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "cfe2730d-4446-46e5-a15f-cbf1ac6a924a",
+        "sha256": "2ceb8e71315c721b299b8292d1103080518515c2761c1421c3a9ccbb226c936d",
+        "created": "2025-08-10T16:55:16.034Z",
+        "duration": 3.4546876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "chloe switch with me there's some guys here who got a crush on you",
+                        "confidence": 0.9952721,
+                        "words": [
+                            {
+                                "word": "chloe",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.81327236
+                            },
+                            {
+                                "word": "switch",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9927751
+                            },
+                            {
+                                "word": "with",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.99953747
+                            },
+                            {
+                                "word": "me",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.99389476
+                            },
+                            {
+                                "word": "there's",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9724257
+                            },
+                            {
+                                "word": "some",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99852943
+                            },
+                            {
+                                "word": "guys",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9990959
+                            },
+                            {
+                                "word": "here",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.93908745
+                            },
+                            {
+                                "word": "who",
+                                "start": 2.08,
+                                "end": 2.1599998,
+                                "confidence": 0.59894484
+                            },
+                            {
+                                "word": "got",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.94474745
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.32,
+                                "end": 2.3999999,
+                                "confidence": 0.9952721
+                            },
+                            {
+                                "word": "crush",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.999961
+                            },
+                            {
+                                "word": "on",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.9994204
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.9959897
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

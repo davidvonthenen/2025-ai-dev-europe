@@ -1,0 +1,214 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a88364dc-be3b-48af-a082-9f5786e71eaa",
+        "sha256": "b17122fd8f3d9d214f0c4b64ed27744aba12d4ab78f39e1a678ef40354b3b29c",
+        "created": "2025-08-10T16:52:07.945Z",
+        "duration": 8.334562,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "too long he's not right for the part so if i suggest to my bosses they're gonna think i'm an idiot and that's something they should learn on their own",
+                        "confidence": 0.99651694,
+                        "words": [
+                            {
+                                "word": "too",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.65495074
+                            },
+                            {
+                                "word": "long",
+                                "start": 0.24,
+                                "end": 0.56,
+                                "confidence": 0.98670137
+                            },
+                            {
+                                "word": "he's",
+                                "start": 0.56,
+                                "end": 0.88,
+                                "confidence": 0.97523344
+                            },
+                            {
+                                "word": "not",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.99940634
+                            },
+                            {
+                                "word": "right",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.99731916
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.99929726
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.68,
+                                "end": 1.76,
+                                "confidence": 0.9989353
+                            },
+                            {
+                                "word": "part",
+                                "start": 1.76,
+                                "end": 2.08,
+                                "confidence": 0.7863002
+                            },
+                            {
+                                "word": "so",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.99382764
+                            },
+                            {
+                                "word": "if",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.97283834
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.3999999,
+                                "end": 2.48,
+                                "confidence": 0.9954632
+                            },
+                            {
+                                "word": "suggest",
+                                "start": 2.48,
+                                "end": 2.8799999,
+                                "confidence": 0.9933721
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.8799999,
+                                "end": 2.96,
+                                "confidence": 0.9467403
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.99706346
+                            },
+                            {
+                                "word": "bosses",
+                                "start": 3.12,
+                                "end": 3.4399998,
+                                "confidence": 0.96481586
+                            },
+                            {
+                                "word": "they're",
+                                "start": 3.4399998,
+                                "end": 3.52,
+                                "confidence": 0.9861846
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 3.52,
+                                "end": 3.76,
+                                "confidence": 0.9758076
+                            },
+                            {
+                                "word": "think",
+                                "start": 3.76,
+                                "end": 3.9199998,
+                                "confidence": 0.9975746
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 3.9199998,
+                                "end": 4.08,
+                                "confidence": 0.9974932
+                            },
+                            {
+                                "word": "an",
+                                "start": 4.08,
+                                "end": 4.24,
+                                "confidence": 0.99896646
+                            },
+                            {
+                                "word": "idiot",
+                                "start": 4.24,
+                                "end": 4.74,
+                                "confidence": 0.74196315
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.7999997,
+                                "end": 4.96,
+                                "confidence": 0.9733584
+                            },
+                            {
+                                "word": "that's",
+                                "start": 4.96,
+                                "end": 5.2,
+                                "confidence": 0.9989487
+                            },
+                            {
+                                "word": "something",
+                                "start": 5.2,
+                                "end": 5.52,
+                                "confidence": 0.9996062
+                            },
+                            {
+                                "word": "they",
+                                "start": 5.52,
+                                "end": 5.6,
+                                "confidence": 0.99651694
+                            },
+                            {
+                                "word": "should",
+                                "start": 5.6,
+                                "end": 5.8399997,
+                                "confidence": 0.9998294
+                            },
+                            {
+                                "word": "learn",
+                                "start": 5.8399997,
+                                "end": 6.08,
+                                "confidence": 0.99947375
+                            },
+                            {
+                                "word": "on",
+                                "start": 6.08,
+                                "end": 6.16,
+                                "confidence": 0.99879164
+                            },
+                            {
+                                "word": "their",
+                                "start": 6.16,
+                                "end": 6.3199997,
+                                "confidence": 0.99936503
+                            },
+                            {
+                                "word": "own",
+                                "start": 6.3199997,
+                                "end": 6.8199997,
+                                "confidence": 0.99656796
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e82a0f8c-5dd6-47d3-9421-e0cea9fbf894",
+        "sha256": "ab6ebd6d499be155280f2adef46e92f1f702e486de4ca2a0740db5015fbb90fb",
+        "created": "2025-08-10T16:49:51.117Z",
+        "duration": 9.472313,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "a jamestown colony of virginia you see king george is giving us the lands",
+                        "confidence": 0.9866096,
+                        "words": [
+                            {
+                                "word": "a",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.6039143
+                            },
+                            {
+                                "word": "jamestown",
+                                "start": 0.24,
+                                "end": 0.71999997,
+                                "confidence": 0.9984382
+                            },
+                            {
+                                "word": "colony",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.7897689
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9617359
+                            },
+                            {
+                                "word": "virginia",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.9866096
+                            },
+                            {
+                                "word": "you",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.9614964
+                            },
+                            {
+                                "word": "see",
+                                "start": 4.16,
+                                "end": 4.4,
+                                "confidence": 0.7605181
+                            },
+                            {
+                                "word": "king",
+                                "start": 4.4,
+                                "end": 4.64,
+                                "confidence": 0.8476767
+                            },
+                            {
+                                "word": "george",
+                                "start": 4.64,
+                                "end": 4.88,
+                                "confidence": 0.99986005
+                            },
+                            {
+                                "word": "is",
+                                "start": 4.88,
+                                "end": 5.12,
+                                "confidence": 0.9972723
+                            },
+                            {
+                                "word": "giving",
+                                "start": 5.12,
+                                "end": 5.2799997,
+                                "confidence": 0.99942195
+                            },
+                            {
+                                "word": "us",
+                                "start": 5.2799997,
+                                "end": 5.44,
+                                "confidence": 0.9989459
+                            },
+                            {
+                                "word": "the",
+                                "start": 5.44,
+                                "end": 5.68,
+                                "confidence": 0.9963104
+                            },
+                            {
+                                "word": "lands",
+                                "start": 5.68,
+                                "end": 6.18,
+                                "confidence": 0.5482758
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,208 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "15f2a7e3-e4c1-491a-80f1-bc6920a12ac6",
+        "sha256": "d6c36b5527ec33e48c1b32dea734c9a2be65df88240074763c32918dd21ecd28",
+        "created": "2025-08-10T16:48:05.201Z",
+        "duration": 13.3965,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "they were huge when she sneezed bats flew out of them come on they were not that huge i'm telling you she leaned back i could see her brain",
+                        "confidence": 0.9961188,
+                        "words": [
+                            {
+                                "word": "they",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9829358
+                            },
+                            {
+                                "word": "were",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.99866295
+                            },
+                            {
+                                "word": "huge",
+                                "start": 2.1599998,
+                                "end": 2.6599998,
+                                "confidence": 0.9856909
+                            },
+                            {
+                                "word": "when",
+                                "start": 4.24,
+                                "end": 4.4,
+                                "confidence": 0.7326271
+                            },
+                            {
+                                "word": "she",
+                                "start": 4.4,
+                                "end": 4.64,
+                                "confidence": 0.8709031
+                            },
+                            {
+                                "word": "sneezed",
+                                "start": 4.64,
+                                "end": 5.14,
+                                "confidence": 0.9950649
+                            },
+                            {
+                                "word": "bats",
+                                "start": 5.2799997,
+                                "end": 5.6,
+                                "confidence": 0.99868566
+                            },
+                            {
+                                "word": "flew",
+                                "start": 5.6,
+                                "end": 5.8399997,
+                                "confidence": 0.99958986
+                            },
+                            {
+                                "word": "out",
+                                "start": 5.8399997,
+                                "end": 6.0,
+                                "confidence": 0.99956757
+                            },
+                            {
+                                "word": "of",
+                                "start": 6.0,
+                                "end": 6.08,
+                                "confidence": 0.9989617
+                            },
+                            {
+                                "word": "them",
+                                "start": 6.08,
+                                "end": 6.58,
+                                "confidence": 0.9959127
+                            },
+                            {
+                                "word": "come",
+                                "start": 7.44,
+                                "end": 7.68,
+                                "confidence": 0.56467503
+                            },
+                            {
+                                "word": "on",
+                                "start": 7.68,
+                                "end": 7.8399997,
+                                "confidence": 0.96801615
+                            },
+                            {
+                                "word": "they",
+                                "start": 7.8399997,
+                                "end": 8.0,
+                                "confidence": 0.9967404
+                            },
+                            {
+                                "word": "were",
+                                "start": 8.0,
+                                "end": 8.32,
+                                "confidence": 0.9960847
+                            },
+                            {
+                                "word": "not",
+                                "start": 8.32,
+                                "end": 8.639999,
+                                "confidence": 0.99888927
+                            },
+                            {
+                                "word": "that",
+                                "start": 8.639999,
+                                "end": 8.96,
+                                "confidence": 0.99445516
+                            },
+                            {
+                                "word": "huge",
+                                "start": 8.96,
+                                "end": 9.46,
+                                "confidence": 0.99930084
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 9.5199995,
+                                "end": 9.679999,
+                                "confidence": 0.9983822
+                            },
+                            {
+                                "word": "telling",
+                                "start": 9.679999,
+                                "end": 9.92,
+                                "confidence": 0.99963176
+                            },
+                            {
+                                "word": "you",
+                                "start": 9.92,
+                                "end": 10.16,
+                                "confidence": 0.79741895
+                            },
+                            {
+                                "word": "she",
+                                "start": 10.16,
+                                "end": 10.4,
+                                "confidence": 0.99459153
+                            },
+                            {
+                                "word": "leaned",
+                                "start": 10.4,
+                                "end": 10.639999,
+                                "confidence": 0.9933349
+                            },
+                            {
+                                "word": "back",
+                                "start": 10.639999,
+                                "end": 10.88,
+                                "confidence": 0.9313475
+                            },
+                            {
+                                "word": "i",
+                                "start": 10.88,
+                                "end": 11.04,
+                                "confidence": 0.9995592
+                            },
+                            {
+                                "word": "could",
+                                "start": 11.04,
+                                "end": 11.36,
+                                "confidence": 0.998648
+                            },
+                            {
+                                "word": "see",
+                                "start": 11.36,
+                                "end": 11.759999,
+                                "confidence": 0.9990677
+                            },
+                            {
+                                "word": "her",
+                                "start": 11.759999,
+                                "end": 12.16,
+                                "confidence": 0.9997135
+                            },
+                            {
+                                "word": "brain",
+                                "start": 12.16,
+                                "end": 12.66,
+                                "confidence": 0.9961188
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

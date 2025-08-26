@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "53e5b58f-9af2-4699-8b3c-6e2530d2c612",
+        "sha256": "2ab5540fa15fd4079d1c828e8b76553905d3715510dc301400dfef7c0a36a7e0",
+        "created": "2025-08-10T16:58:03.896Z",
+        "duration": 3.4815626,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yes you can you're thinking about time you can't go back in time",
+                        "confidence": 0.9964767,
+                        "words": [
+                            {
+                                "word": "yes",
+                                "start": 0.32,
+                                "end": 0.56,
+                                "confidence": 0.8077056
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.56,
+                                "end": 0.71999997,
+                                "confidence": 0.872035
+                            },
+                            {
+                                "word": "can",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99354863
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9937645
+                            },
+                            {
+                                "word": "thinking",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.9987883
+                            },
+                            {
+                                "word": "about",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.99890995
+                            },
+                            {
+                                "word": "time",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.9915722
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.1599998,
+                                "end": 2.24,
+                                "confidence": 0.9964767
+                            },
+                            {
+                                "word": "can't",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.99967927
+                            },
+                            {
+                                "word": "go",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99943763
+                            },
+                            {
+                                "word": "back",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.9995654
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.8,
+                                "end": 3.12,
+                                "confidence": 0.9982191
+                            },
+                            {
+                                "word": "time",
+                                "start": 3.12,
+                                "end": 3.4815626,
+                                "confidence": 0.9948307
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

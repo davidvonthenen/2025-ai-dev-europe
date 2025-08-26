@@ -1,0 +1,166 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "95a2f501-5fc3-4e5f-b04b-5443210284d2",
+        "sha256": "dfd4452ad352426f3e05e3a263a161159b03a5816c6e8eb40cd8edb31e1bd4c4",
+        "created": "2025-08-10T17:10:19.351Z",
+        "duration": 5.0546875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay here's an idea what if i change my name and go live with my cousin and her husband avi in israel",
+                        "confidence": 0.99861944,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.5316602
+                            },
+                            {
+                                "word": "here's",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9973747
+                            },
+                            {
+                                "word": "an",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99915016
+                            },
+                            {
+                                "word": "idea",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9607593
+                            },
+                            {
+                                "word": "what",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9988462
+                            },
+                            {
+                                "word": "if",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9991394
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.9950223
+                            },
+                            {
+                                "word": "change",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9958055
+                            },
+                            {
+                                "word": "my",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9993375
+                            },
+                            {
+                                "word": "name",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9999082
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.24,
+                                "end": 2.32,
+                                "confidence": 0.9763114
+                            },
+                            {
+                                "word": "go",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.9994155
+                            },
+                            {
+                                "word": "live",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9993544
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9990596
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.8799999,
+                                "end": 2.96,
+                                "confidence": 0.99877137
+                            },
+                            {
+                                "word": "cousin",
+                                "start": 2.96,
+                                "end": 3.28,
+                                "confidence": 0.9997296
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.28,
+                                "end": 3.36,
+                                "confidence": 0.9980527
+                            },
+                            {
+                                "word": "her",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.99801385
+                            },
+                            {
+                                "word": "husband",
+                                "start": 3.52,
+                                "end": 3.9199998,
+                                "confidence": 0.8359319
+                            },
+                            {
+                                "word": "avi",
+                                "start": 3.9199998,
+                                "end": 4.24,
+                                "confidence": 0.9467729
+                            },
+                            {
+                                "word": "in",
+                                "start": 4.24,
+                                "end": 4.4,
+                                "confidence": 0.99861944
+                            },
+                            {
+                                "word": "israel",
+                                "start": 4.4,
+                                "end": 4.9,
+                                "confidence": 0.9919422
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

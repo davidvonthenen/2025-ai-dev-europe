@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a79f7c4a-f102-4e5d-8739-74371ac4407a",
+        "sha256": "d52dfa36cdcfe3a4a6e0f5a0b5c07147795040e27f5bdb4b8e4267f5bac9c051",
+        "created": "2025-08-10T16:56:06.993Z",
+        "duration": 2.985375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah it would",
+                        "confidence": 0.8042031,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 1.4399999,
+                                "end": 1.76,
+                                "confidence": 0.8042031
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.76,
+                                "end": 2.01,
+                                "confidence": 0.5891589
+                            },
+                            {
+                                "word": "would",
+                                "start": 2.01,
+                                "end": 2.51,
+                                "confidence": 0.9900677
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

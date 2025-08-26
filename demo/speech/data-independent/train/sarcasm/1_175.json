@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "bce1f015-cfe1-401f-9f63-eef8ce820b7b",
+        "sha256": "bc3e9177c7a1a621ee3cc7ea64a7e32c555e7793a20c76c9e8f9f729da2cf46b",
+        "created": "2025-08-10T17:04:29.678Z",
+        "duration": 6.9746876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "if you're compiling a mix cd for double suicide oh i hope that scratching post is for you",
+                        "confidence": 0.9942616,
+                        "words": [
+                            {
+                                "word": "if",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.500957
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.99253374
+                            },
+                            {
+                                "word": "compiling",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.9951441
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.79999995,
+                                "end": 0.88,
+                                "confidence": 0.998209
+                            },
+                            {
+                                "word": "mix",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.47732407
+                            },
+                            {
+                                "word": "cd",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.90625167
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9993181
+                            },
+                            {
+                                "word": "double",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.43078747
+                            },
+                            {
+                                "word": "suicide",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.9942616
+                            },
+                            {
+                                "word": "oh",
+                                "start": 4.08,
+                                "end": 4.56,
+                                "confidence": 0.6988574
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.56,
+                                "end": 4.72,
+                                "confidence": 0.99706
+                            },
+                            {
+                                "word": "hope",
+                                "start": 4.72,
+                                "end": 5.04,
+                                "confidence": 0.99937063
+                            },
+                            {
+                                "word": "that",
+                                "start": 5.04,
+                                "end": 5.2799997,
+                                "confidence": 0.9979481
+                            },
+                            {
+                                "word": "scratching",
+                                "start": 5.2799997,
+                                "end": 5.7599998,
+                                "confidence": 0.9902874
+                            },
+                            {
+                                "word": "post",
+                                "start": 5.7599998,
+                                "end": 6.08,
+                                "confidence": 0.998248
+                            },
+                            {
+                                "word": "is",
+                                "start": 6.08,
+                                "end": 6.16,
+                                "confidence": 0.9985607
+                            },
+                            {
+                                "word": "for",
+                                "start": 6.16,
+                                "end": 6.3999996,
+                                "confidence": 0.9994899
+                            },
+                            {
+                                "word": "you",
+                                "start": 6.3999996,
+                                "end": 6.8999996,
+                                "confidence": 0.9742433
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

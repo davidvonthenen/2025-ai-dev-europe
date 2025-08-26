@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b6d8a8ae-1aa0-4ed5-9650-745581d2cddb",
+        "sha256": "9b32d1e8f5738efc01f6a4aac3939181097453aaa2cc861f2f15caa5825d758e",
+        "created": "2025-08-10T17:19:04.811Z",
+        "duration": 3.625375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i don't know perhaps somebody took it off the carousel by mistake",
+                        "confidence": 0.99816114,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.4628358
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9928733
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.9797127
+                            },
+                            {
+                                "word": "perhaps",
+                                "start": 0.79999995,
+                                "end": 1.28,
+                                "confidence": 0.99910307
+                            },
+                            {
+                                "word": "somebody",
+                                "start": 1.28,
+                                "end": 1.68,
+                                "confidence": 0.95641077
+                            },
+                            {
+                                "word": "took",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99903417
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.9985482
+                            },
+                            {
+                                "word": "off",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.99816114
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.9952428
+                            },
+                            {
+                                "word": "carousel",
+                                "start": 2.24,
+                                "end": 2.6399999,
+                                "confidence": 0.9995314
+                            },
+                            {
+                                "word": "by",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9992415
+                            },
+                            {
+                                "word": "mistake",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.7580253
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

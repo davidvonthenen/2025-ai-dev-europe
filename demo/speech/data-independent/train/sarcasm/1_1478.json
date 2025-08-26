@@ -1,0 +1,148 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "33993688-2276-4c30-be7a-3ddd2db11482",
+        "sha256": "97e4287b99986cbcb75cf6dec355dc2af04f1209fa628f7b3a3deb76ee0dff54",
+        "created": "2025-08-10T17:02:08.674Z",
+        "duration": 9.3,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "missus giselle wolowitz is sensitive to chlorine lucky for her i like my fashion models pruney and bug eyed",
+                        "confidence": 0.9939606,
+                        "words": [
+                            {
+                                "word": "missus",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.76573205
+                            },
+                            {
+                                "word": "giselle",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.8785469
+                            },
+                            {
+                                "word": "wolowitz",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.928459
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.9864824
+                            },
+                            {
+                                "word": "sensitive",
+                                "start": 1.76,
+                                "end": 2.08,
+                                "confidence": 0.99830306
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.9998018
+                            },
+                            {
+                                "word": "chlorine",
+                                "start": 2.32,
+                                "end": 2.82,
+                                "confidence": 0.9939606
+                            },
+                            {
+                                "word": "lucky",
+                                "start": 4.64,
+                                "end": 5.04,
+                                "confidence": 0.9897428
+                            },
+                            {
+                                "word": "for",
+                                "start": 5.04,
+                                "end": 5.2799997,
+                                "confidence": 0.9995427
+                            },
+                            {
+                                "word": "her",
+                                "start": 5.2799997,
+                                "end": 5.52,
+                                "confidence": 0.9564141
+                            },
+                            {
+                                "word": "i",
+                                "start": 5.52,
+                                "end": 5.6,
+                                "confidence": 0.99962604
+                            },
+                            {
+                                "word": "like",
+                                "start": 5.6,
+                                "end": 5.8399997,
+                                "confidence": 0.99817157
+                            },
+                            {
+                                "word": "my",
+                                "start": 5.8399997,
+                                "end": 6.0,
+                                "confidence": 0.9994593
+                            },
+                            {
+                                "word": "fashion",
+                                "start": 6.0,
+                                "end": 6.3999996,
+                                "confidence": 0.99974483
+                            },
+                            {
+                                "word": "models",
+                                "start": 6.3999996,
+                                "end": 6.8799996,
+                                "confidence": 0.9932086
+                            },
+                            {
+                                "word": "pruney",
+                                "start": 6.8799996,
+                                "end": 7.3599997,
+                                "confidence": 0.86514044
+                            },
+                            {
+                                "word": "and",
+                                "start": 7.3599997,
+                                "end": 7.6,
+                                "confidence": 0.998351
+                            },
+                            {
+                                "word": "bug",
+                                "start": 7.6,
+                                "end": 7.8399997,
+                                "confidence": 0.9758446
+                            },
+                            {
+                                "word": "eyed",
+                                "start": 7.8399997,
+                                "end": 8.34,
+                                "confidence": 0.9955629
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

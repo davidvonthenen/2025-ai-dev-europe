@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "0a0c77ad-1651-4222-9c8a-07733ac43583",
+        "sha256": "233c2222031355e74ab198a5957dc9b16781af538401529ca1291e21d8071c1a",
+        "created": "2025-08-10T16:58:21.613Z",
+        "duration": 9.634875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "a lonely gray couch oh look cried ned and then the kingdom was his forever the",
+                        "confidence": 0.9674384,
+                        "words": [
+                            {
+                                "word": "a",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.84331864
+                            },
+                            {
+                                "word": "lonely",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.99372053
+                            },
+                            {
+                                "word": "gray",
+                                "start": 0.96,
+                                "end": 1.36,
+                                "confidence": 0.87679726
+                            },
+                            {
+                                "word": "couch",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.9800331
+                            },
+                            {
+                                "word": "oh",
+                                "start": 4.56,
+                                "end": 4.88,
+                                "confidence": 0.8720511
+                            },
+                            {
+                                "word": "look",
+                                "start": 4.88,
+                                "end": 5.2,
+                                "confidence": 0.83506805
+                            },
+                            {
+                                "word": "cried",
+                                "start": 5.2,
+                                "end": 5.52,
+                                "confidence": 0.9227635
+                            },
+                            {
+                                "word": "ned",
+                                "start": 5.52,
+                                "end": 6.02,
+                                "confidence": 0.76091677
+                            },
+                            {
+                                "word": "and",
+                                "start": 7.6,
+                                "end": 7.8399997,
+                                "confidence": 0.9674384
+                            },
+                            {
+                                "word": "then",
+                                "start": 7.8399997,
+                                "end": 8.0,
+                                "confidence": 0.96985435
+                            },
+                            {
+                                "word": "the",
+                                "start": 8.0,
+                                "end": 8.16,
+                                "confidence": 0.9872335
+                            },
+                            {
+                                "word": "kingdom",
+                                "start": 8.16,
+                                "end": 8.48,
+                                "confidence": 0.9850922
+                            },
+                            {
+                                "word": "was",
+                                "start": 8.48,
+                                "end": 8.559999,
+                                "confidence": 0.99768126
+                            },
+                            {
+                                "word": "his",
+                                "start": 8.559999,
+                                "end": 8.8,
+                                "confidence": 0.98159593
+                            },
+                            {
+                                "word": "forever",
+                                "start": 8.8,
+                                "end": 9.2,
+                                "confidence": 0.8592097
+                            },
+                            {
+                                "word": "the",
+                                "start": 9.2,
+                                "end": 9.634875,
+                                "confidence": 0.6025333
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

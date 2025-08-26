@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2eddbbd7-9517-4f5b-a7dc-90d3712a97ee",
+        "sha256": "5f033520e2f1baf34637d230fbabe6572018544b82fb7c38801945e4ff921176",
+        "created": "2025-08-10T16:46:58.376Z",
+        "duration": 2.39025,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'm sorry we don't have your sheep",
+                        "confidence": 0.94231594,
+                        "words": [
+                            {
+                                "word": "i'm",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.9071902
+                            },
+                            {
+                                "word": "sorry",
+                                "start": 0.39999998,
+                                "end": 0.9,
+                                "confidence": 0.79169023
+                            },
+                            {
+                                "word": "we",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.65482104
+                            },
+                            {
+                                "word": "don't",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.94231594
+                            },
+                            {
+                                "word": "have",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.99850804
+                            },
+                            {
+                                "word": "your",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.99809426
+                            },
+                            {
+                                "word": "sheep",
+                                "start": 1.92,
+                                "end": 2.39025,
+                                "confidence": 0.9820924
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

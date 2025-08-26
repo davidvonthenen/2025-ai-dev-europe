@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ffc59dac-3f44-44b7-b267-a441d632b43b",
+        "sha256": "166dc8e3ae9988e9540e2f3f54cbc38f451af46f0d5dc8ebd3c82678d0b7ad86",
+        "created": "2025-08-10T17:09:20.440Z",
+        "duration": 4.329375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "talk about something else maybe something vaguely related to life as we know it on this planet",
+                        "confidence": 0.9956547,
+                        "words": [
+                            {
+                                "word": "talk",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.29929742
+                            },
+                            {
+                                "word": "about",
+                                "start": 0.39999998,
+                                "end": 0.56,
+                                "confidence": 0.99659616
+                            },
+                            {
+                                "word": "something",
+                                "start": 0.56,
+                                "end": 0.88,
+                                "confidence": 0.9940058
+                            },
+                            {
+                                "word": "else",
+                                "start": 0.88,
+                                "end": 1.36,
+                                "confidence": 0.7820395
+                            },
+                            {
+                                "word": "maybe",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9936221
+                            },
+                            {
+                                "word": "something",
+                                "start": 1.68,
+                                "end": 2.08,
+                                "confidence": 0.9911814
+                            },
+                            {
+                                "word": "vaguely",
+                                "start": 2.08,
+                                "end": 2.56,
+                                "confidence": 0.9996667
+                            },
+                            {
+                                "word": "related",
+                                "start": 2.56,
+                                "end": 2.8799999,
+                                "confidence": 0.99932194
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.8799999,
+                                "end": 2.96,
+                                "confidence": 0.99878114
+                            },
+                            {
+                                "word": "life",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.99824584
+                            },
+                            {
+                                "word": "as",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.99616265
+                            },
+                            {
+                                "word": "we",
+                                "start": 3.36,
+                                "end": 3.4399998,
+                                "confidence": 0.9957392
+                            },
+                            {
+                                "word": "know",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.9959264
+                            },
+                            {
+                                "word": "it",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.9956547
+                            },
+                            {
+                                "word": "on",
+                                "start": 3.76,
+                                "end": 3.84,
+                                "confidence": 0.98971456
+                            },
+                            {
+                                "word": "this",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.9921997
+                            },
+                            {
+                                "word": "planet",
+                                "start": 4.0,
+                                "end": 4.329375,
+                                "confidence": 0.5579747
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

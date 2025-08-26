@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5ae9b17f-d38d-4922-96d7-bf2d63dd155e",
+        "sha256": "49303b3125f13fd2a064b8bc0afb6da1f2daf5ffefb331bd064ffd9293613790",
+        "created": "2025-08-10T16:54:08.151Z",
+        "duration": 2.068,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "rachel this is my sister krista krista",
+                        "confidence": 0.88872904,
+                        "words": [
+                            {
+                                "word": "rachel",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.74133193
+                            },
+                            {
+                                "word": "this",
+                                "start": 0.24,
+                                "end": 0.26,
+                                "confidence": 0.98714185
+                            },
+                            {
+                                "word": "is",
+                                "start": 0.26,
+                                "end": 0.28,
+                                "confidence": 0.9881982
+                            },
+                            {
+                                "word": "my",
+                                "start": 0.28,
+                                "end": 0.29999998,
+                                "confidence": 0.9984102
+                            },
+                            {
+                                "word": "sister",
+                                "start": 0.29999998,
+                                "end": 0.32,
+                                "confidence": 0.8868737
+                            },
+                            {
+                                "word": "krista",
+                                "start": 0.32,
+                                "end": 0.82,
+                                "confidence": 0.88872904
+                            },
+                            {
+                                "word": "krista",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.814646
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c3bca338-9047-4201-a592-b964a15395c0",
+        "sha256": "b898cbf8d525316c730a5e0ba06978baf190608fc42566efcee54785b6ef381e",
+        "created": "2025-08-10T17:07:31.537Z",
+        "duration": 4.073375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you know what that was almost on topic i'm gonna say good job sheldon",
+                        "confidence": 0.9976767,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9592892
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9893469
+                            },
+                            {
+                                "word": "what",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.92977613
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9976767
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9993911
+                            },
+                            {
+                                "word": "almost",
+                                "start": 1.1999999,
+                                "end": 1.68,
+                                "confidence": 0.9992673
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99903905
+                            },
+                            {
+                                "word": "topic",
+                                "start": 1.8399999,
+                                "end": 2.24,
+                                "confidence": 0.99820566
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.99944925
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.90689576
+                            },
+                            {
+                                "word": "say",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9983511
+                            },
+                            {
+                                "word": "good",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.5234794
+                            },
+                            {
+                                "word": "job",
+                                "start": 3.04,
+                                "end": 3.36,
+                                "confidence": 0.9751531
+                            },
+                            {
+                                "word": "sheldon",
+                                "start": 3.36,
+                                "end": 3.86,
+                                "confidence": 0.98833966
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

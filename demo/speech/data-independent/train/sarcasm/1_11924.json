@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "69d7188c-fcaa-47d0-91ad-d632de6cdda8",
+        "sha256": "125292adbe7dfe2fcaec4986be8ccbb76a80ad263eb51cde31e0772978da875d",
+        "created": "2025-08-10T17:06:07.027Z",
+        "duration": 3.9666874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "alright amy's in charge of pricing and being seventy five",
+                        "confidence": 0.9984251,
+                        "words": [
+                            {
+                                "word": "alright",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.8687322
+                            },
+                            {
+                                "word": "amy's",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9058105
+                            },
+                            {
+                                "word": "in",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.99885917
+                            },
+                            {
+                                "word": "charge",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.9989023
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.99907446
+                            },
+                            {
+                                "word": "pricing",
+                                "start": 1.4399999,
+                                "end": 1.92,
+                                "confidence": 0.99900526
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.92,
+                                "end": 2.32,
+                                "confidence": 0.9688723
+                            },
+                            {
+                                "word": "being",
+                                "start": 2.32,
+                                "end": 2.6399999,
+                                "confidence": 0.99819297
+                            },
+                            {
+                                "word": "seventy",
+                                "start": 2.6399999,
+                                "end": 3.12,
+                                "confidence": 0.9984251
+                            },
+                            {
+                                "word": "five",
+                                "start": 3.12,
+                                "end": 3.62,
+                                "confidence": 0.995907
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

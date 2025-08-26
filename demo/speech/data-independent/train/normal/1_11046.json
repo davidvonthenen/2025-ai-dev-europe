@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "abbe054a-853a-4840-9c94-d515fdf605d8",
+        "sha256": "ae9f141af688483b8d630e569209adc33c268141f7f2d2b34d47681473172cd2",
+        "created": "2025-08-10T17:18:53.845Z",
+        "duration": 3.3266876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh you really went where no man has gone before",
+                        "confidence": 0.9975916,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.8533652
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.98876196
+                            },
+                            {
+                                "word": "really",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9968079
+                            },
+                            {
+                                "word": "went",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99722147
+                            },
+                            {
+                                "word": "where",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.9981893
+                            },
+                            {
+                                "word": "no",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.99937314
+                            },
+                            {
+                                "word": "man",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.99933165
+                            },
+                            {
+                                "word": "has",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9975916
+                            },
+                            {
+                                "word": "gone",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.9993395
+                            },
+                            {
+                                "word": "before",
+                                "start": 2.48,
+                                "end": 2.98,
+                                "confidence": 0.9301838
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

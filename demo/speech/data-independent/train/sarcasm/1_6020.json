@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f821dd1c-7525-47de-afef-0579dd4b35d9",
+        "sha256": "270fc9b45ede963bf585eb56db5cab0db7a8971f7eaf96437860cc7b3e12e4e8",
+        "created": "2025-08-10T17:08:26.329Z",
+        "duration": 2.836,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you just got off the list would you like back on it",
+                        "confidence": 0.99757177,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.97855306
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9982122
+                            },
+                            {
+                                "word": "got",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.99577326
+                            },
+                            {
+                                "word": "off",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.99744606
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.99757177
+                            },
+                            {
+                                "word": "list",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.9379363
+                            },
+                            {
+                                "word": "would",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.99833626
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.4399999,
+                                "end": 1.52,
+                                "confidence": 0.9988649
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.97884643
+                            },
+                            {
+                                "word": "back",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.94757354
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.8399999,
+                                "end": 2.09,
+                                "confidence": 0.99908817
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.09,
+                                "end": 2.59,
+                                "confidence": 0.9980935
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

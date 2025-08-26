@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "cd6e0cc7-ad96-44d5-9681-8b468c2e07cb",
+        "sha256": "5152db95afa5c0558c7e7fe2c6c8b9ba65e9ed7ca31936abc1e9829fc06e7f61",
+        "created": "2025-08-10T17:21:55.741Z",
+        "duration": 6.996,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "it's true you're both gorgeous kinda says something about the man who could bend you both",
+                        "confidence": 0.9951652,
+                        "words": [
+                            {
+                                "word": "it's",
+                                "start": 0.56,
+                                "end": 0.88,
+                                "confidence": 0.9973458
+                            },
+                            {
+                                "word": "true",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9618722
+                            },
+                            {
+                                "word": "you're",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9951652
+                            },
+                            {
+                                "word": "both",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99855155
+                            },
+                            {
+                                "word": "gorgeous",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.9973299
+                            },
+                            {
+                                "word": "kinda",
+                                "start": 4.16,
+                                "end": 4.48,
+                                "confidence": 0.77629817
+                            },
+                            {
+                                "word": "says",
+                                "start": 4.48,
+                                "end": 4.72,
+                                "confidence": 0.83136004
+                            },
+                            {
+                                "word": "something",
+                                "start": 4.72,
+                                "end": 4.96,
+                                "confidence": 0.9997303
+                            },
+                            {
+                                "word": "about",
+                                "start": 4.96,
+                                "end": 5.12,
+                                "confidence": 0.99968874
+                            },
+                            {
+                                "word": "the",
+                                "start": 5.12,
+                                "end": 5.2,
+                                "confidence": 0.83083856
+                            },
+                            {
+                                "word": "man",
+                                "start": 5.2,
+                                "end": 5.44,
+                                "confidence": 0.9956191
+                            },
+                            {
+                                "word": "who",
+                                "start": 5.44,
+                                "end": 5.52,
+                                "confidence": 0.98101705
+                            },
+                            {
+                                "word": "could",
+                                "start": 5.52,
+                                "end": 5.7599998,
+                                "confidence": 0.9935661
+                            },
+                            {
+                                "word": "bend",
+                                "start": 5.7599998,
+                                "end": 6.0,
+                                "confidence": 0.81528735
+                            },
+                            {
+                                "word": "you",
+                                "start": 6.0,
+                                "end": 6.16,
+                                "confidence": 0.9939865
+                            },
+                            {
+                                "word": "both",
+                                "start": 6.16,
+                                "end": 6.66,
+                                "confidence": 0.99585855
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

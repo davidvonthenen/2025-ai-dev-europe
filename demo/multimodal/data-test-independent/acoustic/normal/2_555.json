@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "29f20407-a503-4ddd-9c6f-3d10f6ad2512",
+        "sha256": "869683ab1a99b31422125caf934efafa0306edf197ccec0fd55512bb625d83cb",
+        "created": "2025-08-10T17:01:05.076Z",
+        "duration": 2.9,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "hey it's starting to snow",
+                        "confidence": 0.99545735,
+                        "words": [
+                            {
+                                "word": "hey",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.88667655
+                            },
+                            {
+                                "word": "it's",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.8277054
+                            },
+                            {
+                                "word": "starting",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9971771
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99550194
+                            },
+                            {
+                                "word": "snow",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.99545735
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

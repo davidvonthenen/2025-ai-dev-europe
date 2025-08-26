@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5839c1e5-e91b-43c7-9d4d-8de3e43289ba",
+        "sha256": "3a7a58a96f8bf8d2d876e120b72750d7870af224d18d2d4ecad6ed8d7245989d",
+        "created": "2025-08-10T16:47:56.925Z",
+        "duration": 2.576,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "so how many cameras are actually on",
+                        "confidence": 0.9936644,
+                        "words": [
+                            {
+                                "word": "so",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.59256
+                            },
+                            {
+                                "word": "how",
+                                "start": 0.24,
+                                "end": 0.28,
+                                "confidence": 0.81902426
+                            },
+                            {
+                                "word": "many",
+                                "start": 0.28,
+                                "end": 0.32,
+                                "confidence": 0.99899644
+                            },
+                            {
+                                "word": "cameras",
+                                "start": 0.32,
+                                "end": 0.35999998,
+                                "confidence": 0.9984565
+                            },
+                            {
+                                "word": "are",
+                                "start": 0.35999998,
+                                "end": 0.39999998,
+                                "confidence": 0.9965797
+                            },
+                            {
+                                "word": "actually",
+                                "start": 0.39999998,
+                                "end": 0.9,
+                                "confidence": 0.9936644
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.98779815
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

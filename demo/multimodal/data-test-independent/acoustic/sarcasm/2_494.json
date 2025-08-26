@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e70f0d03-9009-42eb-b75a-2b9dd9dafb98",
+        "sha256": "ae2303cb46a9baae598e4e6ceb6d1706107386c3f715906441e9004acebda7ae",
+        "created": "2025-08-10T16:50:49.712Z",
+        "duration": 2.8314376,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "but younger than some building",
+                        "confidence": 0.9953587,
+                        "words": [
+                            {
+                                "word": "but",
+                                "start": 0.56,
+                                "end": 0.88,
+                                "confidence": 0.80413216
+                            },
+                            {
+                                "word": "younger",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.9979225
+                            },
+                            {
+                                "word": "than",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.9778788
+                            },
+                            {
+                                "word": "some",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.9954152
+                            },
+                            {
+                                "word": "building",
+                                "start": 2.3999999,
+                                "end": 2.8314376,
+                                "confidence": 0.9574329
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

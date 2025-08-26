@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2f1e0a13-5770-4d9e-b928-61f7e064029f",
+        "sha256": "37c3b645daaa56ffb6f69bbd48e34befc94d0c89d809d12b21117b577bdeb7d0",
+        "created": "2025-08-10T16:57:37.564Z",
+        "duration": 3.1986876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no no you you don't have to fly back really",
+                        "confidence": 0.99763405,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.9887732
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.99763405
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9882311
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9681695
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.999738
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99958986
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.04,
+                                "end": 1.2,
+                                "confidence": 0.9993273
+                            },
+                            {
+                                "word": "fly",
+                                "start": 1.2,
+                                "end": 1.36,
+                                "confidence": 0.99871457
+                            },
+                            {
+                                "word": "back",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.79011285
+                            },
+                            {
+                                "word": "really",
+                                "start": 1.5999999,
+                                "end": 2.1,
+                                "confidence": 0.9880814
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

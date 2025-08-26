@@ -1,0 +1,160 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "13b6e366-7b90-4bd4-bb51-8e03520faaeb",
+        "sha256": "d094df51e4a037c50152db09f4da5db4d2b9738cebd40b87f2e6f88e06fcf393",
+        "created": "2025-08-10T17:03:14.919Z",
+        "duration": 5.7586875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i gave him an assistant if i want a new pen i have to go to the bank with wire cutters",
+                        "confidence": 0.9951409,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.76409
+                            },
+                            {
+                                "word": "gave",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.99101186
+                            },
+                            {
+                                "word": "him",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.9951409
+                            },
+                            {
+                                "word": "an",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.99816567
+                            },
+                            {
+                                "word": "assistant",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.7773534
+                            },
+                            {
+                                "word": "if",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9656764
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.24,
+                                "end": 2.32,
+                                "confidence": 0.99481875
+                            },
+                            {
+                                "word": "want",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.9927626
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.999532
+                            },
+                            {
+                                "word": "new",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.9990044
+                            },
+                            {
+                                "word": "pen",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.89803106
+                            },
+                            {
+                                "word": "i",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.9995321
+                            },
+                            {
+                                "word": "have",
+                                "start": 3.1999998,
+                                "end": 3.2799997,
+                                "confidence": 0.99780446
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.2799997,
+                                "end": 3.36,
+                                "confidence": 0.99870133
+                            },
+                            {
+                                "word": "go",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.99932396
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.52,
+                                "end": 3.6,
+                                "confidence": 0.98609716
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.99933076
+                            },
+                            {
+                                "word": "bank",
+                                "start": 3.76,
+                                "end": 4.0,
+                                "confidence": 0.99913836
+                            },
+                            {
+                                "word": "with",
+                                "start": 4.0,
+                                "end": 4.3199997,
+                                "confidence": 0.9989567
+                            },
+                            {
+                                "word": "wire",
+                                "start": 4.3199997,
+                                "end": 4.56,
+                                "confidence": 0.9800091
+                            },
+                            {
+                                "word": "cutters",
+                                "start": 4.56,
+                                "end": 5.06,
+                                "confidence": 0.9346399
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,166 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "151b9b78-3217-42b3-8756-079069655e28",
+        "sha256": "a4fc583bf4b0ebbece42ba0ff91fa1c937f97cb7b3e8fad15527cfa26589f84a",
+        "created": "2025-08-10T17:08:46.559Z",
+        "duration": 12.990687,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "congratulations and welcome temporarily aboard here's your id card your key and your lapel pin which leonard was too cool to wear",
+                        "confidence": 0.9960276,
+                        "words": [
+                            {
+                                "word": "congratulations",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.7609046
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.44963273
+                            },
+                            {
+                                "word": "welcome",
+                                "start": 1.8399999,
+                                "end": 2.32,
+                                "confidence": 0.9878764
+                            },
+                            {
+                                "word": "temporarily",
+                                "start": 2.32,
+                                "end": 2.82,
+                                "confidence": 0.96543956
+                            },
+                            {
+                                "word": "aboard",
+                                "start": 3.04,
+                                "end": 3.4399998,
+                                "confidence": 0.9857454
+                            },
+                            {
+                                "word": "here's",
+                                "start": 3.4399998,
+                                "end": 3.6799998,
+                                "confidence": 0.99411
+                            },
+                            {
+                                "word": "your",
+                                "start": 3.6799998,
+                                "end": 4.0,
+                                "confidence": 0.99885404
+                            },
+                            {
+                                "word": "id",
+                                "start": 4.0,
+                                "end": 4.3199997,
+                                "confidence": 0.9946562
+                            },
+                            {
+                                "word": "card",
+                                "start": 4.3199997,
+                                "end": 4.8199997,
+                                "confidence": 0.96798766
+                            },
+                            {
+                                "word": "your",
+                                "start": 6.08,
+                                "end": 6.48,
+                                "confidence": 0.9960276
+                            },
+                            {
+                                "word": "key",
+                                "start": 6.48,
+                                "end": 6.98,
+                                "confidence": 0.9187277
+                            },
+                            {
+                                "word": "and",
+                                "start": 7.12,
+                                "end": 7.6,
+                                "confidence": 0.99888915
+                            },
+                            {
+                                "word": "your",
+                                "start": 7.6,
+                                "end": 8.0,
+                                "confidence": 0.9986199
+                            },
+                            {
+                                "word": "lapel",
+                                "start": 8.0,
+                                "end": 8.4,
+                                "confidence": 0.99803233
+                            },
+                            {
+                                "word": "pin",
+                                "start": 8.4,
+                                "end": 8.9,
+                                "confidence": 0.9326022
+                            },
+                            {
+                                "word": "which",
+                                "start": 9.679999,
+                                "end": 10.0,
+                                "confidence": 0.9989291
+                            },
+                            {
+                                "word": "leonard",
+                                "start": 10.0,
+                                "end": 10.4,
+                                "confidence": 0.9871057
+                            },
+                            {
+                                "word": "was",
+                                "start": 10.4,
+                                "end": 10.719999,
+                                "confidence": 0.9993975
+                            },
+                            {
+                                "word": "too",
+                                "start": 10.719999,
+                                "end": 10.96,
+                                "confidence": 0.9982339
+                            },
+                            {
+                                "word": "cool",
+                                "start": 10.96,
+                                "end": 11.28,
+                                "confidence": 0.9996458
+                            },
+                            {
+                                "word": "to",
+                                "start": 11.28,
+                                "end": 11.44,
+                                "confidence": 0.99953294
+                            },
+                            {
+                                "word": "wear",
+                                "start": 11.44,
+                                "end": 11.94,
+                                "confidence": 0.9984987
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

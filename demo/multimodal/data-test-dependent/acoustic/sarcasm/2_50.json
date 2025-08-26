@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "fe0f650b-a485-48a8-8dff-f2d8801bae65",
+        "sha256": "add682502d6c0098c48f7a55d010c1718aff7ae843aaa8f1daf6555c819f0f1d",
+        "created": "2025-08-10T16:46:44.793Z",
+        "duration": 7.5450625,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "nope that patch is no good",
+                        "confidence": 0.9980336,
+                        "words": [
+                            {
+                                "word": "nope",
+                                "start": 5.8399997,
+                                "end": 6.16,
+                                "confidence": 0.983593
+                            },
+                            {
+                                "word": "that",
+                                "start": 6.16,
+                                "end": 6.3199997,
+                                "confidence": 0.99887747
+                            },
+                            {
+                                "word": "patch",
+                                "start": 6.3199997,
+                                "end": 6.56,
+                                "confidence": 0.996944
+                            },
+                            {
+                                "word": "is",
+                                "start": 6.56,
+                                "end": 6.72,
+                                "confidence": 0.9980336
+                            },
+                            {
+                                "word": "no",
+                                "start": 6.72,
+                                "end": 6.96,
+                                "confidence": 0.99707067
+                            },
+                            {
+                                "word": "good",
+                                "start": 6.96,
+                                "end": 7.46,
+                                "confidence": 0.9994308
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f8f79c74-ef0d-4a0f-9ef1-66dc09813090",
+        "sha256": "09da7cf8be901921961a1c64882d2ad525110e8b11216eb1702fe04c733039c9",
+        "created": "2025-08-10T17:13:07.419Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "thank you so much for giving me the opportunity to help",
+                        "confidence": 0.999443,
+                        "words": [
+                            {
+                                "word": "thank",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.94157463
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.999511
+                            },
+                            {
+                                "word": "so",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9983454
+                            },
+                            {
+                                "word": "much",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9998336
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.999443
+                            },
+                            {
+                                "word": "giving",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.99956363
+                            },
+                            {
+                                "word": "me",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99953485
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9926904
+                            },
+                            {
+                                "word": "opportunity",
+                                "start": 2.08,
+                                "end": 2.58,
+                                "confidence": 0.9997389
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9984615
+                            },
+                            {
+                                "word": "help",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.99557984
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

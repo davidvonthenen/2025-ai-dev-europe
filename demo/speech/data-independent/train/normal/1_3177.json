@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c7a69aaa-2a17-4236-83a3-5f50c88e0553",
+        "sha256": "a1328d8859170a19a0b06aa49242457c6af15c16769305bd10a57629cb4f4b94",
+        "created": "2025-08-10T17:19:28.372Z",
+        "duration": 4.841375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "not a great movie but look at that beautiful desert",
+                        "confidence": 0.9993013,
+                        "words": [
+                            {
+                                "word": "not",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.9911582
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.64,
+                                "end": 0.71999997,
+                                "confidence": 0.99947006
+                            },
+                            {
+                                "word": "great",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9993013
+                            },
+                            {
+                                "word": "movie",
+                                "start": 1.04,
+                                "end": 1.4399999,
+                                "confidence": 0.94181556
+                            },
+                            {
+                                "word": "but",
+                                "start": 1.4399999,
+                                "end": 1.8399999,
+                                "confidence": 0.99960476
+                            },
+                            {
+                                "word": "look",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9966047
+                            },
+                            {
+                                "word": "at",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.99952066
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.99865544
+                            },
+                            {
+                                "word": "beautiful",
+                                "start": 2.56,
+                                "end": 3.04,
+                                "confidence": 0.99972826
+                            },
+                            {
+                                "word": "desert",
+                                "start": 3.04,
+                                "end": 3.54,
+                                "confidence": 0.98685336
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

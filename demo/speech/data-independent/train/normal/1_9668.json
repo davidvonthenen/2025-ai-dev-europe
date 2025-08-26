@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "712b73d0-a3b0-4332-b9e1-e1eff67abca8",
+        "sha256": "7baedc078bae4d22d992780f6db1582c2c0c23e3c08a6eed3e8c0a00b5effcb1",
+        "created": "2025-08-10T17:14:30.367Z",
+        "duration": 5.033375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "people usually start a meeting with a joke but you go ahead end with one",
+                        "confidence": 0.99810624,
+                        "words": [
+                            {
+                                "word": "people",
+                                "start": 0.56,
+                                "end": 0.96,
+                                "confidence": 0.72811496
+                            },
+                            {
+                                "word": "usually",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.9985777
+                            },
+                            {
+                                "word": "start",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.99966145
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.99707806
+                            },
+                            {
+                                "word": "meeting",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.9998807
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9997764
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99810624
+                            },
+                            {
+                                "word": "joke",
+                                "start": 2.48,
+                                "end": 2.8,
+                                "confidence": 0.783525
+                            },
+                            {
+                                "word": "but",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.9990621
+                            },
+                            {
+                                "word": "you",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.945369
+                            },
+                            {
+                                "word": "go",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.9995548
+                            },
+                            {
+                                "word": "ahead",
+                                "start": 3.36,
+                                "end": 3.6799998,
+                                "confidence": 0.75586605
+                            },
+                            {
+                                "word": "end",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.9972042
+                            },
+                            {
+                                "word": "with",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.99975306
+                            },
+                            {
+                                "word": "one",
+                                "start": 4.08,
+                                "end": 4.58,
+                                "confidence": 0.99672854
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

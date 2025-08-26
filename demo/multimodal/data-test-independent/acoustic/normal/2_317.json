@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4358b9c2-756e-49b4-a003-10434bf4a6ca",
+        "sha256": "73ac2b7624033b35be216804ec6d2a5d985f09f15b3710e7d07f5900bced2f6e",
+        "created": "2025-08-10T16:56:19.753Z",
+        "duration": 4.2866874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "hang on a second come in come in alright so think about it and call me back",
+                        "confidence": 0.9953751,
+                        "words": [
+                            {
+                                "word": "hang",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.955314
+                            },
+                            {
+                                "word": "on",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9997167
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9953751
+                            },
+                            {
+                                "word": "second",
+                                "start": 0.39999998,
+                                "end": 0.9,
+                                "confidence": 0.9990699
+                            },
+                            {
+                                "word": "come",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9945639
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.97559166
+                            },
+                            {
+                                "word": "come",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9988697
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.52,
+                                "end": 1.92,
+                                "confidence": 0.9998144
+                            },
+                            {
+                                "word": "alright",
+                                "start": 1.92,
+                                "end": 2.32,
+                                "confidence": 0.9852617
+                            },
+                            {
+                                "word": "so",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99341714
+                            },
+                            {
+                                "word": "think",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.9869153
+                            },
+                            {
+                                "word": "about",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9997398
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.8799999,
+                                "end": 2.96,
+                                "confidence": 0.9927462
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.7270751
+                            },
+                            {
+                                "word": "call",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.99868816
+                            },
+                            {
+                                "word": "me",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.99983454
+                            },
+                            {
+                                "word": "back",
+                                "start": 3.6,
+                                "end": 4.1,
+                                "confidence": 0.99930596
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

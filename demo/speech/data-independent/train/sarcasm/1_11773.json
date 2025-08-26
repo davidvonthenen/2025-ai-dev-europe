@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8f015e2c-53a6-4507-922f-4039e241a64c",
+        "sha256": "04e2a267eb68c35417608916f77bce153610c2181e573a27c06f59d2195df8f5",
+        "created": "2025-08-10T17:03:30.151Z",
+        "duration": 5.993375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "see this is why i've been saying we should keep champagne on ice sarcasm",
+                        "confidence": 0.9933282,
+                        "words": [
+                            {
+                                "word": "see",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.714892
+                            },
+                            {
+                                "word": "this",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9633372
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9678991
+                            },
+                            {
+                                "word": "why",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.9867756
+                            },
+                            {
+                                "word": "i've",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9933282
+                            },
+                            {
+                                "word": "been",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99971324
+                            },
+                            {
+                                "word": "saying",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9995908
+                            },
+                            {
+                                "word": "we",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.79774404
+                            },
+                            {
+                                "word": "should",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9996623
+                            },
+                            {
+                                "word": "keep",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.999424
+                            },
+                            {
+                                "word": "champagne",
+                                "start": 2.48,
+                                "end": 2.8799999,
+                                "confidence": 0.9944084
+                            },
+                            {
+                                "word": "on",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.99904054
+                            },
+                            {
+                                "word": "ice",
+                                "start": 3.04,
+                                "end": 3.54,
+                                "confidence": 0.993212
+                            },
+                            {
+                                "word": "sarcasm",
+                                "start": 5.2,
+                                "end": 5.7,
+                                "confidence": 0.86781317
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

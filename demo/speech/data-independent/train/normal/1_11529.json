@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "dd8129b5-56e4-408c-85bc-0481fbef55aa",
+        "sha256": "b163edd2b0e8a32789968c86dfa96e4f97e7ab91910a19e8208ecd4dfc874d13",
+        "created": "2025-08-10T17:15:57.908Z",
+        "duration": 4.756,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and how difficult it is to do when she is bloated cranky and crampy continue",
+                        "confidence": 0.9944589,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.8570135
+                            },
+                            {
+                                "word": "how",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9820386
+                            },
+                            {
+                                "word": "difficult",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.999388
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.99582374
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.68,
+                                "end": 1.76,
+                                "confidence": 0.9996339
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.99707186
+                            },
+                            {
+                                "word": "do",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.99938416
+                            },
+                            {
+                                "word": "when",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9890125
+                            },
+                            {
+                                "word": "she",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9996172
+                            },
+                            {
+                                "word": "is",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.5111524
+                            },
+                            {
+                                "word": "bloated",
+                                "start": 2.48,
+                                "end": 2.8,
+                                "confidence": 0.9289742
+                            },
+                            {
+                                "word": "cranky",
+                                "start": 2.8,
+                                "end": 3.12,
+                                "confidence": 0.9135688
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.9990557
+                            },
+                            {
+                                "word": "crampy",
+                                "start": 3.28,
+                                "end": 3.76,
+                                "confidence": 0.8699764
+                            },
+                            {
+                                "word": "continue",
+                                "start": 3.76,
+                                "end": 4.26,
+                                "confidence": 0.9944589
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

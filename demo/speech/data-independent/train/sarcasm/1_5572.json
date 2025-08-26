@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "48b3e9ff-323e-47b4-9499-d7af55e98daf",
+        "sha256": "bb455a5e83f03cccc7348932a2884cfb180aba61bacf163cb0cd2370e3886c50",
+        "created": "2025-08-10T17:10:56.551Z",
+        "duration": 4.308,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "from leonard's glass words they'll be carving into my tombstone",
+                        "confidence": 0.9823016,
+                        "words": [
+                            {
+                                "word": "from",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9765711
+                            },
+                            {
+                                "word": "leonard's",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9823016
+                            },
+                            {
+                                "word": "glass",
+                                "start": 0.71999997,
+                                "end": 1.12,
+                                "confidence": 0.6043442
+                            },
+                            {
+                                "word": "words",
+                                "start": 1.12,
+                                "end": 1.4399999,
+                                "confidence": 0.71794206
+                            },
+                            {
+                                "word": "they'll",
+                                "start": 1.4399999,
+                                "end": 1.52,
+                                "confidence": 0.8734746
+                            },
+                            {
+                                "word": "be",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9996171
+                            },
+                            {
+                                "word": "carving",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.99977726
+                            },
+                            {
+                                "word": "into",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9986953
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.99897826
+                            },
+                            {
+                                "word": "tombstone",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.98684597
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

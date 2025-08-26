@@ -1,0 +1,178 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "38f02f54-1149-48a3-af54-ee9a876446a8",
+        "sha256": "2a9da1273c6c2d05b8cf80a0ad0d9280b75c73b19e1d5db37e5085365649c99d",
+        "created": "2025-08-10T17:11:16.866Z",
+        "duration": 6.03575,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you're right the party's fantastic please tell me more i haven't heard enough about it all week because hearing about that never gets old",
+                        "confidence": 0.99747795,
+                        "words": [
+                            {
+                                "word": "you're",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.95935917
+                            },
+                            {
+                                "word": "right",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.98311317
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.99747795
+                            },
+                            {
+                                "word": "party's",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.91595423
+                            },
+                            {
+                                "word": "fantastic",
+                                "start": 1.04,
+                                "end": 1.54,
+                                "confidence": 0.9977872
+                            },
+                            {
+                                "word": "please",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.99796534
+                            },
+                            {
+                                "word": "tell",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9307184
+                            },
+                            {
+                                "word": "me",
+                                "start": 2.1599998,
+                                "end": 2.24,
+                                "confidence": 0.9987231
+                            },
+                            {
+                                "word": "more",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.96880245
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.9972957
+                            },
+                            {
+                                "word": "haven't",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.999767
+                            },
+                            {
+                                "word": "heard",
+                                "start": 2.8,
+                                "end": 2.8799999,
+                                "confidence": 0.9991842
+                            },
+                            {
+                                "word": "enough",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.99960726
+                            },
+                            {
+                                "word": "about",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.99923706
+                            },
+                            {
+                                "word": "it",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.9989562
+                            },
+                            {
+                                "word": "all",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.9964675
+                            },
+                            {
+                                "word": "week",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.9990538
+                            },
+                            {
+                                "word": "because",
+                                "start": 3.76,
+                                "end": 4.0,
+                                "confidence": 0.8670915
+                            },
+                            {
+                                "word": "hearing",
+                                "start": 4.0,
+                                "end": 4.24,
+                                "confidence": 0.9893412
+                            },
+                            {
+                                "word": "about",
+                                "start": 4.24,
+                                "end": 4.56,
+                                "confidence": 0.9990434
+                            },
+                            {
+                                "word": "that",
+                                "start": 4.56,
+                                "end": 4.7999997,
+                                "confidence": 0.996795
+                            },
+                            {
+                                "word": "never",
+                                "start": 4.7999997,
+                                "end": 5.12,
+                                "confidence": 0.9970078
+                            },
+                            {
+                                "word": "gets",
+                                "start": 5.12,
+                                "end": 5.3599997,
+                                "confidence": 0.9987864
+                            },
+                            {
+                                "word": "old",
+                                "start": 5.3599997,
+                                "end": 5.8599997,
+                                "confidence": 0.9873631
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

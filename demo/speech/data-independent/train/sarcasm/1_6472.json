@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "1a74cbe3-7d51-42f3-b310-efe25caab179",
+        "sha256": "352e22f6094d43200bc1b6e53e35e8ae5efac0986a644eb6355acad029cc27d0",
+        "created": "2025-08-10T17:03:12.818Z",
+        "duration": 2.409375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "a winner could make a decent cup of cocoa",
+                        "confidence": 0.9980501,
+                        "words": [
+                            {
+                                "word": "a",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.9965593
+                            },
+                            {
+                                "word": "winner",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9975925
+                            },
+                            {
+                                "word": "could",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.8500564
+                            },
+                            {
+                                "word": "make",
+                                "start": 0.56,
+                                "end": 0.71999997,
+                                "confidence": 0.9994373
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9993957
+                            },
+                            {
+                                "word": "decent",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9993813
+                            },
+                            {
+                                "word": "cup",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.99863666
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.36,
+                                "end": 1.4399999,
+                                "confidence": 0.9980501
+                            },
+                            {
+                                "word": "cocoa",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.9605006
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

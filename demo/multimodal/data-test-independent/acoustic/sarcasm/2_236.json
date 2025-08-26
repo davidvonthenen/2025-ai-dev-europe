@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "775cd579-1af2-4b01-8ea6-28c3c6be73d4",
+        "sha256": "4d2b4ef8deec58a0b5602ad1db09924a3f9d573c1c5fcd5e3d68297bd2a29adb",
+        "created": "2025-08-10T16:51:41.315Z",
+        "duration": 5.3391876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "gee if only she were one and had no idea what the hell a birthday was",
+                        "confidence": 0.99832886,
+                        "words": [
+                            {
+                                "word": "gee",
+                                "start": 0.24,
+                                "end": 0.64,
+                                "confidence": 0.829204
+                            },
+                            {
+                                "word": "if",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.99032706
+                            },
+                            {
+                                "word": "only",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.99847525
+                            },
+                            {
+                                "word": "she",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.9967804
+                            },
+                            {
+                                "word": "were",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9976076
+                            },
+                            {
+                                "word": "one",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.99832886
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9229806
+                            },
+                            {
+                                "word": "had",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9982925
+                            },
+                            {
+                                "word": "no",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9996159
+                            },
+                            {
+                                "word": "idea",
+                                "start": 2.32,
+                                "end": 2.6399999,
+                                "confidence": 0.99975413
+                            },
+                            {
+                                "word": "what",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.99944144
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.8,
+                                "end": 2.8799999,
+                                "confidence": 0.9987453
+                            },
+                            {
+                                "word": "hell",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.99967253
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.9959273
+                            },
+                            {
+                                "word": "birthday",
+                                "start": 3.28,
+                                "end": 3.78,
+                                "confidence": 0.99893993
+                            },
+                            {
+                                "word": "was",
+                                "start": 3.84,
+                                "end": 4.34,
+                                "confidence": 0.9863683
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

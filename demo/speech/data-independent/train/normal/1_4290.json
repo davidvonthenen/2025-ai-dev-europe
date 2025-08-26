@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7bc243b2-6b6b-40f5-8a58-a1c8dd1f5921",
+        "sha256": "67440139b1844aeaf67432409ea3e4d712808b9964254235608248a99b245abb",
+        "created": "2025-08-10T17:20:01.486Z",
+        "duration": 4.329375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i just have a question does bernadette ever talk about me",
+                        "confidence": 0.99636805,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.83280206
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9950001
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.99731463
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.12,
+                                "end": 1.1999999,
+                                "confidence": 0.99835664
+                            },
+                            {
+                                "word": "question",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.97446007
+                            },
+                            {
+                                "word": "does",
+                                "start": 2.24,
+                                "end": 2.6399999,
+                                "confidence": 0.99636805
+                            },
+                            {
+                                "word": "bernadette",
+                                "start": 2.6399999,
+                                "end": 3.1399999,
+                                "confidence": 0.9962139
+                            },
+                            {
+                                "word": "ever",
+                                "start": 3.1999998,
+                                "end": 3.52,
+                                "confidence": 0.99757
+                            },
+                            {
+                                "word": "talk",
+                                "start": 3.52,
+                                "end": 3.76,
+                                "confidence": 0.988037
+                            },
+                            {
+                                "word": "about",
+                                "start": 3.76,
+                                "end": 4.0,
+                                "confidence": 0.9989893
+                            },
+                            {
+                                "word": "me",
+                                "start": 4.0,
+                                "end": 4.329375,
+                                "confidence": 0.9968529
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

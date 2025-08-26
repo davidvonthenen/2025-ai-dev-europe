@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "bd6e8874-83ba-400b-bbe7-9c05efbe512b",
+        "sha256": "62e794d16884a53353d2574e843ec230035095e95a079a349f5e150a9bb6bfd1",
+        "created": "2025-08-10T17:05:28.524Z",
+        "duration": 2.644,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "it's just a privilege to watch your mind at work",
+                        "confidence": 0.9969836,
+                        "words": [
+                            {
+                                "word": "it's",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.7596537
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9981711
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.39999998,
+                                "end": 0.56,
+                                "confidence": 0.9988457
+                            },
+                            {
+                                "word": "privilege",
+                                "start": 0.56,
+                                "end": 1.06,
+                                "confidence": 0.9923585
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.9969836
+                            },
+                            {
+                                "word": "watch",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9987312
+                            },
+                            {
+                                "word": "your",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99775046
+                            },
+                            {
+                                "word": "mind",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9864261
+                            },
+                            {
+                                "word": "at",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.88692504
+                            },
+                            {
+                                "word": "work",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.98755914
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

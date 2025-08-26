@@ -1,0 +1,166 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8f13fb39-9f9b-46ee-94dc-47150938dae7",
+        "sha256": "e81bdb34639d3c46b0145fac0b8ef7d6da403cdbb7847b67aeb1947a20505bc3",
+        "created": "2025-08-10T17:16:57.201Z",
+        "duration": 7.593375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "go to red lobster and talk about it we're all thinking and i just had the decency to wait for him to",
+                        "confidence": 0.9981567,
+                        "words": [
+                            {
+                                "word": "go",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.836779
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9988304
+                            },
+                            {
+                                "word": "red",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.9782477
+                            },
+                            {
+                                "word": "lobster",
+                                "start": 0.88,
+                                "end": 1.28,
+                                "confidence": 0.99709576
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99039537
+                            },
+                            {
+                                "word": "talk",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.9991892
+                            },
+                            {
+                                "word": "about",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.99940133
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.0,
+                                "end": 2.5,
+                                "confidence": 0.9808627
+                            },
+                            {
+                                "word": "we're",
+                                "start": 4.7999997,
+                                "end": 5.04,
+                                "confidence": 0.9337063
+                            },
+                            {
+                                "word": "all",
+                                "start": 5.04,
+                                "end": 5.2799997,
+                                "confidence": 0.99949133
+                            },
+                            {
+                                "word": "thinking",
+                                "start": 5.2799997,
+                                "end": 5.6,
+                                "confidence": 0.69512
+                            },
+                            {
+                                "word": "and",
+                                "start": 5.6,
+                                "end": 5.7599998,
+                                "confidence": 0.9967398
+                            },
+                            {
+                                "word": "i",
+                                "start": 5.7599998,
+                                "end": 5.8399997,
+                                "confidence": 0.99967396
+                            },
+                            {
+                                "word": "just",
+                                "start": 5.8399997,
+                                "end": 6.0,
+                                "confidence": 0.9990707
+                            },
+                            {
+                                "word": "had",
+                                "start": 6.0,
+                                "end": 6.16,
+                                "confidence": 0.9809136
+                            },
+                            {
+                                "word": "the",
+                                "start": 6.16,
+                                "end": 6.3199997,
+                                "confidence": 0.99734074
+                            },
+                            {
+                                "word": "decency",
+                                "start": 6.3199997,
+                                "end": 6.7999997,
+                                "confidence": 0.99984956
+                            },
+                            {
+                                "word": "to",
+                                "start": 6.7999997,
+                                "end": 6.8799996,
+                                "confidence": 0.9981567
+                            },
+                            {
+                                "word": "wait",
+                                "start": 6.8799996,
+                                "end": 7.04,
+                                "confidence": 0.99922466
+                            },
+                            {
+                                "word": "for",
+                                "start": 7.04,
+                                "end": 7.2,
+                                "confidence": 0.9990477
+                            },
+                            {
+                                "word": "him",
+                                "start": 7.2,
+                                "end": 7.2799997,
+                                "confidence": 0.99855596
+                            },
+                            {
+                                "word": "to",
+                                "start": 7.2799997,
+                                "end": 7.593375,
+                                "confidence": 0.9720415
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

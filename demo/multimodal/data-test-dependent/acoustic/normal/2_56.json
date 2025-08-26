@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "fbb44cbe-c279-4be4-b5b6-68d7d43e3445",
+        "sha256": "e2564486fe03f10ab158fd8db1c8b7c9c843f60984178b636f81de7e3e42fada",
+        "created": "2025-08-10T16:54:42.509Z",
+        "duration": 5.417375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you see but i'm still i'm i'm mad at you",
+                        "confidence": 0.96171534,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 1.28,
+                                "end": 1.5999999,
+                                "confidence": 0.4381935
+                            },
+                            {
+                                "word": "see",
+                                "start": 1.5999999,
+                                "end": 2.1,
+                                "confidence": 0.42946517
+                            },
+                            {
+                                "word": "but",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.9191727
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.9615905
+                            },
+                            {
+                                "word": "still",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.96171534
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 4.16,
+                                "end": 4.4,
+                                "confidence": 0.99293655
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 4.4,
+                                "end": 4.56,
+                                "confidence": 0.9726997
+                            },
+                            {
+                                "word": "mad",
+                                "start": 4.56,
+                                "end": 4.7999997,
+                                "confidence": 0.9972459
+                            },
+                            {
+                                "word": "at",
+                                "start": 4.7999997,
+                                "end": 4.96,
+                                "confidence": 0.9980508
+                            },
+                            {
+                                "word": "you",
+                                "start": 4.96,
+                                "end": 5.417375,
+                                "confidence": 0.9974816
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

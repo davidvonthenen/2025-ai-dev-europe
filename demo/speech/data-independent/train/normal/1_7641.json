@@ -1,0 +1,178 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ad6cedae-ee5e-4b69-886c-cd2e69333ceb",
+        "sha256": "af1813c427b6c3d4ed2e245763879fa8b91d9323ae0ed69ca40b26ebd145bbae",
+        "created": "2025-08-10T17:16:16.658Z",
+        "duration": 8.553375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "she was just so sad all the time i was the only person who could cheer her up well me and ben and jerry",
+                        "confidence": 0.9963321,
+                        "words": [
+                            {
+                                "word": "she",
+                                "start": 0.79999995,
+                                "end": 0.88,
+                                "confidence": 0.840414
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.5188494
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9978218
+                            },
+                            {
+                                "word": "so",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.9963321
+                            },
+                            {
+                                "word": "sad",
+                                "start": 1.8399999,
+                                "end": 2.32,
+                                "confidence": 0.9976788
+                            },
+                            {
+                                "word": "all",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.9892771
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9916114
+                            },
+                            {
+                                "word": "time",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.9840113
+                            },
+                            {
+                                "word": "i",
+                                "start": 3.6,
+                                "end": 3.84,
+                                "confidence": 0.7068502
+                            },
+                            {
+                                "word": "was",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.9985948
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.08,
+                                "end": 4.24,
+                                "confidence": 0.99853194
+                            },
+                            {
+                                "word": "only",
+                                "start": 4.24,
+                                "end": 4.64,
+                                "confidence": 0.99923193
+                            },
+                            {
+                                "word": "person",
+                                "start": 4.64,
+                                "end": 5.12,
+                                "confidence": 0.99898416
+                            },
+                            {
+                                "word": "who",
+                                "start": 5.12,
+                                "end": 5.2799997,
+                                "confidence": 0.9450894
+                            },
+                            {
+                                "word": "could",
+                                "start": 5.2799997,
+                                "end": 5.7799997,
+                                "confidence": 0.99679726
+                            },
+                            {
+                                "word": "cheer",
+                                "start": 5.92,
+                                "end": 6.24,
+                                "confidence": 0.9987049
+                            },
+                            {
+                                "word": "her",
+                                "start": 6.24,
+                                "end": 6.48,
+                                "confidence": 0.9992878
+                            },
+                            {
+                                "word": "up",
+                                "start": 6.48,
+                                "end": 6.8799996,
+                                "confidence": 0.95136917
+                            },
+                            {
+                                "word": "well",
+                                "start": 6.8799996,
+                                "end": 7.2,
+                                "confidence": 0.9661212
+                            },
+                            {
+                                "word": "me",
+                                "start": 7.2,
+                                "end": 7.44,
+                                "confidence": 0.99659854
+                            },
+                            {
+                                "word": "and",
+                                "start": 7.44,
+                                "end": 7.68,
+                                "confidence": 0.85144687
+                            },
+                            {
+                                "word": "ben",
+                                "start": 7.68,
+                                "end": 7.9199996,
+                                "confidence": 0.99716514
+                            },
+                            {
+                                "word": "and",
+                                "start": 7.9199996,
+                                "end": 8.24,
+                                "confidence": 0.9915474
+                            },
+                            {
+                                "word": "jerry",
+                                "start": 8.24,
+                                "end": 8.553375,
+                                "confidence": 0.98191893
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

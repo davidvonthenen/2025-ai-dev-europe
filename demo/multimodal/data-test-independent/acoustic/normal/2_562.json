@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "aa55c131-e539-436c-971f-50dd61297a6b",
+        "sha256": "3ab18a3642b7b20cd2c5dd7a11606842b6de31978c447d9ec7b2b1578ba6b883",
+        "created": "2025-08-10T16:55:57.135Z",
+        "duration": 4.948,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay baby remember hey they're just fulfilling their christmas",
+                        "confidence": 0.80175304,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.53658307
+                            },
+                            {
+                                "word": "baby",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.42417765
+                            },
+                            {
+                                "word": "remember",
+                                "start": 0.96,
+                                "end": 1.4399999,
+                                "confidence": 0.80175304
+                            },
+                            {
+                                "word": "hey",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.7529768
+                            },
+                            {
+                                "word": "they're",
+                                "start": 2.72,
+                                "end": 3.04,
+                                "confidence": 0.9904654
+                            },
+                            {
+                                "word": "just",
+                                "start": 3.04,
+                                "end": 3.36,
+                                "confidence": 0.9989293
+                            },
+                            {
+                                "word": "fulfilling",
+                                "start": 3.36,
+                                "end": 3.86,
+                                "confidence": 0.9896473
+                            },
+                            {
+                                "word": "their",
+                                "start": 4.0,
+                                "end": 4.3199997,
+                                "confidence": 0.981845
+                            },
+                            {
+                                "word": "christmas",
+                                "start": 4.3199997,
+                                "end": 4.8199997,
+                                "confidence": 0.7720433
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

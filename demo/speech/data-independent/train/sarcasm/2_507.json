@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ecd9075a-4b96-43e1-87e0-82d8f5f6328c",
+        "sha256": "a5d29b63657962e0abef24b74486e4f344e4fa07d0265586425bacd3ae43625a",
+        "created": "2025-08-10T16:43:12.913Z",
+        "duration": 3.3190625,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i haven't taken her out of the trunk of the car yet",
+                        "confidence": 0.99942833,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.99923134
+                            },
+                            {
+                                "word": "haven't",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.99997646
+                            },
+                            {
+                                "word": "taken",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.99985635
+                            },
+                            {
+                                "word": "her",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9964071
+                            },
+                            {
+                                "word": "out",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9998847
+                            },
+                            {
+                                "word": "of",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9991316
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.12,
+                                "end": 1.1999999,
+                                "confidence": 0.9990501
+                            },
+                            {
+                                "word": "trunk",
+                                "start": 1.1999999,
+                                "end": 1.2749999,
+                                "confidence": 0.9997242
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.2749999,
+                                "end": 1.3499999,
+                                "confidence": 0.9994809
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.3499999,
+                                "end": 1.5999999,
+                                "confidence": 0.9991283
+                            },
+                            {
+                                "word": "car",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.99942833
+                            },
+                            {
+                                "word": "yet",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.9848031
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

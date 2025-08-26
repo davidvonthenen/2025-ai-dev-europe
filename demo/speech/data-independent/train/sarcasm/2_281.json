@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "734004b4-962d-4882-89dd-2df9dcfb58b0",
+        "sha256": "c958f6d9778ee9422be754fe7c04e77d36fe9528b77fd7e95765db446e31cc53",
+        "created": "2025-08-10T16:43:28.514Z",
+        "duration": 4.1085,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "course not mine i'm referring to cary grant he's living in the broom closet",
+                        "confidence": 0.99252945,
+                        "words": [
+                            {
+                                "word": "course",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.62150526
+                            },
+                            {
+                                "word": "not",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.6609625
+                            },
+                            {
+                                "word": "mine",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.6905067
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.98643816
+                            },
+                            {
+                                "word": "referring",
+                                "start": 1.04,
+                                "end": 1.4399999,
+                                "confidence": 0.9986065
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.99866176
+                            },
+                            {
+                                "word": "cary",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.985562
+                            },
+                            {
+                                "word": "grant",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.97303045
+                            },
+                            {
+                                "word": "he's",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.9987781
+                            },
+                            {
+                                "word": "living",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.99917006
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.9989498
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.99252945
+                            },
+                            {
+                                "word": "broom",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.9744596
+                            },
+                            {
+                                "word": "closet",
+                                "start": 3.36,
+                                "end": 3.86,
+                                "confidence": 0.9933795
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

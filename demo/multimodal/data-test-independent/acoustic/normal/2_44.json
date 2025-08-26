@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "3d1d2f36-f026-4393-8f15-efe8a085e86e",
+        "sha256": "f25bf109e6eb23fb1f2957ad3380a5cb5c9a881b62ce4dbd301c553651ead73c",
+        "created": "2025-08-10T16:56:12.346Z",
+        "duration": 2.8146875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "woah maybe i was",
+                        "confidence": 0.9943389,
+                        "words": [
+                            {
+                                "word": "woah",
+                                "start": 0.24,
+                                "end": 0.64,
+                                "confidence": 0.9342546
+                            },
+                            {
+                                "word": "maybe",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.9943389
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9948572
+                            },
+                            {
+                                "word": "was",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.99392056
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

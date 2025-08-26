@@ -1,0 +1,202 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "04ace476-8c61-4d58-a998-99731f31351a",
+        "sha256": "999aa0893b29be80d9a4fe8f4e596a2b04be9ab89e3299d0dae95a2b480cd1ae",
+        "created": "2025-08-10T16:44:24.828Z",
+        "duration": 12.374812,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no rose i'm nervous because if sonny bono gets elected mayor of palm springs he's gonna make all the postmen wear leather bell bottoms and a fur vest",
+                        "confidence": 0.9966249,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.7815385
+                            },
+                            {
+                                "word": "rose",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.99107635
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.99731934
+                            },
+                            {
+                                "word": "nervous",
+                                "start": 1.68,
+                                "end": 2.1599998,
+                                "confidence": 0.9998859
+                            },
+                            {
+                                "word": "because",
+                                "start": 2.1599998,
+                                "end": 2.48,
+                                "confidence": 0.9476373
+                            },
+                            {
+                                "word": "if",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.9910529
+                            },
+                            {
+                                "word": "sonny",
+                                "start": 2.72,
+                                "end": 3.12,
+                                "confidence": 0.98848933
+                            },
+                            {
+                                "word": "bono",
+                                "start": 3.12,
+                                "end": 3.52,
+                                "confidence": 0.9966249
+                            },
+                            {
+                                "word": "gets",
+                                "start": 3.52,
+                                "end": 3.84,
+                                "confidence": 0.99741095
+                            },
+                            {
+                                "word": "elected",
+                                "start": 3.84,
+                                "end": 4.3199997,
+                                "confidence": 0.9980563
+                            },
+                            {
+                                "word": "mayor",
+                                "start": 4.3199997,
+                                "end": 4.64,
+                                "confidence": 0.89758736
+                            },
+                            {
+                                "word": "of",
+                                "start": 4.64,
+                                "end": 4.88,
+                                "confidence": 0.9992943
+                            },
+                            {
+                                "word": "palm",
+                                "start": 4.88,
+                                "end": 5.2799997,
+                                "confidence": 0.9973489
+                            },
+                            {
+                                "word": "springs",
+                                "start": 5.2799997,
+                                "end": 5.7799997,
+                                "confidence": 0.9632987
+                            },
+                            {
+                                "word": "he's",
+                                "start": 6.3199997,
+                                "end": 6.64,
+                                "confidence": 0.9977933
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 6.64,
+                                "end": 6.8799996,
+                                "confidence": 0.97644776
+                            },
+                            {
+                                "word": "make",
+                                "start": 6.8799996,
+                                "end": 7.04,
+                                "confidence": 0.99913675
+                            },
+                            {
+                                "word": "all",
+                                "start": 7.04,
+                                "end": 7.2799997,
+                                "confidence": 0.9998574
+                            },
+                            {
+                                "word": "the",
+                                "start": 7.2799997,
+                                "end": 7.44,
+                                "confidence": 0.994755
+                            },
+                            {
+                                "word": "postmen",
+                                "start": 7.44,
+                                "end": 7.9199996,
+                                "confidence": 0.86412096
+                            },
+                            {
+                                "word": "wear",
+                                "start": 7.9199996,
+                                "end": 8.24,
+                                "confidence": 0.99930334
+                            },
+                            {
+                                "word": "leather",
+                                "start": 8.24,
+                                "end": 8.559999,
+                                "confidence": 0.9889775
+                            },
+                            {
+                                "word": "bell",
+                                "start": 8.559999,
+                                "end": 8.8,
+                                "confidence": 0.997233
+                            },
+                            {
+                                "word": "bottoms",
+                                "start": 8.8,
+                                "end": 9.2,
+                                "confidence": 0.9808717
+                            },
+                            {
+                                "word": "and",
+                                "start": 9.2,
+                                "end": 9.36,
+                                "confidence": 0.99118596
+                            },
+                            {
+                                "word": "a",
+                                "start": 9.36,
+                                "end": 9.5199995,
+                                "confidence": 0.99954295
+                            },
+                            {
+                                "word": "fur",
+                                "start": 9.5199995,
+                                "end": 9.84,
+                                "confidence": 0.99374217
+                            },
+                            {
+                                "word": "vest",
+                                "start": 9.84,
+                                "end": 10.34,
+                                "confidence": 0.99788606
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

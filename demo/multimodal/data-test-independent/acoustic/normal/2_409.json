@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7b73fd1b-1117-4e0f-91c9-a08bd7f2f108",
+        "sha256": "098548e953f03e90ddc478acb96165cdeff91b6eb147d108f6e309c755b87698",
+        "created": "2025-08-10T17:01:03.430Z",
+        "duration": 1.4381875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'll catch you guys later",
+                        "confidence": 0.98468924,
+                        "words": [
+                            {
+                                "word": "i'll",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.9793824
+                            },
+                            {
+                                "word": "catch",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9992086
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.9381875,
+                                "confidence": 0.9994729
+                            },
+                            {
+                                "word": "guys",
+                                "start": 0.9381875,
+                                "end": 1.1881875,
+                                "confidence": 0.98468924
+                            },
+                            {
+                                "word": "later",
+                                "start": 1.1881875,
+                                "end": 1.4381875,
+                                "confidence": 0.821927
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

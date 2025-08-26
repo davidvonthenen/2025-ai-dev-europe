@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "27f91ef4-bfad-4621-a065-cc288318989f",
+        "sha256": "895b8dd8ba860c5dab6f1358c4151c919ea1d0138305a976b3e0237f43d87951",
+        "created": "2025-08-10T17:11:13.953Z",
+        "duration": 2.3026874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh i'm so glad you asked it like that you",
+                        "confidence": 0.99636674,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.0,
+                                "end": 0.08,
+                                "confidence": 0.640363
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.9972372
+                            },
+                            {
+                                "word": "so",
+                                "start": 0.32,
+                                "end": 0.6,
+                                "confidence": 0.9985025
+                            },
+                            {
+                                "word": "glad",
+                                "start": 0.6,
+                                "end": 0.88,
+                                "confidence": 0.9995357
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99636674
+                            },
+                            {
+                                "word": "asked",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.9941141
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.36,
+                                "end": 1.4399999,
+                                "confidence": 0.99470747
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99877256
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.7804393
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.8399999,
+                                "end": 2.3026874,
+                                "confidence": 0.7577493
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,172 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7c4c9c59-5f6f-44d7-83dc-fd1a2af5b167",
+        "sha256": "9dca138582c25b41f5d0b2273aa6081ab5c4826c6435b3590204edd3c2074ca4",
+        "created": "2025-08-10T17:07:47.648Z",
+        "duration": 4.969375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you know the holidays are just around the corner maybe he wants to see if he can lodge the other testicle up there",
+                        "confidence": 0.998814,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.61934525
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9854754
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9995377
+                            },
+                            {
+                                "word": "holidays",
+                                "start": 0.39999998,
+                                "end": 0.88,
+                                "confidence": 0.9996753
+                            },
+                            {
+                                "word": "are",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.99949694
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9997887
+                            },
+                            {
+                                "word": "around",
+                                "start": 1.12,
+                                "end": 1.4399999,
+                                "confidence": 0.999526
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.4399999,
+                                "end": 1.52,
+                                "confidence": 0.9992415
+                            },
+                            {
+                                "word": "corner",
+                                "start": 1.52,
+                                "end": 1.92,
+                                "confidence": 0.99226046
+                            },
+                            {
+                                "word": "maybe",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.99890924
+                            },
+                            {
+                                "word": "he",
+                                "start": 2.1599998,
+                                "end": 2.24,
+                                "confidence": 0.93274647
+                            },
+                            {
+                                "word": "wants",
+                                "start": 2.24,
+                                "end": 2.3600001,
+                                "confidence": 0.998814
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.3600001,
+                                "end": 2.48,
+                                "confidence": 0.99781966
+                            },
+                            {
+                                "word": "see",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.9989305
+                            },
+                            {
+                                "word": "if",
+                                "start": 2.6399999,
+                                "end": 2.72,
+                                "confidence": 0.99147767
+                            },
+                            {
+                                "word": "he",
+                                "start": 2.72,
+                                "end": 2.8,
+                                "confidence": 0.97811735
+                            },
+                            {
+                                "word": "can",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.9982936
+                            },
+                            {
+                                "word": "lodge",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.9328294
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.9992023
+                            },
+                            {
+                                "word": "other",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.999033
+                            },
+                            {
+                                "word": "testicle",
+                                "start": 3.6,
+                                "end": 4.08,
+                                "confidence": 0.9972592
+                            },
+                            {
+                                "word": "up",
+                                "start": 4.08,
+                                "end": 4.24,
+                                "confidence": 0.9994091
+                            },
+                            {
+                                "word": "there",
+                                "start": 4.24,
+                                "end": 4.74,
+                                "confidence": 0.9977678
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

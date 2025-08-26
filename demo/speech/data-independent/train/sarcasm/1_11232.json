@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "46e25112-b258-42c2-a0c1-faba3ddfb2ca",
+        "sha256": "a569a92a9870e202e6d6fa9dc815ea25338f71e2db70a6810a34a91ce79e79c1",
+        "created": "2025-08-10T17:10:35.293Z",
+        "duration": 4.969375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and i love that i work and do all the cleaning and you're okay with that",
+                        "confidence": 0.99716324,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.4951021
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.99598086
+                            },
+                            {
+                                "word": "love",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.98875743
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99924195
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.998628
+                            },
+                            {
+                                "word": "work",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.7760722
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.99165386
+                            },
+                            {
+                                "word": "do",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.9994512
+                            },
+                            {
+                                "word": "all",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9998276
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.3999999,
+                                "end": 2.48,
+                                "confidence": 0.997156
+                            },
+                            {
+                                "word": "cleaning",
+                                "start": 2.48,
+                                "end": 2.8799999,
+                                "confidence": 0.7908102
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.8799999,
+                                "end": 3.28,
+                                "confidence": 0.99716324
+                            },
+                            {
+                                "word": "you're",
+                                "start": 3.28,
+                                "end": 3.6,
+                                "confidence": 0.99806786
+                            },
+                            {
+                                "word": "okay",
+                                "start": 3.6,
+                                "end": 3.84,
+                                "confidence": 0.9973955
+                            },
+                            {
+                                "word": "with",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.99856347
+                            },
+                            {
+                                "word": "that",
+                                "start": 4.08,
+                                "end": 4.58,
+                                "confidence": 0.94624937
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

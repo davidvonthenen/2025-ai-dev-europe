@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d8ec541e-a636-4936-886a-8a7d29759f21",
+        "sha256": "8cc3417602506dcccfff6e72336c6c868d14d2d64def386e4bbbb1a7afb7eac9",
+        "created": "2025-08-10T16:46:40.282Z",
+        "duration": 5.1301875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "well why don't you check-in one of my saddlebags while i chew on a bale of hay",
+                        "confidence": 0.9989146,
+                        "words": [
+                            {
+                                "word": "well",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.9798988
+                            },
+                            {
+                                "word": "why",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9967263
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9997591
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9992085
+                            },
+                            {
+                                "word": "check-in",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.9990001
+                            },
+                            {
+                                "word": "one",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9958834
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.12,
+                                "end": 1.1999999,
+                                "confidence": 0.9989146
+                            },
+                            {
+                                "word": "my",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99978477
+                            },
+                            {
+                                "word": "saddlebags",
+                                "start": 1.4399999,
+                                "end": 1.92,
+                                "confidence": 0.82732296
+                            },
+                            {
+                                "word": "while",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9788821
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.1599998,
+                                "end": 2.24,
+                                "confidence": 0.998803
+                            },
+                            {
+                                "word": "chew",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.9989153
+                            },
+                            {
+                                "word": "on",
+                                "start": 2.56,
+                                "end": 2.6399999,
+                                "confidence": 0.99941194
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.99895895
+                            },
+                            {
+                                "word": "bale",
+                                "start": 2.8,
+                                "end": 3.12,
+                                "confidence": 0.990359
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.99965584
+                            },
+                            {
+                                "word": "hay",
+                                "start": 3.28,
+                                "end": 3.78,
+                                "confidence": 0.9308056
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

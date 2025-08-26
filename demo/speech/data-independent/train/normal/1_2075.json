@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ea6c3eaa-1b72-4858-86f5-2769a7bc2101",
+        "sha256": "010df9e3a6dee1993b6552496d1ba998b04235663381c947b4358cd68d7cb036",
+        "created": "2025-08-10T17:15:40.833Z",
+        "duration": 2.921375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "there's no hurry mother tell them more about their secret love for each other",
+                        "confidence": 0.9990706,
+                        "words": [
+                            {
+                                "word": "there's",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.83160293
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9996567
+                            },
+                            {
+                                "word": "hurry",
+                                "start": 0.39999998,
+                                "end": 0.56,
+                                "confidence": 0.9322055
+                            },
+                            {
+                                "word": "mother",
+                                "start": 0.56,
+                                "end": 0.88,
+                                "confidence": 0.9365106
+                            },
+                            {
+                                "word": "tell",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99964094
+                            },
+                            {
+                                "word": "them",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9980293
+                            },
+                            {
+                                "word": "more",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99714005
+                            },
+                            {
+                                "word": "about",
+                                "start": 1.4399999,
+                                "end": 1.52,
+                                "confidence": 0.99941945
+                            },
+                            {
+                                "word": "their",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.99227965
+                            },
+                            {
+                                "word": "secret",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.9997073
+                            },
+                            {
+                                "word": "love",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9990706
+                            },
+                            {
+                                "word": "for",
+                                "start": 2.24,
+                                "end": 2.32,
+                                "confidence": 0.9993325
+                            },
+                            {
+                                "word": "each",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99976593
+                            },
+                            {
+                                "word": "other",
+                                "start": 2.48,
+                                "end": 2.921375,
+                                "confidence": 0.99727345
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

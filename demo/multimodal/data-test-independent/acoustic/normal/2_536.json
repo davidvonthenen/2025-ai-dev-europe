@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "3c15a6dd-d49c-4d9d-a8e3-478ded200ec3",
+        "sha256": "a7ec00d808ae76d070227ea0fc365d5f1c00f906b7dc3e13c6a2ef74f4aa132f",
+        "created": "2025-08-10T16:58:41.060Z",
+        "duration": 0.724,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "for the baby",
+                        "confidence": 0.61157006,
+                        "words": [
+                            {
+                                "word": "for",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.5039874
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.61157006
+                            },
+                            {
+                                "word": "baby",
+                                "start": 0.32,
+                                "end": 0.724,
+                                "confidence": 0.9166111
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

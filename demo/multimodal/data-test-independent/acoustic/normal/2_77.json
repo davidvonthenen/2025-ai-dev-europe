@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "cc88fe45-8814-4241-8e1e-a3c762af2dff",
+        "sha256": "a92829f62e8dcb905994572135fb2b4433e508bef2b5b91372854355b261bab1",
+        "created": "2025-08-10T17:00:35.420Z",
+        "duration": 5.1186876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "excuse me we switched apartments you can't eat our food anymore that that gravy train has ended",
+                        "confidence": 0.96289873,
+                        "words": [
+                            {
+                                "word": "excuse",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9395294
+                            },
+                            {
+                                "word": "me",
+                                "start": 0.32,
+                                "end": 0.82,
+                                "confidence": 0.946585
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9903279
+                            },
+                            {
+                                "word": "switched",
+                                "start": 1.1999999,
+                                "end": 1.68,
+                                "confidence": 0.98258626
+                            },
+                            {
+                                "word": "apartments",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.96289873
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.98966855
+                            },
+                            {
+                                "word": "can't",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9998388
+                            },
+                            {
+                                "word": "eat",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.9952023
+                            },
+                            {
+                                "word": "our",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.99815613
+                            },
+                            {
+                                "word": "food",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.99974626
+                            },
+                            {
+                                "word": "anymore",
+                                "start": 3.28,
+                                "end": 3.6,
+                                "confidence": 0.94457996
+                            },
+                            {
+                                "word": "that",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.8518465
+                            },
+                            {
+                                "word": "that",
+                                "start": 3.76,
+                                "end": 4.0,
+                                "confidence": 0.88833994
+                            },
+                            {
+                                "word": "gravy",
+                                "start": 4.0,
+                                "end": 4.4,
+                                "confidence": 0.95794475
+                            },
+                            {
+                                "word": "train",
+                                "start": 4.4,
+                                "end": 4.64,
+                                "confidence": 0.8873557
+                            },
+                            {
+                                "word": "has",
+                                "start": 4.64,
+                                "end": 4.7999997,
+                                "confidence": 0.87262994
+                            },
+                            {
+                                "word": "ended",
+                                "start": 4.7999997,
+                                "end": 5.1186876,
+                                "confidence": 0.9738618
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

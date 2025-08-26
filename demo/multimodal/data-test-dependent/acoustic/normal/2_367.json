@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f9576dd2-b039-42e7-970f-0bba32f32cc1",
+        "sha256": "58e647e2d7b90f2bf25979c89c0db598d85840c79ba60a9f35d214ae8097cc55",
+        "created": "2025-08-10T16:55:14.596Z",
+        "duration": 1.001375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "don't you wanna",
+                        "confidence": 0.98053104,
+                        "words": [
+                            {
+                                "word": "don't",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.87512124
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.98053104
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.99596894
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "cfd7f7a8-9fd2-4ba2-856c-6326a73dcc79",
+        "sha256": "d1c7989e35bb425c3bc4d8c7e7e6c4b6ab13a6c1ba3c0f437b48e73064aa7844",
+        "created": "2025-08-10T17:02:17.903Z",
+        "duration": 4.244,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'm starting to get a sense of that",
+                        "confidence": 0.9954839,
+                        "words": [
+                            {
+                                "word": "i'm",
+                                "start": 0.96,
+                                "end": 1.4399999,
+                                "confidence": 0.98674244
+                            },
+                            {
+                                "word": "starting",
+                                "start": 1.4399999,
+                                "end": 1.76,
+                                "confidence": 0.9954839
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.99846256
+                            },
+                            {
+                                "word": "get",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9982418
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.08,
+                                "end": 2.1599998,
+                                "confidence": 0.97176886
+                            },
+                            {
+                                "word": "sense",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.99928385
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.941449
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.84134805
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,148 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7436eed3-9721-48a7-b7dc-6861b6fceb55",
+        "sha256": "a2a0ac3244ee8e2740fbbd173a3cf484c0e1d4d40e8600c41c48741fb4e03377",
+        "created": "2025-08-10T17:10:07.487Z",
+        "duration": 6.8466873,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no i mean princess leia of course i mean bernadette she's a wonderful girl and she really likes you",
+                        "confidence": 0.99786246,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.5621159
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.24,
+                                "end": 0.32,
+                                "confidence": 0.99907076
+                            },
+                            {
+                                "word": "mean",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9983398
+                            },
+                            {
+                                "word": "princess",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.6213677
+                            },
+                            {
+                                "word": "leia",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.9635417
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.96493685
+                            },
+                            {
+                                "word": "course",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.7859758
+                            },
+                            {
+                                "word": "i",
+                                "start": 3.4399998,
+                                "end": 3.52,
+                                "confidence": 0.99954
+                            },
+                            {
+                                "word": "mean",
+                                "start": 3.52,
+                                "end": 3.84,
+                                "confidence": 0.9990947
+                            },
+                            {
+                                "word": "bernadette",
+                                "start": 3.84,
+                                "end": 4.34,
+                                "confidence": 0.9705504
+                            },
+                            {
+                                "word": "she's",
+                                "start": 4.4,
+                                "end": 4.56,
+                                "confidence": 0.99786246
+                            },
+                            {
+                                "word": "a",
+                                "start": 4.56,
+                                "end": 4.72,
+                                "confidence": 0.9991279
+                            },
+                            {
+                                "word": "wonderful",
+                                "start": 4.72,
+                                "end": 5.12,
+                                "confidence": 0.9997205
+                            },
+                            {
+                                "word": "girl",
+                                "start": 5.12,
+                                "end": 5.3599997,
+                                "confidence": 0.78536373
+                            },
+                            {
+                                "word": "and",
+                                "start": 5.3599997,
+                                "end": 5.52,
+                                "confidence": 0.99970573
+                            },
+                            {
+                                "word": "she",
+                                "start": 5.52,
+                                "end": 5.7599998,
+                                "confidence": 0.9996505
+                            },
+                            {
+                                "word": "really",
+                                "start": 5.7599998,
+                                "end": 6.08,
+                                "confidence": 0.9990476
+                            },
+                            {
+                                "word": "likes",
+                                "start": 6.08,
+                                "end": 6.3199997,
+                                "confidence": 0.99641573
+                            },
+                            {
+                                "word": "you",
+                                "start": 6.3199997,
+                                "end": 6.8199997,
+                                "confidence": 0.9953296
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "efcb5d9e-49af-428f-888b-c2fae1900fe9",
+        "sha256": "9c0e56f73a14a2730170b918690770719a24a1a857bd0e84c907bfbf123b2463",
+        "created": "2025-08-10T16:44:32.455Z",
+        "duration": 2.854625,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no blanche with a venus flytrap",
+                        "confidence": 0.93167084,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.8274966
+                            },
+                            {
+                                "word": "blanche",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.93167084
+                            },
+                            {
+                                "word": "with",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.8559072
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.8387287
+                            },
+                            {
+                                "word": "venus",
+                                "start": 1.04,
+                                "end": 1.52,
+                                "confidence": 0.99833435
+                            },
+                            {
+                                "word": "flytrap",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.9439456
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

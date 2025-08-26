@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d897c3d6-bdc0-43e7-aeb5-87a818613e8a",
+        "sha256": "320cae9bcbc8459279f5d368d229b2510a2c7896b6da75a413787eca97589d01",
+        "created": "2025-08-10T17:21:28.192Z",
+        "duration": 5.012,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "overheard bernadette tell howard she's making him a meatloaf and you don't have to not ask me twice",
+                        "confidence": 0.9987746,
+                        "words": [
+                            {
+                                "word": "overheard",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.99424344
+                            },
+                            {
+                                "word": "bernadette",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9967327
+                            },
+                            {
+                                "word": "tell",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99610424
+                            },
+                            {
+                                "word": "howard",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.9947273
+                            },
+                            {
+                                "word": "she's",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9617939
+                            },
+                            {
+                                "word": "making",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.99963355
+                            },
+                            {
+                                "word": "him",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.955701
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.9993954
+                            },
+                            {
+                                "word": "meatloaf",
+                                "start": 1.92,
+                                "end": 2.3999999,
+                                "confidence": 0.94833887
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.99958366
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9993755
+                            },
+                            {
+                                "word": "don't",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.99989724
+                            },
+                            {
+                                "word": "have",
+                                "start": 2.96,
+                                "end": 3.04,
+                                "confidence": 0.9996469
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.9987746
+                            },
+                            {
+                                "word": "not",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.99926156
+                            },
+                            {
+                                "word": "ask",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.9987496
+                            },
+                            {
+                                "word": "me",
+                                "start": 3.6,
+                                "end": 3.84,
+                                "confidence": 0.99958307
+                            },
+                            {
+                                "word": "twice",
+                                "start": 3.84,
+                                "end": 4.34,
+                                "confidence": 0.99857855
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

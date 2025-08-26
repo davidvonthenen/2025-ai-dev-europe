@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "12ddd401-4906-4e2a-885d-b4f55ce2118f",
+        "sha256": "985e202c27d79ddc006c620f039831882dcced54826f48ce7fbeb32f1c634d43",
+        "created": "2025-08-10T17:15:38.280Z",
+        "duration": 3.561375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i don't know what i'm gonna do i don't wanna break up over",
+                        "confidence": 0.9882874,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9775864
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9971907
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.64,
+                                "end": 0.71999997,
+                                "confidence": 0.9956944
+                            },
+                            {
+                                "word": "what",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9990121
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.99454284
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.98394066
+                            },
+                            {
+                                "word": "do",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.99813366
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.98089427
+                            },
+                            {
+                                "word": "don't",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.91346467
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.89031696
+                            },
+                            {
+                                "word": "break",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.9882874
+                            },
+                            {
+                                "word": "up",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.99525744
+                            },
+                            {
+                                "word": "over",
+                                "start": 3.12,
+                                "end": 3.561375,
+                                "confidence": 0.9569275
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

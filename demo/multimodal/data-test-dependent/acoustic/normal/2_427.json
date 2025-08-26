@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "944eb71e-6be4-45ef-ba2e-8f9cac92db2a",
+        "sha256": "5b987c8ce464e3a3ee716aadf9bdf605d5321a2cca2f8a5c691e3534ec39a29b",
+        "created": "2025-08-10T16:59:42.044Z",
+        "duration": 2.6226876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh that's a risky little name",
+                        "confidence": 0.9816123,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.92644376
+                            },
+                            {
+                                "word": "that's",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.97260576
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9896854
+                            },
+                            {
+                                "word": "risky",
+                                "start": 0.88,
+                                "end": 1.28,
+                                "confidence": 0.9954787
+                            },
+                            {
+                                "word": "little",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.89027435
+                            },
+                            {
+                                "word": "name",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.9816123
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

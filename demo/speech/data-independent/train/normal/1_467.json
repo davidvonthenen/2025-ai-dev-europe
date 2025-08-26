@@ -1,0 +1,184 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a30f5d20-8389-4b22-ba1a-e4a6db8730b9",
+        "sha256": "f356d5c1f54d1a96e7039015bebcc12c953f822eb1683851f4af06dd009943ee",
+        "created": "2025-08-10T17:12:11.272Z",
+        "duration": 7.956,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "that woman looks exactly like the pictures of princess benjali in the book how often does one see a beloved fictional character come to life",
+                        "confidence": 0.998147,
+                        "words": [
+                            {
+                                "word": "that",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.94339126
+                            },
+                            {
+                                "word": "woman",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9981547
+                            },
+                            {
+                                "word": "looks",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9984274
+                            },
+                            {
+                                "word": "exactly",
+                                "start": 1.04,
+                                "end": 1.52,
+                                "confidence": 0.99787796
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9985946
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.68,
+                                "end": 1.76,
+                                "confidence": 0.99822897
+                            },
+                            {
+                                "word": "pictures",
+                                "start": 1.76,
+                                "end": 2.08,
+                                "confidence": 0.99850535
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.998147
+                            },
+                            {
+                                "word": "princess",
+                                "start": 2.24,
+                                "end": 2.6399999,
+                                "confidence": 0.922267
+                            },
+                            {
+                                "word": "benjali",
+                                "start": 2.6399999,
+                                "end": 3.1399999,
+                                "confidence": 0.7558134
+                            },
+                            {
+                                "word": "in",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.9974796
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.99590766
+                            },
+                            {
+                                "word": "book",
+                                "start": 3.52,
+                                "end": 4.02,
+                                "confidence": 0.9819735
+                            },
+                            {
+                                "word": "how",
+                                "start": 4.16,
+                                "end": 4.4,
+                                "confidence": 0.9972566
+                            },
+                            {
+                                "word": "often",
+                                "start": 4.4,
+                                "end": 4.72,
+                                "confidence": 0.9997911
+                            },
+                            {
+                                "word": "does",
+                                "start": 4.72,
+                                "end": 4.88,
+                                "confidence": 0.99924445
+                            },
+                            {
+                                "word": "one",
+                                "start": 4.88,
+                                "end": 5.12,
+                                "confidence": 0.9927982
+                            },
+                            {
+                                "word": "see",
+                                "start": 5.12,
+                                "end": 5.44,
+                                "confidence": 0.99796534
+                            },
+                            {
+                                "word": "a",
+                                "start": 5.44,
+                                "end": 5.6,
+                                "confidence": 0.998995
+                            },
+                            {
+                                "word": "beloved",
+                                "start": 5.6,
+                                "end": 6.0,
+                                "confidence": 0.998919
+                            },
+                            {
+                                "word": "fictional",
+                                "start": 6.0,
+                                "end": 6.48,
+                                "confidence": 0.98965096
+                            },
+                            {
+                                "word": "character",
+                                "start": 6.48,
+                                "end": 6.8799996,
+                                "confidence": 0.9992436
+                            },
+                            {
+                                "word": "come",
+                                "start": 6.8799996,
+                                "end": 7.04,
+                                "confidence": 0.99876153
+                            },
+                            {
+                                "word": "to",
+                                "start": 7.04,
+                                "end": 7.2,
+                                "confidence": 0.9990707
+                            },
+                            {
+                                "word": "life",
+                                "start": 7.2,
+                                "end": 7.7,
+                                "confidence": 0.9893111
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

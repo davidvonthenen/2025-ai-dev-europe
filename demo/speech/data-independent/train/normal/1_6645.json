@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b0ef94f2-f5b8-41f7-adcb-327691923aa5",
+        "sha256": "e010d2470e284332a9c35d7f94a64b89597c64758eb71de09b7f908d3a60fa14",
+        "created": "2025-08-10T17:20:22.925Z",
+        "duration": 6.697375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "well that weighty took high waiz pictures of my junk last night for quagswist",
+                        "confidence": 0.98567027,
+                        "words": [
+                            {
+                                "word": "well",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.66936207
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.28,
+                                "end": 1.68,
+                                "confidence": 0.99134046
+                            },
+                            {
+                                "word": "weighty",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.7090926
+                            },
+                            {
+                                "word": "took",
+                                "start": 2.48,
+                                "end": 2.8,
+                                "confidence": 0.93879956
+                            },
+                            {
+                                "word": "high",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.70515263
+                            },
+                            {
+                                "word": "waiz",
+                                "start": 2.96,
+                                "end": 3.28,
+                                "confidence": 0.33189297
+                            },
+                            {
+                                "word": "pictures",
+                                "start": 3.28,
+                                "end": 3.6,
+                                "confidence": 0.9950858
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.6,
+                                "end": 3.6799998,
+                                "confidence": 0.98567027
+                            },
+                            {
+                                "word": "my",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.99946326
+                            },
+                            {
+                                "word": "junk",
+                                "start": 3.84,
+                                "end": 4.24,
+                                "confidence": 0.9928537
+                            },
+                            {
+                                "word": "last",
+                                "start": 4.24,
+                                "end": 4.4,
+                                "confidence": 0.99375314
+                            },
+                            {
+                                "word": "night",
+                                "start": 4.4,
+                                "end": 4.64,
+                                "confidence": 0.9984413
+                            },
+                            {
+                                "word": "for",
+                                "start": 4.64,
+                                "end": 4.88,
+                                "confidence": 0.9710097
+                            },
+                            {
+                                "word": "quagswist",
+                                "start": 4.88,
+                                "end": 5.38,
+                                "confidence": 0.67852557
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

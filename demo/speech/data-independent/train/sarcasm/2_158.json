@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d19e6760-5ec0-4113-9346-905e265436ec",
+        "sha256": "4fbdb31c42e245abd8afa171a3b9c49cc4eb6bd0accb8443d0deb56813e1b9f0",
+        "created": "2025-08-10T16:42:40.868Z",
+        "duration": 11.933625,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "a bucket of chicken i hope you like it extra flat and crispy",
+                        "confidence": 0.9977126,
+                        "words": [
+                            {
+                                "word": "a",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.976266
+                            },
+                            {
+                                "word": "bucket",
+                                "start": 1.04,
+                                "end": 1.52,
+                                "confidence": 0.99937385
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.999828
+                            },
+                            {
+                                "word": "chicken",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.9964954
+                            },
+                            {
+                                "word": "i",
+                                "start": 9.5199995,
+                                "end": 9.679999,
+                                "confidence": 0.8068932
+                            },
+                            {
+                                "word": "hope",
+                                "start": 9.679999,
+                                "end": 9.84,
+                                "confidence": 0.9993981
+                            },
+                            {
+                                "word": "you",
+                                "start": 9.84,
+                                "end": 10.08,
+                                "confidence": 0.99958676
+                            },
+                            {
+                                "word": "like",
+                                "start": 10.08,
+                                "end": 10.24,
+                                "confidence": 0.9809595
+                            },
+                            {
+                                "word": "it",
+                                "start": 10.24,
+                                "end": 10.4,
+                                "confidence": 0.9961255
+                            },
+                            {
+                                "word": "extra",
+                                "start": 10.4,
+                                "end": 10.8,
+                                "confidence": 0.9996213
+                            },
+                            {
+                                "word": "flat",
+                                "start": 10.8,
+                                "end": 11.12,
+                                "confidence": 0.9974974
+                            },
+                            {
+                                "word": "and",
+                                "start": 11.12,
+                                "end": 11.28,
+                                "confidence": 0.99900323
+                            },
+                            {
+                                "word": "crispy",
+                                "start": 11.28,
+                                "end": 11.78,
+                                "confidence": 0.9977126
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

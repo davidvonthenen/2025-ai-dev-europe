@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "999e2517-6f18-4ac9-b4a3-9bf0b69862ca",
+        "sha256": "fd7bb35cc13cc36f8b501aaca7a427eb8ccc0d4bce04a0b390ad9f397840e419",
+        "created": "2025-08-10T17:08:28.367Z",
+        "duration": 3.0066874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "a lot of people are working on that research",
+                        "confidence": 0.99717295,
+                        "words": [
+                            {
+                                "word": "a",
+                                "start": 0.0,
+                                "end": 0.39999998,
+                                "confidence": 0.9611559
+                            },
+                            {
+                                "word": "lot",
+                                "start": 0.39999998,
+                                "end": 0.56,
+                                "confidence": 0.9970578
+                            },
+                            {
+                                "word": "of",
+                                "start": 0.56,
+                                "end": 0.64,
+                                "confidence": 0.9995011
+                            },
+                            {
+                                "word": "people",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.99970156
+                            },
+                            {
+                                "word": "are",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.99717295
+                            },
+                            {
+                                "word": "working",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.9990336
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99941134
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9828851
+                            },
+                            {
+                                "word": "research",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.98536694
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

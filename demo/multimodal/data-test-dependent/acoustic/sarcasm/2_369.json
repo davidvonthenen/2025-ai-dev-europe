@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ab4b3a9c-3081-457a-9b01-b5c119b7969e",
+        "sha256": "27dbefc0ddf112e72709744093f12804e38e59fee3f7e8451ef7784312ced2d9",
+        "created": "2025-08-10T16:51:10.189Z",
+        "duration": 4.0853124,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i just have to do one thing really quickly it's not a big deal get up",
+                        "confidence": 0.99470633,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.8137163
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.99470633
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9912441
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99873585
+                            },
+                            {
+                                "word": "do",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9989353
+                            },
+                            {
+                                "word": "one",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.99852043
+                            },
+                            {
+                                "word": "thing",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.99960774
+                            },
+                            {
+                                "word": "really",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9350505
+                            },
+                            {
+                                "word": "quickly",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.8832153
+                            },
+                            {
+                                "word": "it's",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.97808546
+                            },
+                            {
+                                "word": "not",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.9990864
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.92,
+                                "end": 2.0,
+                                "confidence": 0.9982504
+                            },
+                            {
+                                "word": "big",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.99903786
+                            },
+                            {
+                                "word": "deal",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.9928036
+                            },
+                            {
+                                "word": "get",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.9480353
+                            },
+                            {
+                                "word": "up",
+                                "start": 2.72,
+                                "end": 3.22,
+                                "confidence": 0.9482415
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

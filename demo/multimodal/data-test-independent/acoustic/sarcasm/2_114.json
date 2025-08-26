@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7684fd04-f098-4c9e-947f-17e09ca73a54",
+        "sha256": "2e8d97d51210d82b3e719fc0b921de4cfb6de2c863cd4f776b0dcf4dbf265b0a",
+        "created": "2025-08-10T16:47:21.143Z",
+        "duration": 9.658063,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "spanish midgets spanish midgets wrestling julie okay yes i see how you got there",
+                        "confidence": 0.98834616,
+                        "words": [
+                            {
+                                "word": "spanish",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.5140429
+                            },
+                            {
+                                "word": "midgets",
+                                "start": 0.24,
+                                "end": 0.74,
+                                "confidence": 0.8083505
+                            },
+                            {
+                                "word": "spanish",
+                                "start": 2.0,
+                                "end": 2.3999999,
+                                "confidence": 0.9982685
+                            },
+                            {
+                                "word": "midgets",
+                                "start": 2.3999999,
+                                "end": 2.8799999,
+                                "confidence": 0.9929185
+                            },
+                            {
+                                "word": "wrestling",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.9064509
+                            },
+                            {
+                                "word": "julie",
+                                "start": 5.68,
+                                "end": 6.08,
+                                "confidence": 0.8985547
+                            },
+                            {
+                                "word": "okay",
+                                "start": 6.08,
+                                "end": 6.3999996,
+                                "confidence": 0.98834616
+                            },
+                            {
+                                "word": "yes",
+                                "start": 6.3999996,
+                                "end": 6.56,
+                                "confidence": 0.99074435
+                            },
+                            {
+                                "word": "i",
+                                "start": 6.56,
+                                "end": 6.72,
+                                "confidence": 0.99248534
+                            },
+                            {
+                                "word": "see",
+                                "start": 6.72,
+                                "end": 6.8799996,
+                                "confidence": 0.9936288
+                            },
+                            {
+                                "word": "how",
+                                "start": 6.8799996,
+                                "end": 6.96,
+                                "confidence": 0.8396278
+                            },
+                            {
+                                "word": "you",
+                                "start": 6.96,
+                                "end": 7.04,
+                                "confidence": 0.9238946
+                            },
+                            {
+                                "word": "got",
+                                "start": 7.04,
+                                "end": 7.2,
+                                "confidence": 0.9957638
+                            },
+                            {
+                                "word": "there",
+                                "start": 7.2,
+                                "end": 7.7,
+                                "confidence": 0.9776457
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

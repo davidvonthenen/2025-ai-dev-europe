@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "6f545ff0-91e5-45da-9750-f9f761b206dc",
+        "sha256": "2fb17a808871730c11f30bc1f5c8586d2b4ebee6aad0cd36c59272226ad705a7",
+        "created": "2025-08-10T16:50:33.437Z",
+        "duration": 10.331437,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "but sometimes i'll want you to steal third and i'll go like this",
+                        "confidence": 0.99772507,
+                        "words": [
+                            {
+                                "word": "but",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.86298984
+                            },
+                            {
+                                "word": "sometimes",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.7277399
+                            },
+                            {
+                                "word": "i'll",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.75845623
+                            },
+                            {
+                                "word": "want",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.99772507
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.99904674
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.9969228
+                            },
+                            {
+                                "word": "steal",
+                                "start": 3.1999998,
+                                "end": 3.6,
+                                "confidence": 0.9993298
+                            },
+                            {
+                                "word": "third",
+                                "start": 3.6,
+                                "end": 4.1,
+                                "confidence": 0.85049045
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.24,
+                                "end": 4.48,
+                                "confidence": 0.99851507
+                            },
+                            {
+                                "word": "i'll",
+                                "start": 4.48,
+                                "end": 4.72,
+                                "confidence": 0.9995618
+                            },
+                            {
+                                "word": "go",
+                                "start": 4.72,
+                                "end": 4.88,
+                                "confidence": 0.9997117
+                            },
+                            {
+                                "word": "like",
+                                "start": 4.88,
+                                "end": 5.12,
+                                "confidence": 0.99931586
+                            },
+                            {
+                                "word": "this",
+                                "start": 5.12,
+                                "end": 5.62,
+                                "confidence": 0.9963467
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

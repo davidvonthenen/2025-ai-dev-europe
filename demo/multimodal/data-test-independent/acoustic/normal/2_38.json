@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a5814109-5ade-411d-93d1-367f9930804d",
+        "sha256": "09e17abb06bd268fd8e6bd4157142e012463f287bbf2e3c3d230dc6f1e73d80c",
+        "created": "2025-08-10T16:58:37.227Z",
+        "duration": 2.1106875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "it's not a real game i made it up",
+                        "confidence": 0.9921409,
+                        "words": [
+                            {
+                                "word": "it's",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.7512702
+                            },
+                            {
+                                "word": "not",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99745756
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99835014
+                            },
+                            {
+                                "word": "real",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9977816
+                            },
+                            {
+                                "word": "game",
+                                "start": 1.04,
+                                "end": 1.4399999,
+                                "confidence": 0.912083
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9919498
+                            },
+                            {
+                                "word": "made",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9972155
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.9921409
+                            },
+                            {
+                                "word": "up",
+                                "start": 1.8399999,
+                                "end": 2.1106875,
+                                "confidence": 0.8909723
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

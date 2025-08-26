@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "accb210d-f57a-435e-8b8a-53e6252aa33b",
+        "sha256": "a60fa9127a59a2e71f61f22f6c511a2f08097e2dc00826c0abc5c0ca6c7f668a",
+        "created": "2025-08-10T16:57:49.152Z",
+        "duration": 2.153375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'm gonna kill myself",
+                        "confidence": 0.9863588,
+                        "words": [
+                            {
+                                "word": "i'm",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.96216154
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.946594
+                            },
+                            {
+                                "word": "kill",
+                                "start": 0.48,
+                                "end": 0.73,
+                                "confidence": 0.99442446
+                            },
+                            {
+                                "word": "myself",
+                                "start": 0.73,
+                                "end": 1.23,
+                                "confidence": 0.9863588
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

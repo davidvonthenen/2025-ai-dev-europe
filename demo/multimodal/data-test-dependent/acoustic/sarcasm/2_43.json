@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5f3f356a-f6d0-408e-a912-86236973f48a",
+        "sha256": "d9a2dbea26ec514946e5e43c253e8d557475123efde1e0c27209cbc71d09fd31",
+        "created": "2025-08-10T16:45:37.830Z",
+        "duration": 3.0706875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you know i'm twenty nine i mean who needs a savings account",
+                        "confidence": 0.99935746,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.43097287
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9513481
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.99935746
+                            },
+                            {
+                                "word": "twenty",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9997216
+                            },
+                            {
+                                "word": "nine",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99770164
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.9993956
+                            },
+                            {
+                                "word": "mean",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9978737
+                            },
+                            {
+                                "word": "who",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9996948
+                            },
+                            {
+                                "word": "needs",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99948835
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.9944782
+                            },
+                            {
+                                "word": "savings",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.999858
+                            },
+                            {
+                                "word": "account",
+                                "start": 2.0,
+                                "end": 2.5,
+                                "confidence": 0.99679947
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

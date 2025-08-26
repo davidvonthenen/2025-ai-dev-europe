@@ -1,0 +1,208 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "9bae8b82-22e5-43e1-b3a7-04eeac4d957b",
+        "sha256": "20dd5fcd4337283c37bab6b9d275f59768890f509fdcbb34270bfd93ef4924a1",
+        "created": "2025-08-10T16:57:05.149Z",
+        "duration": 8.798938,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and then and then you click it again and she's dressed she's a businesswoman she's walking down the street she's window shopping and all along every day she's naked",
+                        "confidence": 0.98758787,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.46533504
+                            },
+                            {
+                                "word": "then",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.5945588
+                            },
+                            {
+                                "word": "and",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.53104335
+                            },
+                            {
+                                "word": "then",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.995624
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.98758787
+                            },
+                            {
+                                "word": "click",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9584998
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.04,
+                                "end": 1.12,
+                                "confidence": 0.990198
+                            },
+                            {
+                                "word": "again",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.7997347
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.93614435
+                            },
+                            {
+                                "word": "she's",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.997636
+                            },
+                            {
+                                "word": "dressed",
+                                "start": 1.76,
+                                "end": 2.26,
+                                "confidence": 0.99172014
+                            },
+                            {
+                                "word": "she's",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.99281853
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.96717113
+                            },
+                            {
+                                "word": "businesswoman",
+                                "start": 3.28,
+                                "end": 3.78,
+                                "confidence": 0.9560117
+                            },
+                            {
+                                "word": "she's",
+                                "start": 4.16,
+                                "end": 4.4,
+                                "confidence": 0.9995055
+                            },
+                            {
+                                "word": "walking",
+                                "start": 4.4,
+                                "end": 4.72,
+                                "confidence": 0.99817634
+                            },
+                            {
+                                "word": "down",
+                                "start": 4.72,
+                                "end": 4.88,
+                                "confidence": 0.99900705
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.88,
+                                "end": 4.96,
+                                "confidence": 0.9932287
+                            },
+                            {
+                                "word": "street",
+                                "start": 4.96,
+                                "end": 5.2,
+                                "confidence": 0.9908016
+                            },
+                            {
+                                "word": "she's",
+                                "start": 5.2,
+                                "end": 5.52,
+                                "confidence": 0.99508846
+                            },
+                            {
+                                "word": "window",
+                                "start": 5.52,
+                                "end": 5.7599998,
+                                "confidence": 0.99078864
+                            },
+                            {
+                                "word": "shopping",
+                                "start": 5.7599998,
+                                "end": 6.08,
+                                "confidence": 0.7768633
+                            },
+                            {
+                                "word": "and",
+                                "start": 6.08,
+                                "end": 6.24,
+                                "confidence": 0.996855
+                            },
+                            {
+                                "word": "all",
+                                "start": 6.24,
+                                "end": 6.3999996,
+                                "confidence": 0.86877334
+                            },
+                            {
+                                "word": "along",
+                                "start": 6.3999996,
+                                "end": 6.72,
+                                "confidence": 0.5930384
+                            },
+                            {
+                                "word": "every",
+                                "start": 6.72,
+                                "end": 6.8799996,
+                                "confidence": 0.25686473
+                            },
+                            {
+                                "word": "day",
+                                "start": 6.8799996,
+                                "end": 7.12,
+                                "confidence": 0.52455986
+                            },
+                            {
+                                "word": "she's",
+                                "start": 7.12,
+                                "end": 7.2,
+                                "confidence": 0.7446013
+                            },
+                            {
+                                "word": "naked",
+                                "start": 7.2,
+                                "end": 7.7,
+                                "confidence": 0.9936097
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

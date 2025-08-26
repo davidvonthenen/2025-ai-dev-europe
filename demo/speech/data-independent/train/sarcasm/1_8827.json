@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c937cc05-c149-4038-b0ac-764d32b29513",
+        "sha256": "2a5e7777f1bff97b3086863d80e946bf0df0f6f3905454509fdcc59bcf080154",
+        "created": "2025-08-10T17:04:47.301Z",
+        "duration": 3.156,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "do you not tear off his clothes and take them right here on this table",
+                        "confidence": 0.9988175,
+                        "words": [
+                            {
+                                "word": "do",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.99882835
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.9877672
+                            },
+                            {
+                                "word": "not",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9997571
+                            },
+                            {
+                                "word": "tear",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9990429
+                            },
+                            {
+                                "word": "off",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99542254
+                            },
+                            {
+                                "word": "his",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.95811224
+                            },
+                            {
+                                "word": "clothes",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9991091
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.993411
+                            },
+                            {
+                                "word": "take",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9994105
+                            },
+                            {
+                                "word": "them",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.9071594
+                            },
+                            {
+                                "word": "right",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.99964035
+                            },
+                            {
+                                "word": "here",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.9993217
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9988175
+                            },
+                            {
+                                "word": "this",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.99761
+                            },
+                            {
+                                "word": "table",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.9923568
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

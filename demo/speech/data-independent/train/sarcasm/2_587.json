@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "61d9e4cb-ada2-47e3-92eb-739b5a6ece0c",
+        "sha256": "7b065ddd34a596b28db57645c2ca200524ea6cd04dc3c9007a55031e8350a25a",
+        "created": "2025-08-10T16:44:05.849Z",
+        "duration": 5.571375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh yes blanche about a half hour ago but now i've hidden her again so you can find",
+                        "confidence": 0.996145,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.7913767
+                            },
+                            {
+                                "word": "yes",
+                                "start": 0.32,
+                                "end": 0.71999997,
+                                "confidence": 0.9948001
+                            },
+                            {
+                                "word": "blanche",
+                                "start": 0.71999997,
+                                "end": 1.22,
+                                "confidence": 0.942292
+                            },
+                            {
+                                "word": "about",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99588627
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.996145
+                            },
+                            {
+                                "word": "half",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.9998492
+                            },
+                            {
+                                "word": "hour",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9998654
+                            },
+                            {
+                                "word": "ago",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.89516985
+                            },
+                            {
+                                "word": "but",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.9980901
+                            },
+                            {
+                                "word": "now",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.9951568
+                            },
+                            {
+                                "word": "i've",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.9872538
+                            },
+                            {
+                                "word": "hidden",
+                                "start": 3.52,
+                                "end": 3.84,
+                                "confidence": 0.9994943
+                            },
+                            {
+                                "word": "her",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.9991732
+                            },
+                            {
+                                "word": "again",
+                                "start": 4.08,
+                                "end": 4.56,
+                                "confidence": 0.7662716
+                            },
+                            {
+                                "word": "so",
+                                "start": 4.56,
+                                "end": 4.7999997,
+                                "confidence": 0.99952257
+                            },
+                            {
+                                "word": "you",
+                                "start": 4.7999997,
+                                "end": 4.96,
+                                "confidence": 0.99977535
+                            },
+                            {
+                                "word": "can",
+                                "start": 4.96,
+                                "end": 5.2,
+                                "confidence": 0.9993773
+                            },
+                            {
+                                "word": "find",
+                                "start": 5.2,
+                                "end": 5.571375,
+                                "confidence": 0.79570836
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

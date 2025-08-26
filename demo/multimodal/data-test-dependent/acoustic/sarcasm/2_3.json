@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f857e63c-46ef-412e-8b7e-b3fb68857ce1",
+        "sha256": "e70257451915e20dc8fb783dccf47b89a91cebf6545d13a07db04c15a9b95135",
+        "created": "2025-08-10T16:49:38.450Z",
+        "duration": 3.13325,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and i think my testicles may be in here too",
+                        "confidence": 0.9977859,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.5061073
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.6423589
+                            },
+                            {
+                                "word": "think",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9977859
+                            },
+                            {
+                                "word": "my",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9969643
+                            },
+                            {
+                                "word": "testicles",
+                                "start": 1.1999999,
+                                "end": 1.68,
+                                "confidence": 0.99931026
+                            },
+                            {
+                                "word": "may",
+                                "start": 1.68,
+                                "end": 1.76,
+                                "confidence": 0.9458187
+                            },
+                            {
+                                "word": "be",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.9991837
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.99889934
+                            },
+                            {
+                                "word": "here",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9986534
+                            },
+                            {
+                                "word": "too",
+                                "start": 2.1599998,
+                                "end": 2.6599998,
+                                "confidence": 0.844934
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

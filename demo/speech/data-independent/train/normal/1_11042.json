@@ -1,0 +1,154 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4c07a74f-0758-4333-bd16-8063d72a36b3",
+        "sha256": "f62d4c6abbeac6b2e0bdbe92346cb66d046c606995a64193f904c85e33f5ead9",
+        "created": "2025-08-10T17:18:02.462Z",
+        "duration": 5.225375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no one wants to see neil degrasse tyson in a wet t shirt bent over the hood of a porsche",
+                        "confidence": 0.9888054,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.4929314
+                            },
+                            {
+                                "word": "one",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.96142256
+                            },
+                            {
+                                "word": "wants",
+                                "start": 0.39999998,
+                                "end": 0.55999994,
+                                "confidence": 0.99572396
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.55999994,
+                                "end": 0.71999997,
+                                "confidence": 0.9982381
+                            },
+                            {
+                                "word": "see",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99547607
+                            },
+                            {
+                                "word": "neil",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9857076
+                            },
+                            {
+                                "word": "degrasse",
+                                "start": 1.12,
+                                "end": 1.5999999,
+                                "confidence": 0.92830896
+                            },
+                            {
+                                "word": "tyson",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.9991008
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.92,
+                                "end": 2.0,
+                                "confidence": 0.9753498
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9975592
+                            },
+                            {
+                                "word": "wet",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.6921295
+                            },
+                            {
+                                "word": "t",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.63734144
+                            },
+                            {
+                                "word": "shirt",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9969517
+                            },
+                            {
+                                "word": "bent",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.87916553
+                            },
+                            {
+                                "word": "over",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.99795413
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.99600536
+                            },
+                            {
+                                "word": "hood",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.9517102
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.52,
+                                "end": 3.6,
+                                "confidence": 0.99580836
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.9888054
+                            },
+                            {
+                                "word": "porsche",
+                                "start": 3.76,
+                                "end": 4.26,
+                                "confidence": 0.9819938
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

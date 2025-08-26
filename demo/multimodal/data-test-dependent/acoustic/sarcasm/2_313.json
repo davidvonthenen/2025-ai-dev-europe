@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "296c8b8b-be5e-447f-84c5-83797fadaeba",
+        "sha256": "6b803f83b408a5017bdfb9c57995c22c04c839dc2c2b5815cf50c78528eba38e",
+        "created": "2025-08-10T16:48:40.644Z",
+        "duration": 2.8146875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh sure go with the sissy",
+                        "confidence": 0.99060726,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.7395103
+                            },
+                            {
+                                "word": "sure",
+                                "start": 0.39999998,
+                                "end": 0.88,
+                                "confidence": 0.972908
+                            },
+                            {
+                                "word": "go",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9523113
+                            },
+                            {
+                                "word": "with",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.99952984
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9951002
+                            },
+                            {
+                                "word": "sissy",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.99060726
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

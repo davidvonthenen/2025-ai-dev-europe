@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5f0efd7f-0c32-4ecb-859b-5225f71e3748",
+        "sha256": "0252daedfc73697187c6a1a3029fdaad1853c3d6fece1838fe86f004b0eca569",
+        "created": "2025-08-10T16:53:40.223Z",
+        "duration": 5.780375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you see the perfect might be a problem yes had you said codependent or self destructive",
+                        "confidence": 0.97032756,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.98567176
+                            },
+                            {
+                                "word": "see",
+                                "start": 0.39999998,
+                                "end": 0.52,
+                                "confidence": 0.79905283
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.52,
+                                "end": 0.64,
+                                "confidence": 0.5203599
+                            },
+                            {
+                                "word": "perfect",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.9638576
+                            },
+                            {
+                                "word": "might",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9970385
+                            },
+                            {
+                                "word": "be",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.9994074
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9978301
+                            },
+                            {
+                                "word": "problem",
+                                "start": 1.4399999,
+                                "end": 1.92,
+                                "confidence": 0.98881257
+                            },
+                            {
+                                "word": "yes",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.5889664
+                            },
+                            {
+                                "word": "had",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.62194514
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9992519
+                            },
+                            {
+                                "word": "said",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.99848384
+                            },
+                            {
+                                "word": "codependent",
+                                "start": 3.12,
+                                "end": 3.62,
+                                "confidence": 0.96862066
+                            },
+                            {
+                                "word": "or",
+                                "start": 3.84,
+                                "end": 4.16,
+                                "confidence": 0.97032756
+                            },
+                            {
+                                "word": "self",
+                                "start": 4.16,
+                                "end": 4.48,
+                                "confidence": 0.9938638
+                            },
+                            {
+                                "word": "destructive",
+                                "start": 4.48,
+                                "end": 4.98,
+                                "confidence": 0.9569346
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

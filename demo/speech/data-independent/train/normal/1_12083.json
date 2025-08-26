@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2c8b13bf-98e7-4dd1-93ce-3d7505eeb4e6",
+        "sha256": "013b4bf7f7551eca5f42de0902e0033a0f5c3931fdca188d14da2850927da9f9",
+        "created": "2025-08-10T17:13:00.523Z",
+        "duration": 2.985375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "put it in your mouth and pop it like a zit",
+                        "confidence": 0.992804,
+                        "words": [
+                            {
+                                "word": "put",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.73169667
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.99664044
+                            },
+                            {
+                                "word": "in",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9986191
+                            },
+                            {
+                                "word": "your",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9994765
+                            },
+                            {
+                                "word": "mouth",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.99977523
+                            },
+                            {
+                                "word": "and",
+                                "start": 0.79999995,
+                                "end": 1.12,
+                                "confidence": 0.85397786
+                            },
+                            {
+                                "word": "pop",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.9866605
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9953471
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.992804
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.9575489
+                            },
+                            {
+                                "word": "zit",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.96872115
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

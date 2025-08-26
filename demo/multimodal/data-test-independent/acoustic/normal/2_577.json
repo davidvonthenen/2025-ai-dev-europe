@@ -1,0 +1,190 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "91dd8423-cc7d-49a5-8f13-a03798b5360a",
+        "sha256": "90751f445809de1b6eebc5b8bfbdbc5934f4cc928df79653f8bee750aa168fb7",
+        "created": "2025-08-10T16:55:43.881Z",
+        "duration": 10.964,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "on the other hand in in about seven months you're gonna have something that you're gonna love more than any guy you've ever gone out with",
+                        "confidence": 0.9971896,
+                        "words": [
+                            {
+                                "word": "on",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9784298
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9994318
+                            },
+                            {
+                                "word": "other",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9996743
+                            },
+                            {
+                                "word": "hand",
+                                "start": 0.71999997,
+                                "end": 1.12,
+                                "confidence": 0.98291874
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.96890163
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.9944419
+                            },
+                            {
+                                "word": "about",
+                                "start": 2.72,
+                                "end": 3.04,
+                                "confidence": 0.9983784
+                            },
+                            {
+                                "word": "seven",
+                                "start": 3.04,
+                                "end": 3.36,
+                                "confidence": 0.9997458
+                            },
+                            {
+                                "word": "months",
+                                "start": 3.36,
+                                "end": 3.86,
+                                "confidence": 0.9906498
+                            },
+                            {
+                                "word": "you're",
+                                "start": 4.88,
+                                "end": 5.12,
+                                "confidence": 0.99735945
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 5.12,
+                                "end": 5.3599997,
+                                "confidence": 0.9445281
+                            },
+                            {
+                                "word": "have",
+                                "start": 5.3599997,
+                                "end": 5.6,
+                                "confidence": 0.9969699
+                            },
+                            {
+                                "word": "something",
+                                "start": 5.6,
+                                "end": 6.1,
+                                "confidence": 0.9997043
+                            },
+                            {
+                                "word": "that",
+                                "start": 6.3199997,
+                                "end": 6.48,
+                                "confidence": 0.99760336
+                            },
+                            {
+                                "word": "you're",
+                                "start": 6.48,
+                                "end": 6.72,
+                                "confidence": 0.99941146
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 6.72,
+                                "end": 7.04,
+                                "confidence": 0.99202263
+                            },
+                            {
+                                "word": "love",
+                                "start": 7.04,
+                                "end": 7.54,
+                                "confidence": 0.9971896
+                            },
+                            {
+                                "word": "more",
+                                "start": 7.9199996,
+                                "end": 8.24,
+                                "confidence": 0.99386615
+                            },
+                            {
+                                "word": "than",
+                                "start": 8.24,
+                                "end": 8.74,
+                                "confidence": 0.99965715
+                            },
+                            {
+                                "word": "any",
+                                "start": 9.04,
+                                "end": 9.28,
+                                "confidence": 0.99934906
+                            },
+                            {
+                                "word": "guy",
+                                "start": 9.28,
+                                "end": 9.5199995,
+                                "confidence": 0.9994361
+                            },
+                            {
+                                "word": "you've",
+                                "start": 9.5199995,
+                                "end": 9.76,
+                                "confidence": 0.99647087
+                            },
+                            {
+                                "word": "ever",
+                                "start": 9.76,
+                                "end": 10.0,
+                                "confidence": 0.9987857
+                            },
+                            {
+                                "word": "gone",
+                                "start": 10.0,
+                                "end": 10.16,
+                                "confidence": 0.9871633
+                            },
+                            {
+                                "word": "out",
+                                "start": 10.16,
+                                "end": 10.32,
+                                "confidence": 0.99867165
+                            },
+                            {
+                                "word": "with",
+                                "start": 10.32,
+                                "end": 10.82,
+                                "confidence": 0.9943245
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

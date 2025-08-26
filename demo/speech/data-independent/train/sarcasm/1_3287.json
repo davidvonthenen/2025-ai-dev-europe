@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "fbf6d7ff-dac8-4823-b29e-6765286559d1",
+        "sha256": "2bce2b3b439a08b604ef40f0c6aefca188371e81535ef47bbb162457376f5aa6",
+        "created": "2025-08-10T17:03:07.136Z",
+        "duration": 4.18,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "we're at it why don't we put our hands behind our backs have an old fashioned eating contest",
+                        "confidence": 0.99543864,
+                        "words": [
+                            {
+                                "word": "we're",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.9177056
+                            },
+                            {
+                                "word": "at",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.97007084
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9765113
+                            },
+                            {
+                                "word": "why",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.99544024
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.56,
+                                "end": 0.64,
+                                "confidence": 0.9932712
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.64,
+                                "end": 0.71999997,
+                                "confidence": 0.99543864
+                            },
+                            {
+                                "word": "put",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9991886
+                            },
+                            {
+                                "word": "our",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.9960407
+                            },
+                            {
+                                "word": "hands",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.9986523
+                            },
+                            {
+                                "word": "behind",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9995732
+                            },
+                            {
+                                "word": "our",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.99881786
+                            },
+                            {
+                                "word": "backs",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.73271334
+                            },
+                            {
+                                "word": "have",
+                                "start": 2.0,
+                                "end": 2.08,
+                                "confidence": 0.9915583
+                            },
+                            {
+                                "word": "an",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.9989505
+                            },
+                            {
+                                "word": "old",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.99830234
+                            },
+                            {
+                                "word": "fashioned",
+                                "start": 2.3999999,
+                                "end": 2.8,
+                                "confidence": 0.98392534
+                            },
+                            {
+                                "word": "eating",
+                                "start": 2.8,
+                                "end": 3.12,
+                                "confidence": 0.79331815
+                            },
+                            {
+                                "word": "contest",
+                                "start": 3.12,
+                                "end": 3.62,
+                                "confidence": 0.901065
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

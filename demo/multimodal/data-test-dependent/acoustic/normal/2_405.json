@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e7efa09b-5099-4fb9-8208-b2596810cd2e",
+        "sha256": "05436c6793cd1cc6ca10bd77b3d2b05bf14d371fe3247d3546bba2403d3458df",
+        "created": "2025-08-10T16:54:23.924Z",
+        "duration": 2.4946876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'm supposed to teach a graduate seminar they were ten",
+                        "confidence": 0.9814829,
+                        "words": [
+                            {
+                                "word": "i'm",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.97098297
+                            },
+                            {
+                                "word": "supposed",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.98639584
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9986885
+                            },
+                            {
+                                "word": "teach",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.9965988
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9226192
+                            },
+                            {
+                                "word": "graduate",
+                                "start": 1.04,
+                                "end": 1.4399999,
+                                "confidence": 0.9814829
+                            },
+                            {
+                                "word": "seminar",
+                                "start": 1.4399999,
+                                "end": 1.76,
+                                "confidence": 0.7537304
+                            },
+                            {
+                                "word": "they",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.49364534
+                            },
+                            {
+                                "word": "were",
+                                "start": 1.8399999,
+                                "end": 2.09,
+                                "confidence": 0.8337738
+                            },
+                            {
+                                "word": "ten",
+                                "start": 2.09,
+                                "end": 2.4946876,
+                                "confidence": 0.98544866
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

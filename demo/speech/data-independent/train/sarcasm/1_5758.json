@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "adc805ec-6120-4d50-9a27-20ed5d96aa81",
+        "sha256": "eafe6bb7962144a2c4444ec77a5c0360f89e4fb082c41cf1e52e702189fb1e62",
+        "created": "2025-08-10T17:10:59.567Z",
+        "duration": 3.22,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no i could so see you being the face of hemmer rouge",
+                        "confidence": 0.9962991,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.39999998,
+                                "end": 0.56,
+                                "confidence": 0.6465702
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.56,
+                                "end": 0.71999997,
+                                "confidence": 0.9891599
+                            },
+                            {
+                                "word": "could",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9962991
+                            },
+                            {
+                                "word": "so",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9810698
+                            },
+                            {
+                                "word": "see",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99884254
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9993735
+                            },
+                            {
+                                "word": "being",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9985953
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.99201727
+                            },
+                            {
+                                "word": "face",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.999331
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.1599998,
+                                "end": 2.24,
+                                "confidence": 0.9978672
+                            },
+                            {
+                                "word": "hemmer",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.36065832
+                            },
+                            {
+                                "word": "rouge",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.9579605
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

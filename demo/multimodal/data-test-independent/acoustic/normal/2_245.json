@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "cb23d710-d78b-44dc-8344-8e86cccaaa68",
+        "sha256": "4d2d90769ec00f4c2cfcedfb17f04febd77377a821380b9aabb94fa18780edac",
+        "created": "2025-08-10T16:58:49.523Z",
+        "duration": 6.036,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i've been doing a lot of thinking and i look at my life yeah",
+                        "confidence": 0.9973375,
+                        "words": [
+                            {
+                                "word": "i've",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.9357265
+                            },
+                            {
+                                "word": "been",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.99938405
+                            },
+                            {
+                                "word": "doing",
+                                "start": 0.24,
+                                "end": 0.35999998,
+                                "confidence": 0.998752
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.35999998,
+                                "end": 0.48,
+                                "confidence": 0.99773574
+                            },
+                            {
+                                "word": "lot",
+                                "start": 0.48,
+                                "end": 0.68,
+                                "confidence": 0.99644935
+                            },
+                            {
+                                "word": "of",
+                                "start": 0.68,
+                                "end": 0.88,
+                                "confidence": 0.99836284
+                            },
+                            {
+                                "word": "thinking",
+                                "start": 0.88,
+                                "end": 1.38,
+                                "confidence": 0.7834073
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.8998679
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.8799999,
+                                "end": 2.96,
+                                "confidence": 0.9963971
+                            },
+                            {
+                                "word": "look",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9973375
+                            },
+                            {
+                                "word": "at",
+                                "start": 3.1999998,
+                                "end": 3.28,
+                                "confidence": 0.9991013
+                            },
+                            {
+                                "word": "my",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.9995103
+                            },
+                            {
+                                "word": "life",
+                                "start": 3.52,
+                                "end": 4.02,
+                                "confidence": 0.9947744
+                            },
+                            {
+                                "word": "yeah",
+                                "start": 4.56,
+                                "end": 5.06,
+                                "confidence": 0.9702158
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

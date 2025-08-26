@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2f09315e-1c53-4ddd-95ae-7ac70197dc70",
+        "sha256": "3d406292cba68e7c01b3dd8d28d185fe13089424de0d6faa86a4da1648796ffc",
+        "created": "2025-08-10T16:45:43.161Z",
+        "duration": 3.5976875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh satan's minions at work again",
+                        "confidence": 0.9847835,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.6038165
+                            },
+                            {
+                                "word": "satan's",
+                                "start": 0.79999995,
+                                "end": 1.3,
+                                "confidence": 0.9847835
+                            },
+                            {
+                                "word": "minions",
+                                "start": 1.36,
+                                "end": 1.76,
+                                "confidence": 0.9478556
+                            },
+                            {
+                                "word": "at",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.98814154
+                            },
+                            {
+                                "word": "work",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.99977857
+                            },
+                            {
+                                "word": "again",
+                                "start": 2.1599998,
+                                "end": 2.6599998,
+                                "confidence": 0.90767694
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

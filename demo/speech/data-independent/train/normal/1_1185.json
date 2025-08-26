@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "94e9b95e-7289-430e-a1b1-1bf602a46b11",
+        "sha256": "62068f99d7951f86f04ee3356919050729a5f0daf266d344844f4ebc4ded859c",
+        "created": "2025-08-10T17:16:01.287Z",
+        "duration": 2.772,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i think tonight was a very good start",
+                        "confidence": 0.9988024,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.89737636
+                            },
+                            {
+                                "word": "think",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.99891186
+                            },
+                            {
+                                "word": "tonight",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9971233
+                            },
+                            {
+                                "word": "was",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99834466
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.99947554
+                            },
+                            {
+                                "word": "very",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9988024
+                            },
+                            {
+                                "word": "good",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.99949265
+                            },
+                            {
+                                "word": "start",
+                                "start": 2.3999999,
+                                "end": 2.772,
+                                "confidence": 0.9867414
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

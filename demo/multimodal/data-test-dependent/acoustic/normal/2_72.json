@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e78e874e-971f-4137-bd3e-a02401ca1f81",
+        "sha256": "e31c1901a30dd42df8aa688aa8579188d73463a0d4a1fbfddff5ad309999ff6c",
+        "created": "2025-08-10T17:01:13.559Z",
+        "duration": 6.5266876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh well that probably wouldn't have been the most constructive solution",
+                        "confidence": 0.99707943,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.9740627
+                            },
+                            {
+                                "word": "well",
+                                "start": 0.32,
+                                "end": 0.82,
+                                "confidence": 0.89551234
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.48,
+                                "end": 2.8,
+                                "confidence": 0.5098481
+                            },
+                            {
+                                "word": "probably",
+                                "start": 2.8,
+                                "end": 3.28,
+                                "confidence": 0.9950872
+                            },
+                            {
+                                "word": "wouldn't",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.9984797
+                            },
+                            {
+                                "word": "have",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.9926651
+                            },
+                            {
+                                "word": "been",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.99951315
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.84,
+                                "end": 3.9199998,
+                                "confidence": 0.99923587
+                            },
+                            {
+                                "word": "most",
+                                "start": 3.9199998,
+                                "end": 4.16,
+                                "confidence": 0.9997929
+                            },
+                            {
+                                "word": "constructive",
+                                "start": 4.16,
+                                "end": 4.66,
+                                "confidence": 0.99972254
+                            },
+                            {
+                                "word": "solution",
+                                "start": 4.7999997,
+                                "end": 5.2999997,
+                                "confidence": 0.99707943
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

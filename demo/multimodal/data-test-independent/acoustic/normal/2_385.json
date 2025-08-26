@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b68cfb4a-e849-45f5-952c-79bc435b697d",
+        "sha256": "eac0b06d2de88ac8dd01f00e2c74763ac5a374c00ca270c08feb6990909a2a0b",
+        "created": "2025-08-10T17:01:25.458Z",
+        "duration": 1.0226876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "but i just went on",
+                        "confidence": 0.7083653,
+                        "words": [
+                            {
+                                "word": "but",
+                                "start": 0.0,
+                                "end": 0.04,
+                                "confidence": 0.4145072
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.04,
+                                "end": 0.08,
+                                "confidence": 0.9819241
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.08,
+                                "end": 0.52268755,
+                                "confidence": 0.5624558
+                            },
+                            {
+                                "word": "went",
+                                "start": 0.52268755,
+                                "end": 0.77268755,
+                                "confidence": 0.7083653
+                            },
+                            {
+                                "word": "on",
+                                "start": 0.77268755,
+                                "end": 1.0226876,
+                                "confidence": 0.96594894
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

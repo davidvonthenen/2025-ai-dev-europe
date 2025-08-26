@@ -1,0 +1,148 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "221fd8a9-ca21-4ac5-ade3-be840b95cd29",
+        "sha256": "88dd501273971270506fab208025ea63840e68e3b84421b5d7691f7adcc12929",
+        "created": "2025-08-10T17:17:58.589Z",
+        "duration": 5.85,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "to stewart your comic book store is out of this world just like the guy in this picture was",
+                        "confidence": 0.99872583,
+                        "words": [
+                            {
+                                "word": "to",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.81892383
+                            },
+                            {
+                                "word": "stewart",
+                                "start": 0.39999998,
+                                "end": 0.88,
+                                "confidence": 0.8382688
+                            },
+                            {
+                                "word": "your",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9459048
+                            },
+                            {
+                                "word": "comic",
+                                "start": 1.12,
+                                "end": 1.4399999,
+                                "confidence": 0.9971029
+                            },
+                            {
+                                "word": "book",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.92961884
+                            },
+                            {
+                                "word": "store",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.9785211
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9315901
+                            },
+                            {
+                                "word": "out",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.9983133
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.32,
+                                "end": 2.3999999,
+                                "confidence": 0.9993536
+                            },
+                            {
+                                "word": "this",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9996412
+                            },
+                            {
+                                "word": "world",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.7585795
+                            },
+                            {
+                                "word": "just",
+                                "start": 3.12,
+                                "end": 3.52,
+                                "confidence": 0.998961
+                            },
+                            {
+                                "word": "like",
+                                "start": 3.52,
+                                "end": 3.84,
+                                "confidence": 0.9993623
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.99956626
+                            },
+                            {
+                                "word": "guy",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.99988496
+                            },
+                            {
+                                "word": "in",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.99972004
+                            },
+                            {
+                                "word": "this",
+                                "start": 4.3199997,
+                                "end": 4.56,
+                                "confidence": 0.99893767
+                            },
+                            {
+                                "word": "picture",
+                                "start": 4.56,
+                                "end": 4.96,
+                                "confidence": 0.9999316
+                            },
+                            {
+                                "word": "was",
+                                "start": 4.96,
+                                "end": 5.46,
+                                "confidence": 0.99872583
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

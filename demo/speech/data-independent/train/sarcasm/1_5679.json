@@ -1,0 +1,172 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "446c66b2-aeb7-48f6-9d9a-1fd277f3c044",
+        "sha256": "11735607701e6dcf3287a88696e4cff98915a0590000045ea114eec678950f92",
+        "created": "2025-08-10T17:06:21.096Z",
+        "duration": 7.956,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'd like to respond to that sarcastically yes i relish the thought of a stranger covering my body with oil and rubbing it",
+                        "confidence": 0.9995753,
+                        "words": [
+                            {
+                                "word": "i'd",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.9952823
+                            },
+                            {
+                                "word": "like",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9995309
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9995753
+                            },
+                            {
+                                "word": "respond",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.99972934
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.99917185
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.9998845
+                            },
+                            {
+                                "word": "sarcastically",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.99674183
+                            },
+                            {
+                                "word": "yes",
+                                "start": 2.48,
+                                "end": 2.8799999,
+                                "confidence": 0.96148276
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.9997844
+                            },
+                            {
+                                "word": "relish",
+                                "start": 3.1999998,
+                                "end": 3.52,
+                                "confidence": 0.9974289
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.9996437
+                            },
+                            {
+                                "word": "thought",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.99962616
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.9199998,
+                                "end": 4.08,
+                                "confidence": 0.9998512
+                            },
+                            {
+                                "word": "a",
+                                "start": 4.08,
+                                "end": 4.24,
+                                "confidence": 0.99933004
+                            },
+                            {
+                                "word": "stranger",
+                                "start": 4.24,
+                                "end": 4.72,
+                                "confidence": 0.99981433
+                            },
+                            {
+                                "word": "covering",
+                                "start": 4.72,
+                                "end": 5.12,
+                                "confidence": 0.99955815
+                            },
+                            {
+                                "word": "my",
+                                "start": 5.12,
+                                "end": 5.2799997,
+                                "confidence": 0.99969554
+                            },
+                            {
+                                "word": "body",
+                                "start": 5.2799997,
+                                "end": 5.52,
+                                "confidence": 0.99993503
+                            },
+                            {
+                                "word": "with",
+                                "start": 5.52,
+                                "end": 5.7599998,
+                                "confidence": 0.9996427
+                            },
+                            {
+                                "word": "oil",
+                                "start": 5.7599998,
+                                "end": 6.08,
+                                "confidence": 0.9997124
+                            },
+                            {
+                                "word": "and",
+                                "start": 6.08,
+                                "end": 6.3199997,
+                                "confidence": 0.9977049
+                            },
+                            {
+                                "word": "rubbing",
+                                "start": 6.3199997,
+                                "end": 6.64,
+                                "confidence": 0.99898607
+                            },
+                            {
+                                "word": "it",
+                                "start": 6.64,
+                                "end": 7.14,
+                                "confidence": 0.98770356
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

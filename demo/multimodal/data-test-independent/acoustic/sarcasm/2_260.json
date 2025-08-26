@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "69b5a2a9-8153-41e8-98d6-c5cd402310d5",
+        "sha256": "8e4e6849c3b22216d2011c1335c250b231ed99f3f61b126d1acb0a22d389d1d4",
+        "created": "2025-08-10T16:47:42.188Z",
+        "duration": 2.985375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "k are you aware that nagi is an eel",
+                        "confidence": 0.9976489,
+                        "words": [
+                            {
+                                "word": "k",
+                                "start": 0.0,
+                                "end": 0.08,
+                                "confidence": 0.75244033
+                            },
+                            {
+                                "word": "are",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.9974903
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.99928206
+                            },
+                            {
+                                "word": "aware",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.9995442
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.99601716
+                            },
+                            {
+                                "word": "nagi",
+                                "start": 0.88,
+                                "end": 1.36,
+                                "confidence": 0.70155483
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9976489
+                            },
+                            {
+                                "word": "an",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9991417
+                            },
+                            {
+                                "word": "eel",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.9992586
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

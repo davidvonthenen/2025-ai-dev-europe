@@ -1,0 +1,154 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e357cfdc-05e7-4e64-97fc-a5b1af821bec",
+        "sha256": "24309bc8382f646b69649fe7d67655fd2024c91807c9e2fd1f246bd65cb36d32",
+        "created": "2025-08-10T17:07:27.575Z",
+        "duration": 6.057375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "sit with her hold her comfort her and if the moment feels right see if you can cup a feel",
+                        "confidence": 0.9969994,
+                        "words": [
+                            {
+                                "word": "sit",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.7929283
+                            },
+                            {
+                                "word": "with",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99952555
+                            },
+                            {
+                                "word": "her",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.8377999
+                            },
+                            {
+                                "word": "hold",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.9989868
+                            },
+                            {
+                                "word": "her",
+                                "start": 1.28,
+                                "end": 1.5999999,
+                                "confidence": 0.9976064
+                            },
+                            {
+                                "word": "comfort",
+                                "start": 1.5999999,
+                                "end": 2.08,
+                                "confidence": 0.99909484
+                            },
+                            {
+                                "word": "her",
+                                "start": 2.08,
+                                "end": 2.48,
+                                "confidence": 0.84242654
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.5206663
+                            },
+                            {
+                                "word": "if",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.9949981
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.8,
+                                "end": 2.8799999,
+                                "confidence": 0.99929965
+                            },
+                            {
+                                "word": "moment",
+                                "start": 2.8799999,
+                                "end": 3.28,
+                                "confidence": 0.9997763
+                            },
+                            {
+                                "word": "feels",
+                                "start": 3.28,
+                                "end": 3.6,
+                                "confidence": 0.99966645
+                            },
+                            {
+                                "word": "right",
+                                "start": 3.6,
+                                "end": 4.1,
+                                "confidence": 0.99828637
+                            },
+                            {
+                                "word": "see",
+                                "start": 4.24,
+                                "end": 4.48,
+                                "confidence": 0.9969994
+                            },
+                            {
+                                "word": "if",
+                                "start": 4.48,
+                                "end": 4.64,
+                                "confidence": 0.9988765
+                            },
+                            {
+                                "word": "you",
+                                "start": 4.64,
+                                "end": 4.7999997,
+                                "confidence": 0.9736318
+                            },
+                            {
+                                "word": "can",
+                                "start": 4.7999997,
+                                "end": 4.96,
+                                "confidence": 0.99550843
+                            },
+                            {
+                                "word": "cup",
+                                "start": 4.96,
+                                "end": 5.2799997,
+                                "confidence": 0.89836854
+                            },
+                            {
+                                "word": "a",
+                                "start": 5.2799997,
+                                "end": 5.3599997,
+                                "confidence": 0.98588365
+                            },
+                            {
+                                "word": "feel",
+                                "start": 5.3599997,
+                                "end": 5.8599997,
+                                "confidence": 0.9070002
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

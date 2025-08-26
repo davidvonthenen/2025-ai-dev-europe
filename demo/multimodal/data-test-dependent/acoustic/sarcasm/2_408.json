@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ca417ab5-a172-4647-9301-db716921d5a5",
+        "sha256": "a31882bc9de7a12dd033deb7a25df9b0ef15c77a197842704893e80c164d3294",
+        "created": "2025-08-10T16:53:06.920Z",
+        "duration": 5.0373125,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "but if you don't come back soon there's pretty much nothing i can do about it",
+                        "confidence": 0.9989544,
+                        "words": [
+                            {
+                                "word": "but",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.76173705
+                            },
+                            {
+                                "word": "if",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.996563
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9993686
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9998474
+                            },
+                            {
+                                "word": "come",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9995509
+                            },
+                            {
+                                "word": "back",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9994485
+                            },
+                            {
+                                "word": "soon",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.985847
+                            },
+                            {
+                                "word": "there's",
+                                "start": 2.72,
+                                "end": 3.12,
+                                "confidence": 0.9979125
+                            },
+                            {
+                                "word": "pretty",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.99828076
+                            },
+                            {
+                                "word": "much",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.99968994
+                            },
+                            {
+                                "word": "nothing",
+                                "start": 3.52,
+                                "end": 3.9199998,
+                                "confidence": 0.99943787
+                            },
+                            {
+                                "word": "i",
+                                "start": 3.9199998,
+                                "end": 4.0,
+                                "confidence": 0.9980033
+                            },
+                            {
+                                "word": "can",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.9992939
+                            },
+                            {
+                                "word": "do",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.9989544
+                            },
+                            {
+                                "word": "about",
+                                "start": 4.3199997,
+                                "end": 4.56,
+                                "confidence": 0.997431
+                            },
+                            {
+                                "word": "it",
+                                "start": 4.56,
+                                "end": 5.0373125,
+                                "confidence": 0.9819563
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4975e651-951d-41e9-a750-3efdb0ca5e91",
+        "sha256": "3065af84fa6499e22fb57682ffc04f725a3346a67581fe77f9b63b9d4e9ff08c",
+        "created": "2025-08-10T16:57:23.647Z",
+        "duration": 2.473375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "please don't call him i wanna call him let's call",
+                        "confidence": 0.88965046,
+                        "words": [
+                            {
+                                "word": "please",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.76878595
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.88965046
+                            },
+                            {
+                                "word": "call",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9871366
+                            },
+                            {
+                                "word": "him",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.78726923
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.7939603
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.68789977
+                            },
+                            {
+                                "word": "call",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.99812037
+                            },
+                            {
+                                "word": "him",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.9942539
+                            },
+                            {
+                                "word": "let's",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.81132275
+                            },
+                            {
+                                "word": "call",
+                                "start": 2.24,
+                                "end": 2.473375,
+                                "confidence": 0.9441425
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

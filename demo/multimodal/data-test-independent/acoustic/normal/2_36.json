@@ -1,0 +1,166 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4181f759-cea0-42b6-a8bb-b881161a439f",
+        "sha256": "90037509fee2d2b3a577ddcb1d82cb881c41057ab6faef8c1d7834beb8c4c7c5",
+        "created": "2025-08-10T16:56:27.487Z",
+        "duration": 7.209375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "deal is i don't want naked greasy strangers in my apartment when i wanna kick back with a puzzle beer cold beer",
+                        "confidence": 0.996644,
+                        "words": [
+                            {
+                                "word": "deal",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.8508454
+                            },
+                            {
+                                "word": "is",
+                                "start": 0.24,
+                                "end": 0.35999998,
+                                "confidence": 0.99552035
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.35999998,
+                                "end": 0.48,
+                                "confidence": 0.84295326
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.99988055
+                            },
+                            {
+                                "word": "want",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.9961289
+                            },
+                            {
+                                "word": "naked",
+                                "start": 0.96,
+                                "end": 1.36,
+                                "confidence": 0.9983045
+                            },
+                            {
+                                "word": "greasy",
+                                "start": 1.36,
+                                "end": 1.8399999,
+                                "confidence": 0.7702292
+                            },
+                            {
+                                "word": "strangers",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.9973303
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.99919254
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.99980205
+                            },
+                            {
+                                "word": "apartment",
+                                "start": 2.72,
+                                "end": 3.12,
+                                "confidence": 0.99947363
+                            },
+                            {
+                                "word": "when",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.7671071
+                            },
+                            {
+                                "word": "i",
+                                "start": 3.36,
+                                "end": 3.4399998,
+                                "confidence": 0.9990514
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 3.4399998,
+                                "end": 3.6799998,
+                                "confidence": 0.9571016
+                            },
+                            {
+                                "word": "kick",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.9983246
+                            },
+                            {
+                                "word": "back",
+                                "start": 3.9199998,
+                                "end": 4.16,
+                                "confidence": 0.98945796
+                            },
+                            {
+                                "word": "with",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.9994966
+                            },
+                            {
+                                "word": "a",
+                                "start": 4.3199997,
+                                "end": 4.48,
+                                "confidence": 0.96348584
+                            },
+                            {
+                                "word": "puzzle",
+                                "start": 4.48,
+                                "end": 4.98,
+                                "confidence": 0.96732044
+                            },
+                            {
+                                "word": "beer",
+                                "start": 5.12,
+                                "end": 5.62,
+                                "confidence": 0.91630745
+                            },
+                            {
+                                "word": "cold",
+                                "start": 5.68,
+                                "end": 6.08,
+                                "confidence": 0.996644
+                            },
+                            {
+                                "word": "beer",
+                                "start": 6.08,
+                                "end": 6.58,
+                                "confidence": 0.9984718
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

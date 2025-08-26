@@ -1,0 +1,226 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "97a8f301-03e2-4ac7-a365-9ebe77b858ac",
+        "sha256": "04030ad26a417982f8d8227a5647b3de29db088f368ecc2c6be84add4dfed379",
+        "created": "2025-08-10T17:17:47.432Z",
+        "duration": 12.18,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you may know i've been experimenting with elevated anxiety levels and i thought what better way to increase my discomfort than to subject myself to an evening of tasteless uncensored crotch talk",
+                        "confidence": 0.9986247,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.5348567
+                            },
+                            {
+                                "word": "may",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.96762866
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.86429036
+                            },
+                            {
+                                "word": "i've",
+                                "start": 0.79999995,
+                                "end": 1.12,
+                                "confidence": 0.98316896
+                            },
+                            {
+                                "word": "been",
+                                "start": 1.12,
+                                "end": 1.4399999,
+                                "confidence": 0.99942315
+                            },
+                            {
+                                "word": "experimenting",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.9964896
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.99928623
+                            },
+                            {
+                                "word": "elevated",
+                                "start": 2.32,
+                                "end": 2.82,
+                                "confidence": 0.9994423
+                            },
+                            {
+                                "word": "anxiety",
+                                "start": 2.8799999,
+                                "end": 3.36,
+                                "confidence": 0.9992661
+                            },
+                            {
+                                "word": "levels",
+                                "start": 3.36,
+                                "end": 3.86,
+                                "confidence": 0.81008756
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.08,
+                                "end": 4.3199997,
+                                "confidence": 0.9987072
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.3199997,
+                                "end": 4.56,
+                                "confidence": 0.9986247
+                            },
+                            {
+                                "word": "thought",
+                                "start": 4.56,
+                                "end": 4.96,
+                                "confidence": 0.9982316
+                            },
+                            {
+                                "word": "what",
+                                "start": 4.96,
+                                "end": 5.2799997,
+                                "confidence": 0.67386717
+                            },
+                            {
+                                "word": "better",
+                                "start": 5.2799997,
+                                "end": 5.52,
+                                "confidence": 0.9986958
+                            },
+                            {
+                                "word": "way",
+                                "start": 5.52,
+                                "end": 5.7599998,
+                                "confidence": 0.99838793
+                            },
+                            {
+                                "word": "to",
+                                "start": 5.7599998,
+                                "end": 5.92,
+                                "confidence": 0.9993168
+                            },
+                            {
+                                "word": "increase",
+                                "start": 5.92,
+                                "end": 6.3199997,
+                                "confidence": 0.99893445
+                            },
+                            {
+                                "word": "my",
+                                "start": 6.3199997,
+                                "end": 6.56,
+                                "confidence": 0.9996068
+                            },
+                            {
+                                "word": "discomfort",
+                                "start": 6.56,
+                                "end": 7.06,
+                                "confidence": 0.99966145
+                            },
+                            {
+                                "word": "than",
+                                "start": 7.2,
+                                "end": 7.44,
+                                "confidence": 0.95995337
+                            },
+                            {
+                                "word": "to",
+                                "start": 7.44,
+                                "end": 7.52,
+                                "confidence": 0.99520904
+                            },
+                            {
+                                "word": "subject",
+                                "start": 7.52,
+                                "end": 7.9199996,
+                                "confidence": 0.9993662
+                            },
+                            {
+                                "word": "myself",
+                                "start": 7.9199996,
+                                "end": 8.32,
+                                "confidence": 0.99830973
+                            },
+                            {
+                                "word": "to",
+                                "start": 8.32,
+                                "end": 8.4,
+                                "confidence": 0.9989176
+                            },
+                            {
+                                "word": "an",
+                                "start": 8.4,
+                                "end": 8.559999,
+                                "confidence": 0.9992021
+                            },
+                            {
+                                "word": "evening",
+                                "start": 8.559999,
+                                "end": 8.96,
+                                "confidence": 0.9997073
+                            },
+                            {
+                                "word": "of",
+                                "start": 8.96,
+                                "end": 9.2,
+                                "confidence": 0.9995926
+                            },
+                            {
+                                "word": "tasteless",
+                                "start": 9.2,
+                                "end": 9.7,
+                                "confidence": 0.8987212
+                            },
+                            {
+                                "word": "uncensored",
+                                "start": 9.92,
+                                "end": 10.42,
+                                "confidence": 0.8903588
+                            },
+                            {
+                                "word": "crotch",
+                                "start": 10.639999,
+                                "end": 10.96,
+                                "confidence": 0.9759626
+                            },
+                            {
+                                "word": "talk",
+                                "start": 10.96,
+                                "end": 11.46,
+                                "confidence": 0.7695792
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

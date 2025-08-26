@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7bf317f7-b3e1-4ad5-ac9c-be82570a7cef",
+        "sha256": "d1e983e5b4010b58ff812b3b3cf5f7563197b2b3abeb228abb28d44046f816c8",
+        "created": "2025-08-10T17:11:57.453Z",
+        "duration": 3.689375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "not to mention you'd have to power down on saturdays",
+                        "confidence": 0.99808216,
+                        "words": [
+                            {
+                                "word": "not",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9815159
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9970584
+                            },
+                            {
+                                "word": "mention",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9995555
+                            },
+                            {
+                                "word": "you'd",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.92263913
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.99935144
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.99787533
+                            },
+                            {
+                                "word": "power",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99962425
+                            },
+                            {
+                                "word": "down",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.99808216
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99917126
+                            },
+                            {
+                                "word": "saturdays",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.9960707
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

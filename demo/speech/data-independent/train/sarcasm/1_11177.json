@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b0db56e1-a6b9-4390-b079-d48a748b9381",
+        "sha256": "1ff4b71013c6805972244ab5ddd8de26f019c24fcff8e6ffe92cd01f07b767d2",
+        "created": "2025-08-10T17:02:14.126Z",
+        "duration": 4.948,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'm listening to you snore i'm wondering how i'll ever sleep without it",
+                        "confidence": 0.9970993,
+                        "words": [
+                            {
+                                "word": "i'm",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.83185875
+                            },
+                            {
+                                "word": "listening",
+                                "start": 0.32,
+                                "end": 0.71999997,
+                                "confidence": 0.9989538
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9992668
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9985007
+                            },
+                            {
+                                "word": "snore",
+                                "start": 1.12,
+                                "end": 1.62,
+                                "confidence": 0.9810783
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.97453123
+                            },
+                            {
+                                "word": "wondering",
+                                "start": 2.8,
+                                "end": 3.1999998,
+                                "confidence": 0.9991867
+                            },
+                            {
+                                "word": "how",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.9970993
+                            },
+                            {
+                                "word": "i'll",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.9953329
+                            },
+                            {
+                                "word": "ever",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.9966536
+                            },
+                            {
+                                "word": "sleep",
+                                "start": 3.6799998,
+                                "end": 4.0,
+                                "confidence": 0.9999273
+                            },
+                            {
+                                "word": "without",
+                                "start": 4.0,
+                                "end": 4.24,
+                                "confidence": 0.99982697
+                            },
+                            {
+                                "word": "it",
+                                "start": 4.24,
+                                "end": 4.74,
+                                "confidence": 0.994575
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

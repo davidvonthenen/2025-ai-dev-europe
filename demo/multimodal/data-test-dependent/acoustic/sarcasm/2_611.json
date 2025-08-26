@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "86f10698-b28c-4e3f-ace8-615f550209b2",
+        "sha256": "24a918eaafc9eb2ea408cd0ade8302284d4b4c69d5469d38d2c9e0c32b48c39e",
+        "created": "2025-08-10T16:45:28.298Z",
+        "duration": 1.065375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "just tell me now",
+                        "confidence": 0.9974322,
+                        "words": [
+                            {
+                                "word": "just",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.70659316
+                            },
+                            {
+                                "word": "tell",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9981285
+                            },
+                            {
+                                "word": "me",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9974322
+                            },
+                            {
+                                "word": "now",
+                                "start": 0.64,
+                                "end": 1.065375,
+                                "confidence": 0.91878986
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

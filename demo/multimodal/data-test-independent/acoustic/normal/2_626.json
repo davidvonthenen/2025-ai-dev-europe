@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ee1b0c79-89fa-4f2f-96de-ac4b134ecac0",
+        "sha256": "34b112e5923885d56e02a56f3875221583794e96f09ee08e747b30e31ea44782",
+        "created": "2025-08-10T17:00:29.038Z",
+        "duration": 3.4546876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "all i ever get to do now is pregnant stuff it just bums me out",
+                        "confidence": 0.9878709,
+                        "words": [
+                            {
+                                "word": "all",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.48277596
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9889338
+                            },
+                            {
+                                "word": "ever",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9793285
+                            },
+                            {
+                                "word": "get",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.9968478
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9983694
+                            },
+                            {
+                                "word": "do",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9981775
+                            },
+                            {
+                                "word": "now",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.9910505
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9974106
+                            },
+                            {
+                                "word": "pregnant",
+                                "start": 1.4399999,
+                                "end": 1.8399999,
+                                "confidence": 0.9777672
+                            },
+                            {
+                                "word": "stuff",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.8368274
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9742594
+                            },
+                            {
+                                "word": "just",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9878709
+                            },
+                            {
+                                "word": "bums",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.8183255
+                            },
+                            {
+                                "word": "me",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.9970451
+                            },
+                            {
+                                "word": "out",
+                                "start": 2.96,
+                                "end": 3.4546876,
+                                "confidence": 0.98218554
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

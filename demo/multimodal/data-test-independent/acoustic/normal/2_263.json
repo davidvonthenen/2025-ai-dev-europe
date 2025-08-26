@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "24cd5730-1fbd-400d-8fb1-0f9bd4db24c9",
+        "sha256": "7289c66a3cb34260100c6ce1b984abc46e4f5b5b7f01df484ce30fcb5e4d8b1e",
+        "created": "2025-08-10T16:56:23.705Z",
+        "duration": 2.153375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "wow imagine what our kids would look like",
+                        "confidence": 0.99421644,
+                        "words": [
+                            {
+                                "word": "wow",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.7776071
+                            },
+                            {
+                                "word": "imagine",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9891727
+                            },
+                            {
+                                "word": "what",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.99834454
+                            },
+                            {
+                                "word": "our",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.99784374
+                            },
+                            {
+                                "word": "kids",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99851006
+                            },
+                            {
+                                "word": "would",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9929096
+                            },
+                            {
+                                "word": "look",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99421644
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.8399999,
+                                "end": 2.153375,
+                                "confidence": 0.97944987
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

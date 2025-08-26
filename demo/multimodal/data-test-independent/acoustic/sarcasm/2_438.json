@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5f34adb8-3c56-42c8-b5e0-d84642369696",
+        "sha256": "94f9b1f71707318e6a2cb36d3f9b82cd93e8a225733d8adb7dba92afa422a103",
+        "created": "2025-08-10T16:45:53.433Z",
+        "duration": 4.0620623,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "really struck down in the pry by blibe",
+                        "confidence": 0.9819107,
+                        "words": [
+                            {
+                                "word": "really",
+                                "start": 0.79999995,
+                                "end": 1.3,
+                                "confidence": 0.8595866
+                            },
+                            {
+                                "word": "struck",
+                                "start": 2.3999999,
+                                "end": 2.72,
+                                "confidence": 0.9819107
+                            },
+                            {
+                                "word": "down",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.99651176
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.9829979
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.04,
+                                "end": 3.12,
+                                "confidence": 0.993345
+                            },
+                            {
+                                "word": "pry",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.9513854
+                            },
+                            {
+                                "word": "by",
+                                "start": 3.36,
+                                "end": 3.6,
+                                "confidence": 0.78094906
+                            },
+                            {
+                                "word": "blibe",
+                                "start": 3.6,
+                                "end": 4.0620623,
+                                "confidence": 0.6216443
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

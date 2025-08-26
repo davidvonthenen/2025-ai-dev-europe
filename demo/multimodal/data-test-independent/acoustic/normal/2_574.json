@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "98a88488-6e5c-4d62-af62-899b8062cd4d",
+        "sha256": "424ca37af8d8db7bd517dd8b37c6f2583abc47439be75c0bda09a70224602a8f",
+        "created": "2025-08-10T16:55:05.795Z",
+        "duration": 2.297375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you can't do anything",
+                        "confidence": 0.9983996,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.32,
+                                "end": 0.82,
+                                "confidence": 0.8448299
+                            },
+                            {
+                                "word": "can't",
+                                "start": 0.88,
+                                "end": 1.28,
+                                "confidence": 0.9983996
+                            },
+                            {
+                                "word": "do",
+                                "start": 1.28,
+                                "end": 1.68,
+                                "confidence": 0.9995003
+                            },
+                            {
+                                "word": "anything",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.99296033
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d3e7d7b0-6af4-498a-b550-92ec9a08144b",
+        "sha256": "86839be8fe20f461cec1cc130668d1aeb845835358fe0ca05e21f9e6959ac973",
+        "created": "2025-08-10T16:49:10.421Z",
+        "duration": 6.2215,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "joey ate my last stick of gum so i killed him do you think that was wrong",
+                        "confidence": 0.9977646,
+                        "words": [
+                            {
+                                "word": "joey",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.6986978
+                            },
+                            {
+                                "word": "ate",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.968631
+                            },
+                            {
+                                "word": "my",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.99826956
+                            },
+                            {
+                                "word": "last",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9996762
+                            },
+                            {
+                                "word": "stick",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9888095
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.99877304
+                            },
+                            {
+                                "word": "gum",
+                                "start": 1.76,
+                                "end": 2.08,
+                                "confidence": 0.87476367
+                            },
+                            {
+                                "word": "so",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.99648285
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99583554
+                            },
+                            {
+                                "word": "killed",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.9992106
+                            },
+                            {
+                                "word": "him",
+                                "start": 2.72,
+                                "end": 3.22,
+                                "confidence": 0.9907348
+                            },
+                            {
+                                "word": "do",
+                                "start": 4.64,
+                                "end": 4.88,
+                                "confidence": 0.87848943
+                            },
+                            {
+                                "word": "you",
+                                "start": 4.88,
+                                "end": 4.96,
+                                "confidence": 0.9977646
+                            },
+                            {
+                                "word": "think",
+                                "start": 4.96,
+                                "end": 5.2,
+                                "confidence": 0.9991321
+                            },
+                            {
+                                "word": "that",
+                                "start": 5.2,
+                                "end": 5.3599997,
+                                "confidence": 0.99938405
+                            },
+                            {
+                                "word": "was",
+                                "start": 5.3599997,
+                                "end": 5.6,
+                                "confidence": 0.99934906
+                            },
+                            {
+                                "word": "wrong",
+                                "start": 5.6,
+                                "end": 6.1,
+                                "confidence": 0.998278
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

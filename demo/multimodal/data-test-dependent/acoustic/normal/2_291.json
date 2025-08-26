@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "597a7dea-cb52-42a9-b632-2138582b63c0",
+        "sha256": "e67abb350673630fa7a84b429642afeb90fbbc0892bcbc2a0857a4ca06df3942",
+        "created": "2025-08-10T16:59:25.788Z",
+        "duration": 2.665375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "would you please excuse me for a moment",
+                        "confidence": 0.9959329,
+                        "words": [
+                            {
+                                "word": "would",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9844518
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9995327
+                            },
+                            {
+                                "word": "please",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.99058986
+                            },
+                            {
+                                "word": "excuse",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9943604
+                            },
+                            {
+                                "word": "me",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.99962485
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.9976457
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.24,
+                                "end": 2.32,
+                                "confidence": 0.9987478
+                            },
+                            {
+                                "word": "moment",
+                                "start": 2.32,
+                                "end": 2.665375,
+                                "confidence": 0.9959329
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

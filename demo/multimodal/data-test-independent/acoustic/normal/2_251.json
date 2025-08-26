@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c3ecaba7-6e31-4bd2-b205-999d61368857",
+        "sha256": "2f36ec5e39cd8df60c9f327b61a640f7367971a4a32b8a3764682b67fe486b49",
+        "created": "2025-08-10T16:58:47.352Z",
+        "duration": 2.388,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no you have been scrolling us all day",
+                        "confidence": 0.9947934,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.8053997
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99397755
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9934841
+                            },
+                            {
+                                "word": "been",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9990225
+                            },
+                            {
+                                "word": "scrolling",
+                                "start": 0.88,
+                                "end": 1.28,
+                                "confidence": 0.74350995
+                            },
+                            {
+                                "word": "us",
+                                "start": 1.28,
+                                "end": 1.5999999,
+                                "confidence": 0.99908864
+                            },
+                            {
+                                "word": "all",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9994783
+                            },
+                            {
+                                "word": "day",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.9947934
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

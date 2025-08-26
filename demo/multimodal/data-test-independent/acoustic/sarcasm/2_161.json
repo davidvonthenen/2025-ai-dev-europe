@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e5fde3c8-36ee-49bb-91cc-fdf2a321c4a2",
+        "sha256": "c8454425e8a3fa703acd7889d547c9dd294b39f313be7fb904d8b792d06a6318",
+        "created": "2025-08-10T16:45:34.872Z",
+        "duration": 4.201375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i can see it from right here it'll cost you one husband",
+                        "confidence": 0.9952632,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.9761737
+                            },
+                            {
+                                "word": "can",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.69771534
+                            },
+                            {
+                                "word": "see",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9952632
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.86872673
+                            },
+                            {
+                                "word": "from",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99873406
+                            },
+                            {
+                                "word": "right",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99779797
+                            },
+                            {
+                                "word": "here",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.9780515
+                            },
+                            {
+                                "word": "it'll",
+                                "start": 1.8399999,
+                                "end": 2.24,
+                                "confidence": 0.9777156
+                            },
+                            {
+                                "word": "cost",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9991523
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.99958974
+                            },
+                            {
+                                "word": "one",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.99914634
+                            },
+                            {
+                                "word": "husband",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.9890977
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

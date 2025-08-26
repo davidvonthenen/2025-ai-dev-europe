@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "dd44b2ce-cdb9-4a7e-8649-fa255539ecbe",
+        "sha256": "a365ff3c2b1258a02aeb935ba5b04c9322a690af8916fc8f50473d646abd9205",
+        "created": "2025-08-10T16:50:09.568Z",
+        "duration": 3.5744376,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "let me think let me think oh i don't care",
+                        "confidence": 0.998443,
+                        "words": [
+                            {
+                                "word": "let",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9843024
+                            },
+                            {
+                                "word": "me",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.99972266
+                            },
+                            {
+                                "word": "think",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9628955
+                            },
+                            {
+                                "word": "let",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99518675
+                            },
+                            {
+                                "word": "me",
+                                "start": 0.88,
+                                "end": 1.3599999,
+                                "confidence": 0.9999554
+                            },
+                            {
+                                "word": "think",
+                                "start": 1.3599999,
+                                "end": 1.8399999,
+                                "confidence": 0.99961734
+                            },
+                            {
+                                "word": "oh",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.9810627
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.3999999,
+                                "end": 2.48,
+                                "confidence": 0.9987373
+                            },
+                            {
+                                "word": "don't",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.99914587
+                            },
+                            {
+                                "word": "care",
+                                "start": 2.72,
+                                "end": 3.22,
+                                "confidence": 0.998443
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

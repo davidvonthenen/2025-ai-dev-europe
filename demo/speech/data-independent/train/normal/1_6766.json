@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "0cfe5571-3b79-4abc-b714-204d785adf67",
+        "sha256": "f609954a845792edf2aa524ae9ba1c3c7b6c9184ebf9c8aac5c9024ce7eef945",
+        "created": "2025-08-10T17:15:09.143Z",
+        "duration": 4.2866874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "maybe that's because i'm not being challenged it's the same reason einstein failed math",
+                        "confidence": 0.99934953,
+                        "words": [
+                            {
+                                "word": "maybe",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.9792061
+                            },
+                            {
+                                "word": "that's",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9945663
+                            },
+                            {
+                                "word": "because",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9996357
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.99934953
+                            },
+                            {
+                                "word": "not",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.99982435
+                            },
+                            {
+                                "word": "being",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.99976987
+                            },
+                            {
+                                "word": "challenged",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.99509466
+                            },
+                            {
+                                "word": "it's",
+                                "start": 2.1599998,
+                                "end": 2.48,
+                                "confidence": 0.9841145
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.99820447
+                            },
+                            {
+                                "word": "same",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.99975127
+                            },
+                            {
+                                "word": "reason",
+                                "start": 2.72,
+                                "end": 3.12,
+                                "confidence": 0.99949753
+                            },
+                            {
+                                "word": "einstein",
+                                "start": 3.12,
+                                "end": 3.6,
+                                "confidence": 0.99536276
+                            },
+                            {
+                                "word": "failed",
+                                "start": 3.6,
+                                "end": 4.0,
+                                "confidence": 0.9996375
+                            },
+                            {
+                                "word": "math",
+                                "start": 4.0,
+                                "end": 4.2866874,
+                                "confidence": 0.9949931
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

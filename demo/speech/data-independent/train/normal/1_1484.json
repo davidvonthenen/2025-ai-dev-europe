@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "87d0b449-b602-4fb2-9aa9-19a37d3d18ef",
+        "sha256": "12ae62fca21de29472b2dea2179aadaabb31cf2ba28cbc86df25244a344ac475",
+        "created": "2025-08-10T17:12:42.832Z",
+        "duration": 3.22,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "deal is that nobody touches food on my plate",
+                        "confidence": 0.9957248,
+                        "words": [
+                            {
+                                "word": "deal",
+                                "start": 0.32,
+                                "end": 0.79999995,
+                                "confidence": 0.40063575
+                            },
+                            {
+                                "word": "is",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.88874584
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.96,
+                                "end": 1.36,
+                                "confidence": 0.90231985
+                            },
+                            {
+                                "word": "nobody",
+                                "start": 1.36,
+                                "end": 1.8399999,
+                                "confidence": 0.9957248
+                            },
+                            {
+                                "word": "touches",
+                                "start": 1.8399999,
+                                "end": 2.32,
+                                "confidence": 0.99982136
+                            },
+                            {
+                                "word": "food",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.9996798
+                            },
+                            {
+                                "word": "on",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.99951947
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9993051
+                            },
+                            {
+                                "word": "plate",
+                                "start": 2.8799999,
+                                "end": 3.22,
+                                "confidence": 0.98539126
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

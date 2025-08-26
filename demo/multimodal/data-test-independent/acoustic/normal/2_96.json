@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "731c00bf-614b-418e-b653-5b7e18941f53",
+        "sha256": "bdf7c77f8fe3ca262910f6e6b817aa399b53e45d0ae3bdb15ae1574c2cab2d2e",
+        "created": "2025-08-10T16:54:00.275Z",
+        "duration": 12.798688,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "really no one's home i don't think so hello so when you get in there",
+                        "confidence": 0.9925936,
+                        "words": [
+                            {
+                                "word": "really",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.9726596
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.39999998,
+                                "end": 0.55999994,
+                                "confidence": 0.9637166
+                            },
+                            {
+                                "word": "one's",
+                                "start": 0.55999994,
+                                "end": 0.71999997,
+                                "confidence": 0.98718214
+                            },
+                            {
+                                "word": "home",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.95957005
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.997189
+                            },
+                            {
+                                "word": "don't",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.9999254
+                            },
+                            {
+                                "word": "think",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9996536
+                            },
+                            {
+                                "word": "so",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.9995041
+                            },
+                            {
+                                "word": "hello",
+                                "start": 2.1599998,
+                                "end": 2.6599998,
+                                "confidence": 0.9710578
+                            },
+                            {
+                                "word": "so",
+                                "start": 10.4,
+                                "end": 10.8,
+                                "confidence": 0.51223963
+                            },
+                            {
+                                "word": "when",
+                                "start": 10.8,
+                                "end": 11.04,
+                                "confidence": 0.97172034
+                            },
+                            {
+                                "word": "you",
+                                "start": 11.04,
+                                "end": 11.28,
+                                "confidence": 0.99920315
+                            },
+                            {
+                                "word": "get",
+                                "start": 11.28,
+                                "end": 11.599999,
+                                "confidence": 0.9987099
+                            },
+                            {
+                                "word": "in",
+                                "start": 11.599999,
+                                "end": 11.84,
+                                "confidence": 0.99792707
+                            },
+                            {
+                                "word": "there",
+                                "start": 11.84,
+                                "end": 12.34,
+                                "confidence": 0.9925936
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

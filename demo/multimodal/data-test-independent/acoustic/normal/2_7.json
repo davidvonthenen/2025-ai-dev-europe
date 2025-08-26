@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8be25389-86ce-46a7-be75-e00f3c9949c0",
+        "sha256": "0347f4969e551f287a554bd527a5a23b72e2298c5f3e4ca5996e6b193356a9be",
+        "created": "2025-08-10T16:58:53.891Z",
+        "duration": 3.177375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i've never loved anybody as much as i love you",
+                        "confidence": 0.9952081,
+                        "words": [
+                            {
+                                "word": "i've",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.9805105
+                            },
+                            {
+                                "word": "never",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9994461
+                            },
+                            {
+                                "word": "loved",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9463249
+                            },
+                            {
+                                "word": "anybody",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.9909825
+                            },
+                            {
+                                "word": "as",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9961863
+                            },
+                            {
+                                "word": "much",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.99868363
+                            },
+                            {
+                                "word": "as",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9952081
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.32,
+                                "end": 2.3999999,
+                                "confidence": 0.9969158
+                            },
+                            {
+                                "word": "love",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9789645
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.9758384
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

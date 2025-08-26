@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "aa0bf156-a4db-4b93-9ec9-3b4871a6ae5d",
+        "sha256": "2500681013198087129e3c1cf8190176930deac18f1683b4f0b87b212710331a",
+        "created": "2025-08-10T16:59:57.264Z",
+        "duration": 9.309813,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "see joe that's why your parents told you not to jump on the bed",
+                        "confidence": 0.99918354,
+                        "words": [
+                            {
+                                "word": "see",
+                                "start": 4.7999997,
+                                "end": 5.2799997,
+                                "confidence": 0.9727571
+                            },
+                            {
+                                "word": "joe",
+                                "start": 5.2799997,
+                                "end": 5.52,
+                                "confidence": 0.89758134
+                            },
+                            {
+                                "word": "that's",
+                                "start": 5.52,
+                                "end": 5.7599998,
+                                "confidence": 0.99918354
+                            },
+                            {
+                                "word": "why",
+                                "start": 5.7599998,
+                                "end": 5.92,
+                                "confidence": 0.9991497
+                            },
+                            {
+                                "word": "your",
+                                "start": 5.92,
+                                "end": 6.08,
+                                "confidence": 0.9954601
+                            },
+                            {
+                                "word": "parents",
+                                "start": 6.08,
+                                "end": 6.3999996,
+                                "confidence": 0.9997497
+                            },
+                            {
+                                "word": "told",
+                                "start": 6.3999996,
+                                "end": 6.64,
+                                "confidence": 0.9996544
+                            },
+                            {
+                                "word": "you",
+                                "start": 6.64,
+                                "end": 6.7999997,
+                                "confidence": 0.99960893
+                            },
+                            {
+                                "word": "not",
+                                "start": 6.7999997,
+                                "end": 7.04,
+                                "confidence": 0.9993438
+                            },
+                            {
+                                "word": "to",
+                                "start": 7.04,
+                                "end": 7.2,
+                                "confidence": 0.99889827
+                            },
+                            {
+                                "word": "jump",
+                                "start": 7.2,
+                                "end": 7.44,
+                                "confidence": 0.99980396
+                            },
+                            {
+                                "word": "on",
+                                "start": 7.44,
+                                "end": 7.6,
+                                "confidence": 0.999
+                            },
+                            {
+                                "word": "the",
+                                "start": 7.6,
+                                "end": 7.68,
+                                "confidence": 0.9992306
+                            },
+                            {
+                                "word": "bed",
+                                "start": 7.68,
+                                "end": 8.18,
+                                "confidence": 0.99592197
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

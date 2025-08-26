@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "307c4aaa-25cf-4d30-ba44-61194467bac2",
+        "sha256": "5f830edd2050f69cd0cb4a7ddde7b438f4a1f53164d9bf34054c9b10de0b0762",
+        "created": "2025-08-10T16:43:53.575Z",
+        "duration": 5.7106876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "his cappuccino maker",
+                        "confidence": 0.9858409,
+                        "words": [
+                            {
+                                "word": "his",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.8413718
+                            },
+                            {
+                                "word": "cappuccino",
+                                "start": 2.6399999,
+                                "end": 3.1399999,
+                                "confidence": 0.9996362
+                            },
+                            {
+                                "word": "maker",
+                                "start": 3.4399998,
+                                "end": 3.9399998,
+                                "confidence": 0.9858409
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

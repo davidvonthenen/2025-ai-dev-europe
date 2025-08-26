@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "15f0378b-2e2c-4280-899c-a44decb4624b",
+        "sha256": "927a7695ce95d0ee9a081a80d0104732c3dd118218f93c79868da1aa64d0e451",
+        "created": "2025-08-10T17:08:22.909Z",
+        "duration": 4.9906874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah well i'm sorry too but there's just no room for you in my wallet",
+                        "confidence": 0.99893314,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.74379194
+                            },
+                            {
+                                "word": "well",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.83102435
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.998796
+                            },
+                            {
+                                "word": "sorry",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.99922943
+                            },
+                            {
+                                "word": "too",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.77889323
+                            },
+                            {
+                                "word": "but",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99902415
+                            },
+                            {
+                                "word": "there's",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.9927386
+                            },
+                            {
+                                "word": "just",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.9953753
+                            },
+                            {
+                                "word": "no",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9994373
+                            },
+                            {
+                                "word": "room",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.99989843
+                            },
+                            {
+                                "word": "for",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.9997044
+                            },
+                            {
+                                "word": "you",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.999814
+                            },
+                            {
+                                "word": "in",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.99893314
+                            },
+                            {
+                                "word": "my",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.99973124
+                            },
+                            {
+                                "word": "wallet",
+                                "start": 3.6,
+                                "end": 4.1,
+                                "confidence": 0.99558246
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,160 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c0a3530b-c275-44fe-b63b-3f13441d2ddb",
+        "sha256": "b8640da92a76f1ca1b81cc78df0f7802096f8a4ad97f0d13c36ba015869022bd",
+        "created": "2025-08-10T16:50:58.265Z",
+        "duration": 4.3639374,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "it'll probably slow it down at first but once i get used to the extra weight i'll be back on track",
+                        "confidence": 0.997521,
+                        "words": [
+                            {
+                                "word": "it'll",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.8840177
+                            },
+                            {
+                                "word": "probably",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.998692
+                            },
+                            {
+                                "word": "slow",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.99631006
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.99066913
+                            },
+                            {
+                                "word": "down",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.99959844
+                            },
+                            {
+                                "word": "at",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9904873
+                            },
+                            {
+                                "word": "first",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.8689106
+                            },
+                            {
+                                "word": "but",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.99893385
+                            },
+                            {
+                                "word": "once",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9825713
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.997521
+                            },
+                            {
+                                "word": "get",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9988427
+                            },
+                            {
+                                "word": "used",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9954791
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.56,
+                                "end": 2.6399999,
+                                "confidence": 0.98839706
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.6399999,
+                                "end": 2.72,
+                                "confidence": 0.99641836
+                            },
+                            {
+                                "word": "extra",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.99926466
+                            },
+                            {
+                                "word": "weight",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.92536074
+                            },
+                            {
+                                "word": "i'll",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.99906063
+                            },
+                            {
+                                "word": "be",
+                                "start": 3.4399998,
+                                "end": 3.52,
+                                "confidence": 0.99842656
+                            },
+                            {
+                                "word": "back",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.9987109
+                            },
+                            {
+                                "word": "on",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.99903286
+                            },
+                            {
+                                "word": "track",
+                                "start": 3.9199998,
+                                "end": 4.3639374,
+                                "confidence": 0.99814934
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

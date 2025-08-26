@@ -1,0 +1,202 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "9bfb7b15-ac06-4e89-9424-cef2e7d22199",
+        "sha256": "f97d36c5df59023e694042519c22fb8778e757d5c5aaaf4cab7d2ea18f586be5",
+        "created": "2025-08-10T17:07:56.094Z",
+        "duration": 8.98,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i love that you take pride in your looks even when i have to pee in the morning and you're in there spending an hour on your hair",
+                        "confidence": 0.9990038,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9646703
+                            },
+                            {
+                                "word": "love",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9961908
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9848529
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.9993905
+                            },
+                            {
+                                "word": "take",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9988133
+                            },
+                            {
+                                "word": "pride",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.99954164
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9990038
+                            },
+                            {
+                                "word": "your",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9993198
+                            },
+                            {
+                                "word": "looks",
+                                "start": 2.72,
+                                "end": 3.22,
+                                "confidence": 0.70689917
+                            },
+                            {
+                                "word": "even",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.98093534
+                            },
+                            {
+                                "word": "when",
+                                "start": 3.9199998,
+                                "end": 4.08,
+                                "confidence": 0.9994
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.08,
+                                "end": 4.16,
+                                "confidence": 0.999451
+                            },
+                            {
+                                "word": "have",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.99929035
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.3199997,
+                                "end": 4.4,
+                                "confidence": 0.9979528
+                            },
+                            {
+                                "word": "pee",
+                                "start": 4.4,
+                                "end": 4.56,
+                                "confidence": 0.99987507
+                            },
+                            {
+                                "word": "in",
+                                "start": 4.56,
+                                "end": 4.72,
+                                "confidence": 0.9995844
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.72,
+                                "end": 4.7999997,
+                                "confidence": 0.99889636
+                            },
+                            {
+                                "word": "morning",
+                                "start": 4.7999997,
+                                "end": 5.04,
+                                "confidence": 0.99990296
+                            },
+                            {
+                                "word": "and",
+                                "start": 5.04,
+                                "end": 5.2,
+                                "confidence": 0.8041123
+                            },
+                            {
+                                "word": "you're",
+                                "start": 5.2,
+                                "end": 5.44,
+                                "confidence": 0.9989961
+                            },
+                            {
+                                "word": "in",
+                                "start": 5.44,
+                                "end": 5.52,
+                                "confidence": 0.99908113
+                            },
+                            {
+                                "word": "there",
+                                "start": 5.52,
+                                "end": 5.7599998,
+                                "confidence": 0.9988305
+                            },
+                            {
+                                "word": "spending",
+                                "start": 5.7599998,
+                                "end": 6.08,
+                                "confidence": 0.98989934
+                            },
+                            {
+                                "word": "an",
+                                "start": 6.08,
+                                "end": 6.24,
+                                "confidence": 0.99852055
+                            },
+                            {
+                                "word": "hour",
+                                "start": 6.24,
+                                "end": 6.48,
+                                "confidence": 0.9999689
+                            },
+                            {
+                                "word": "on",
+                                "start": 6.48,
+                                "end": 6.64,
+                                "confidence": 0.9993568
+                            },
+                            {
+                                "word": "your",
+                                "start": 6.64,
+                                "end": 6.8799996,
+                                "confidence": 0.9991498
+                            },
+                            {
+                                "word": "hair",
+                                "start": 6.8799996,
+                                "end": 7.3799996,
+                                "confidence": 0.9986396
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ff56ec1f-0f72-4cf4-a8be-a08bc9bc7e78",
+        "sha256": "5f33550314f49169059813c05b96b1ac5319a4d41f247143d3993a80023e98fb",
+        "created": "2025-08-10T17:20:54.796Z",
+        "duration": 4.4146876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh just me her and a couple of the big wigs as part of a bonus she got",
+                        "confidence": 0.97995114,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.39999998,
+                                "end": 0.56,
+                                "confidence": 0.8889999
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.56,
+                                "end": 1.04,
+                                "confidence": 0.9676325
+                            },
+                            {
+                                "word": "me",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.98686725
+                            },
+                            {
+                                "word": "her",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9534916
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.9941732
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.96800554
+                            },
+                            {
+                                "word": "couple",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9968008
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.24,
+                                "end": 2.32,
+                                "confidence": 0.95392877
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.97995114
+                            },
+                            {
+                                "word": "big",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99908304
+                            },
+                            {
+                                "word": "wigs",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.8655181
+                            },
+                            {
+                                "word": "as",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.5251251
+                            },
+                            {
+                                "word": "part",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.99731016
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.99940085
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.36,
+                                "end": 3.4399998,
+                                "confidence": 0.95931333
+                            },
+                            {
+                                "word": "bonus",
+                                "start": 3.4399998,
+                                "end": 3.84,
+                                "confidence": 0.99957436
+                            },
+                            {
+                                "word": "she",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.5677038
+                            },
+                            {
+                                "word": "got",
+                                "start": 4.0,
+                                "end": 4.4146876,
+                                "confidence": 0.9880579
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

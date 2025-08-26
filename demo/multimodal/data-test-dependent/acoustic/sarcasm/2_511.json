@@ -1,0 +1,190 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "15cfd2e8-a85a-4db5-bacd-f2a1fd93378f",
+        "sha256": "1f744adb9b8d4667a737919579146fefb145503ff67bdab209deab7592003b99",
+        "created": "2025-08-10T16:47:02.720Z",
+        "duration": 7.19675,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you said that you paid all that money because those boots go with skirts dresses and pants what are you planning on wearing a chicken suit",
+                        "confidence": 0.9986664,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.9909603
+                            },
+                            {
+                                "word": "said",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.999037
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9981553
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9997249
+                            },
+                            {
+                                "word": "paid",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9952624
+                            },
+                            {
+                                "word": "all",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99979
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.995376
+                            },
+                            {
+                                "word": "money",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.99960345
+                            },
+                            {
+                                "word": "because",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.9883825
+                            },
+                            {
+                                "word": "those",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.9995309
+                            },
+                            {
+                                "word": "boots",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.9991221
+                            },
+                            {
+                                "word": "go",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.9991002
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.99417865
+                            },
+                            {
+                                "word": "skirts",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.9912996
+                            },
+                            {
+                                "word": "dresses",
+                                "start": 3.4399998,
+                                "end": 3.84,
+                                "confidence": 0.96482235
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.84,
+                                "end": 4.16,
+                                "confidence": 0.9998171
+                            },
+                            {
+                                "word": "pants",
+                                "start": 4.16,
+                                "end": 4.66,
+                                "confidence": 0.9977286
+                            },
+                            {
+                                "word": "what",
+                                "start": 4.7999997,
+                                "end": 5.04,
+                                "confidence": 0.9961665
+                            },
+                            {
+                                "word": "are",
+                                "start": 5.04,
+                                "end": 5.12,
+                                "confidence": 0.99379706
+                            },
+                            {
+                                "word": "you",
+                                "start": 5.12,
+                                "end": 5.2,
+                                "confidence": 0.99857545
+                            },
+                            {
+                                "word": "planning",
+                                "start": 5.2,
+                                "end": 5.52,
+                                "confidence": 0.99989533
+                            },
+                            {
+                                "word": "on",
+                                "start": 5.52,
+                                "end": 5.68,
+                                "confidence": 0.9995683
+                            },
+                            {
+                                "word": "wearing",
+                                "start": 5.68,
+                                "end": 6.16,
+                                "confidence": 0.92202187
+                            },
+                            {
+                                "word": "a",
+                                "start": 6.16,
+                                "end": 6.3199997,
+                                "confidence": 0.99914896
+                            },
+                            {
+                                "word": "chicken",
+                                "start": 6.3199997,
+                                "end": 6.64,
+                                "confidence": 0.99957234
+                            },
+                            {
+                                "word": "suit",
+                                "start": 6.64,
+                                "end": 7.14,
+                                "confidence": 0.9986664
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

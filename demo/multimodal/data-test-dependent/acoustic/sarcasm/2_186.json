@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "901ba961-5f4c-4c78-be1a-eac7c72b0279",
+        "sha256": "510b8fc3584a21482920b78f2a34c9067f899910a14092cda4bfd138314a91e4",
+        "created": "2025-08-10T16:52:23.699Z",
+        "duration": 1.5986875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "excellent hold joe",
+                        "confidence": 0.9572606,
+                        "words": [
+                            {
+                                "word": "excellent",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.55731714
+                            },
+                            {
+                                "word": "hold",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9572606
+                            },
+                            {
+                                "word": "joe",
+                                "start": 0.88,
+                                "end": 1.38,
+                                "confidence": 0.9942274
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

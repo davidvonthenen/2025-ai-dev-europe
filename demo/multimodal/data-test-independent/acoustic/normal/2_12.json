@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4578de21-64df-49e4-8e48-319957f370cc",
+        "sha256": "a683c9fd1ab0a59143a9d75cff73b7232e892b4e4ffc54915872aa7a3fcd7607",
+        "created": "2025-08-10T16:59:28.386Z",
+        "duration": 2.644,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh no i studied for a year in barcelona",
+                        "confidence": 0.996865,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.0,
+                                "end": 0.08,
+                                "confidence": 0.65119576
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.9955976
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9681273
+                            },
+                            {
+                                "word": "studied",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.996865
+                            },
+                            {
+                                "word": "for",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.99926955
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.99952006
+                            },
+                            {
+                                "word": "year",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99977237
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.99736196
+                            },
+                            {
+                                "word": "barcelona",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.9947238
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

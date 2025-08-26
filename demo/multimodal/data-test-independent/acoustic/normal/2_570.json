@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "149b8bb4-3d17-4233-a824-40808fd37071",
+        "sha256": "2a4e7cee50629433e9e116d43ab08f084ee506b7461a52862cc9361b2a36481e",
+        "created": "2025-08-10T16:56:32.390Z",
+        "duration": 5.1301875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh my god where are all the men",
+                        "confidence": 0.9957881,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.9820663
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.8752133
+                            },
+                            {
+                                "word": "god",
+                                "start": 2.96,
+                                "end": 3.46,
+                                "confidence": 0.92563194
+                            },
+                            {
+                                "word": "where",
+                                "start": 3.52,
+                                "end": 3.84,
+                                "confidence": 0.9967051
+                            },
+                            {
+                                "word": "are",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.9980229
+                            },
+                            {
+                                "word": "all",
+                                "start": 4.0,
+                                "end": 4.24,
+                                "confidence": 0.99908507
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.24,
+                                "end": 4.4,
+                                "confidence": 0.99450666
+                            },
+                            {
+                                "word": "men",
+                                "start": 4.4,
+                                "end": 4.9,
+                                "confidence": 0.9957881
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

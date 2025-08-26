@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5ffe15e7-21a0-4d9a-b90c-c7ba240c9a5a",
+        "sha256": "f4a2f5e92eea14d80997b90442a7a27f76a12166f1452e479c0694e81b4e6f7b",
+        "created": "2025-08-10T17:19:13.654Z",
+        "duration": 5.012,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and of those few months how long have you been a demented sex pervert",
+                        "confidence": 0.9986223,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.56,
+                                "end": 0.79999995,
+                                "confidence": 0.530726
+                            },
+                            {
+                                "word": "of",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.9538448
+                            },
+                            {
+                                "word": "those",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.99741083
+                            },
+                            {
+                                "word": "few",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9962463
+                            },
+                            {
+                                "word": "months",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.9580028
+                            },
+                            {
+                                "word": "how",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.9971275
+                            },
+                            {
+                                "word": "long",
+                                "start": 2.48,
+                                "end": 2.8,
+                                "confidence": 0.9997465
+                            },
+                            {
+                                "word": "have",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.99912816
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9986223
+                            },
+                            {
+                                "word": "been",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.99934226
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.99865
+                            },
+                            {
+                                "word": "demented",
+                                "start": 3.52,
+                                "end": 3.9199998,
+                                "confidence": 0.99896353
+                            },
+                            {
+                                "word": "sex",
+                                "start": 3.9199998,
+                                "end": 4.16,
+                                "confidence": 0.99896646
+                            },
+                            {
+                                "word": "pervert",
+                                "start": 4.16,
+                                "end": 4.66,
+                                "confidence": 0.99663323
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

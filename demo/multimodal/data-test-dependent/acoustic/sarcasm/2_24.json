@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d0561601-8564-463f-9a6c-c02080d1423a",
+        "sha256": "e9545dbb3a7aa360f94a220ca5351138ef8aba1e35608672d79386cce83253c5",
+        "created": "2025-08-10T16:48:12.930Z",
+        "duration": 4.4335623,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay the the fifth dentist came now they're all recommending trident",
+                        "confidence": 0.9394391,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.71999997,
+                                "end": 1.12,
+                                "confidence": 0.9394391
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.12,
+                                "end": 1.5999999,
+                                "confidence": 0.95931506
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9207451
+                            },
+                            {
+                                "word": "fifth",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.9915235
+                            },
+                            {
+                                "word": "dentist",
+                                "start": 2.0,
+                                "end": 2.3999999,
+                                "confidence": 0.8290825
+                            },
+                            {
+                                "word": "came",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.5088705
+                            },
+                            {
+                                "word": "now",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.53490776
+                            },
+                            {
+                                "word": "they're",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.9924183
+                            },
+                            {
+                                "word": "all",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.9996197
+                            },
+                            {
+                                "word": "recommending",
+                                "start": 3.28,
+                                "end": 3.6799998,
+                                "confidence": 0.9994011
+                            },
+                            {
+                                "word": "trident",
+                                "start": 3.6799998,
+                                "end": 4.18,
+                                "confidence": 0.77006173
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

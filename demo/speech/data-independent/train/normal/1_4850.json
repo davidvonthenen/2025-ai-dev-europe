@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "1f47d3d0-97c7-48e1-a69d-7425cbc1096e",
+        "sha256": "51bf4e1b0b362016de84b47b1a077aa1fab1e70518c8106b7ddbab3713c75bec",
+        "created": "2025-08-10T17:12:18.050Z",
+        "duration": 6.249375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i understand your loyalty is admirable but what if i were to up the ante",
+                        "confidence": 0.989336,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9583881
+                            },
+                            {
+                                "word": "understand",
+                                "start": 0.39999998,
+                                "end": 0.9,
+                                "confidence": 0.85607535
+                            },
+                            {
+                                "word": "your",
+                                "start": 1.12,
+                                "end": 1.4399999,
+                                "confidence": 0.9845725
+                            },
+                            {
+                                "word": "loyalty",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.9987771
+                            },
+                            {
+                                "word": "is",
+                                "start": 2.0,
+                                "end": 2.3999999,
+                                "confidence": 0.9998267
+                            },
+                            {
+                                "word": "admirable",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.7844745
+                            },
+                            {
+                                "word": "but",
+                                "start": 3.12,
+                                "end": 3.4399998,
+                                "confidence": 0.99066204
+                            },
+                            {
+                                "word": "what",
+                                "start": 3.4399998,
+                                "end": 3.6799998,
+                                "confidence": 0.96386725
+                            },
+                            {
+                                "word": "if",
+                                "start": 3.6799998,
+                                "end": 4.08,
+                                "confidence": 0.99903774
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.08,
+                                "end": 4.24,
+                                "confidence": 0.989336
+                            },
+                            {
+                                "word": "were",
+                                "start": 4.24,
+                                "end": 4.48,
+                                "confidence": 0.9990073
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.48,
+                                "end": 4.98,
+                                "confidence": 0.9984598
+                            },
+                            {
+                                "word": "up",
+                                "start": 5.3599997,
+                                "end": 5.6,
+                                "confidence": 0.9604252
+                            },
+                            {
+                                "word": "the",
+                                "start": 5.6,
+                                "end": 5.7599998,
+                                "confidence": 0.9984877
+                            },
+                            {
+                                "word": "ante",
+                                "start": 5.7599998,
+                                "end": 6.249375,
+                                "confidence": 0.9834901
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

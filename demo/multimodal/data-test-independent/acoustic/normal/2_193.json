@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "67415655-fa3f-4477-baa8-059e68efc761",
+        "sha256": "b632413254701935d57ea7e741e87161801deefc56fdcd2c915408bc82d7f05c",
+        "created": "2025-08-10T17:01:23.339Z",
+        "duration": 2.9,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "have a slice of cheesecake and a and a date if you're giving them out",
+                        "confidence": 0.9943241,
+                        "words": [
+                            {
+                                "word": "have",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.99985826
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.24,
+                                "end": 0.32,
+                                "confidence": 0.9997502
+                            },
+                            {
+                                "word": "slice",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9996556
+                            },
+                            {
+                                "word": "of",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9974037
+                            },
+                            {
+                                "word": "cheesecake",
+                                "start": 0.71999997,
+                                "end": 1.1999999,
+                                "confidence": 0.9943241
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.95508957
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.36,
+                                "end": 1.4399999,
+                                "confidence": 0.9811918
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99051887
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.999253
+                            },
+                            {
+                                "word": "date",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.99961853
+                            },
+                            {
+                                "word": "if",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9335895
+                            },
+                            {
+                                "word": "you're",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.99728215
+                            },
+                            {
+                                "word": "giving",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.98103243
+                            },
+                            {
+                                "word": "them",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.9852187
+                            },
+                            {
+                                "word": "out",
+                                "start": 2.56,
+                                "end": 2.9,
+                                "confidence": 0.9933561
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

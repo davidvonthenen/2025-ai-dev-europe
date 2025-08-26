@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2240fd1e-8b94-460f-8c8a-8164eb379c9c",
+        "sha256": "5ba989d3fdf1422b82dfb98d96156880d3db638e85c2376d446edffa131c9291",
+        "created": "2025-08-10T17:06:03.173Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "also instead of just living in your mother's house you could actually live inside her body",
+                        "confidence": 0.99858046,
+                        "words": [
+                            {
+                                "word": "also",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.8211038
+                            },
+                            {
+                                "word": "instead",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.99858046
+                            },
+                            {
+                                "word": "of",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99947697
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.99871266
+                            },
+                            {
+                                "word": "living",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9996952
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.99851686
+                            },
+                            {
+                                "word": "your",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99954456
+                            },
+                            {
+                                "word": "mother's",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99906284
+                            },
+                            {
+                                "word": "house",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.98000956
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9990355
+                            },
+                            {
+                                "word": "could",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.96291417
+                            },
+                            {
+                                "word": "actually",
+                                "start": 2.56,
+                                "end": 2.8799999,
+                                "confidence": 0.9916544
+                            },
+                            {
+                                "word": "live",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.9982828
+                            },
+                            {
+                                "word": "inside",
+                                "start": 3.04,
+                                "end": 3.36,
+                                "confidence": 0.9989642
+                            },
+                            {
+                                "word": "her",
+                                "start": 3.36,
+                                "end": 3.6,
+                                "confidence": 0.9970252
+                            },
+                            {
+                                "word": "body",
+                                "start": 3.6,
+                                "end": 3.988,
+                                "confidence": 0.9945953
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

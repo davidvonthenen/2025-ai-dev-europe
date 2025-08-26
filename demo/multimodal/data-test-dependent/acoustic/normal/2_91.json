@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "92475fbe-d013-4fd9-b0a8-410ea235848a",
+        "sha256": "f5619430fc8626b98edae142d872b3862097eb710de990459bece4a3a3d492b7",
+        "created": "2025-08-10T16:55:03.738Z",
+        "duration": 2.2386875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "alright i'm gonna go pick up a few things for the trip",
+                        "confidence": 0.99895513,
+                        "words": [
+                            {
+                                "word": "alright",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.73720956
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.99895513
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.94879514
+                            },
+                            {
+                                "word": "go",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.9969013
+                            },
+                            {
+                                "word": "pick",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9947115
+                            },
+                            {
+                                "word": "up",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9982973
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.12,
+                                "end": 1.1999999,
+                                "confidence": 0.9985355
+                            },
+                            {
+                                "word": "few",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.999853
+                            },
+                            {
+                                "word": "things",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9991918
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9992791
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.99949837
+                            },
+                            {
+                                "word": "trip",
+                                "start": 1.8399999,
+                                "end": 2.2386875,
+                                "confidence": 0.99926835
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

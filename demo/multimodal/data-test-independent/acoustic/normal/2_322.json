@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "eaaa2cf6-981b-42d7-b414-68b4fc68a825",
+        "sha256": "491cb5b3466e62b281cca5f3dc23b6192d44decfdd5d0065172011ae374ed2b0",
+        "created": "2025-08-10T16:57:43.659Z",
+        "duration": 3.8763125,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "my father's house does that",
+                        "confidence": 0.99807227,
+                        "words": [
+                            {
+                                "word": "my",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.48443756
+                            },
+                            {
+                                "word": "father's",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.9984082
+                            },
+                            {
+                                "word": "house",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.9995975
+                            },
+                            {
+                                "word": "does",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.99807227
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.995801
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

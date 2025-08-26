@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "883e74ca-635d-4888-94ce-fb3967fd8caa",
+        "sha256": "ef52b8d14d9bec74da7ecc872a29693dc3421d0ba6fff87f27d3374f3d6ad176",
+        "created": "2025-08-10T16:54:11.267Z",
+        "duration": 1.812,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you had no relationship",
+                        "confidence": 0.92314994,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.41664058
+                            },
+                            {
+                                "word": "had",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.8972584
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.991666
+                            },
+                            {
+                                "word": "relationship",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.92314994
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

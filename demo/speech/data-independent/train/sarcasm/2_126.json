@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "3df898e2-61bf-4fb7-9d63-8d1bd832c17e",
+        "sha256": "8a1e2d22e09d0c7bac34f5b73348c5f860adcc502aed0122ae6891f39bda57d1",
+        "created": "2025-08-10T16:43:47.210Z",
+        "duration": 3.9691875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no i'm upset because joe piscopo didn't get the lead role in rain man",
+                        "confidence": 0.99866295,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.7442971
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9980751
+                            },
+                            {
+                                "word": "upset",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.9997042
+                            },
+                            {
+                                "word": "because",
+                                "start": 0.79999995,
+                                "end": 1.12,
+                                "confidence": 0.98955286
+                            },
+                            {
+                                "word": "joe",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.99911565
+                            },
+                            {
+                                "word": "piscopo",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.9934192
+                            },
+                            {
+                                "word": "didn't",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.99919206
+                            },
+                            {
+                                "word": "get",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.999607
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9987325
+                            },
+                            {
+                                "word": "lead",
+                                "start": 2.56,
+                                "end": 2.8799999,
+                                "confidence": 0.99866295
+                            },
+                            {
+                                "word": "role",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.9995882
+                            },
+                            {
+                                "word": "in",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.98907614
+                            },
+                            {
+                                "word": "rain",
+                                "start": 3.4399998,
+                                "end": 3.6799998,
+                                "confidence": 0.89217436
+                            },
+                            {
+                                "word": "man",
+                                "start": 3.6799998,
+                                "end": 3.9691875,
+                                "confidence": 0.8880895
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

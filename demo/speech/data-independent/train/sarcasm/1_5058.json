@@ -1,0 +1,166 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8f473b96-d2cf-4528-9012-8a1ac6c8f765",
+        "sha256": "0b821a707289e7b0234ad4719f2d89673bf88b836e8875e627a6b594d2c16a52",
+        "created": "2025-08-10T17:08:37.050Z",
+        "duration": 8.98,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "my research an entire dinner to talk about your research where are you going the drive thru at jack in the box",
+                        "confidence": 0.9820748,
+                        "words": [
+                            {
+                                "word": "my",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.25071564
+                            },
+                            {
+                                "word": "research",
+                                "start": 0.24,
+                                "end": 0.74,
+                                "confidence": 0.97504044
+                            },
+                            {
+                                "word": "an",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9632929
+                            },
+                            {
+                                "word": "entire",
+                                "start": 1.52,
+                                "end": 1.92,
+                                "confidence": 0.9990158
+                            },
+                            {
+                                "word": "dinner",
+                                "start": 1.92,
+                                "end": 2.32,
+                                "confidence": 0.9975193
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.9520867
+                            },
+                            {
+                                "word": "talk",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99969625
+                            },
+                            {
+                                "word": "about",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9994324
+                            },
+                            {
+                                "word": "your",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.99103373
+                            },
+                            {
+                                "word": "research",
+                                "start": 3.12,
+                                "end": 3.62,
+                                "confidence": 0.9941099
+                            },
+                            {
+                                "word": "where",
+                                "start": 5.6,
+                                "end": 5.8399997,
+                                "confidence": 0.9053156
+                            },
+                            {
+                                "word": "are",
+                                "start": 5.8399997,
+                                "end": 5.92,
+                                "confidence": 0.87769675
+                            },
+                            {
+                                "word": "you",
+                                "start": 5.92,
+                                "end": 6.0,
+                                "confidence": 0.986886
+                            },
+                            {
+                                "word": "going",
+                                "start": 6.0,
+                                "end": 6.3199997,
+                                "confidence": 0.84455514
+                            },
+                            {
+                                "word": "the",
+                                "start": 6.3199997,
+                                "end": 6.48,
+                                "confidence": 0.98418266
+                            },
+                            {
+                                "word": "drive",
+                                "start": 6.48,
+                                "end": 6.64,
+                                "confidence": 0.9974916
+                            },
+                            {
+                                "word": "thru",
+                                "start": 6.64,
+                                "end": 6.7999997,
+                                "confidence": 0.56208074
+                            },
+                            {
+                                "word": "at",
+                                "start": 6.7999997,
+                                "end": 6.96,
+                                "confidence": 0.976532
+                            },
+                            {
+                                "word": "jack",
+                                "start": 6.96,
+                                "end": 7.12,
+                                "confidence": 0.9820748
+                            },
+                            {
+                                "word": "in",
+                                "start": 7.12,
+                                "end": 7.2799997,
+                                "confidence": 0.95544016
+                            },
+                            {
+                                "word": "the",
+                                "start": 7.2799997,
+                                "end": 7.3599997,
+                                "confidence": 0.9955741
+                            },
+                            {
+                                "word": "box",
+                                "start": 7.3599997,
+                                "end": 7.8599997,
+                                "confidence": 0.98006284
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f519e901-28de-4d0d-8e9f-492772ffd123",
+        "sha256": "267aa0adb9fcb147a889e7d7ea1e77e090157a17dee674635e8f3b281aa78ce2",
+        "created": "2025-08-10T16:42:48.928Z",
+        "duration": 4.596125,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "rose you should sit here and watch her hack herself today",
+                        "confidence": 0.9966274,
+                        "words": [
+                            {
+                                "word": "rose",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.8025211
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9973924
+                            },
+                            {
+                                "word": "should",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99975926
+                            },
+                            {
+                                "word": "sit",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99942327
+                            },
+                            {
+                                "word": "here",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9985488
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9946742
+                            },
+                            {
+                                "word": "watch",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.99950385
+                            },
+                            {
+                                "word": "her",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9860503
+                            },
+                            {
+                                "word": "hack",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.996335
+                            },
+                            {
+                                "word": "herself",
+                                "start": 2.0,
+                                "end": 2.3999999,
+                                "confidence": 0.9966274
+                            },
+                            {
+                                "word": "today",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.90362966
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

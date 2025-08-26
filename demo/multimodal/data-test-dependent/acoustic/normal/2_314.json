@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8fe0d63a-6e11-4c4c-bf7b-66305717d82c",
+        "sha256": "93339aae43a2cdfa55608763b132e9e76c12bb24ffcb077413cb5a43d4c5fa9c",
+        "created": "2025-08-10T16:56:39.804Z",
+        "duration": 1.364,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "might have control",
+                        "confidence": 0.49058756,
+                        "words": [
+                            {
+                                "word": "might",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.2911846
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.64,
+                                "end": 0.79999995,
+                                "confidence": 0.49058756
+                            },
+                            {
+                                "word": "control",
+                                "start": 0.79999995,
+                                "end": 1.3,
+                                "confidence": 0.97164094
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

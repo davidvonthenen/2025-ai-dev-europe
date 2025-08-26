@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "98469b7e-73d7-41cf-9864-37d9aa384e97",
+        "sha256": "0d04a3cf59a3a8f46ebc52d0025ab1eaacc429e1b347c0b4b81d1a96a02e4445",
+        "created": "2025-08-10T17:15:34.534Z",
+        "duration": 5.673375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'm with him three years nothing she's with him two minutes and he's taking his pants off",
+                        "confidence": 0.9982944,
+                        "words": [
+                            {
+                                "word": "i'm",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.73060346
+                            },
+                            {
+                                "word": "with",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.9987999
+                            },
+                            {
+                                "word": "him",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.9989911
+                            },
+                            {
+                                "word": "three",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9887615
+                            },
+                            {
+                                "word": "years",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.8237759
+                            },
+                            {
+                                "word": "nothing",
+                                "start": 2.3999999,
+                                "end": 2.72,
+                                "confidence": 0.99518883
+                            },
+                            {
+                                "word": "she's",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.9983447
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.99946386
+                            },
+                            {
+                                "word": "him",
+                                "start": 3.12,
+                                "end": 3.1999998,
+                                "confidence": 0.9986835
+                            },
+                            {
+                                "word": "two",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.9964534
+                            },
+                            {
+                                "word": "minutes",
+                                "start": 3.36,
+                                "end": 3.6,
+                                "confidence": 0.83693314
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.990549
+                            },
+                            {
+                                "word": "he's",
+                                "start": 3.76,
+                                "end": 3.9199998,
+                                "confidence": 0.9987875
+                            },
+                            {
+                                "word": "taking",
+                                "start": 3.9199998,
+                                "end": 4.16,
+                                "confidence": 0.9982944
+                            },
+                            {
+                                "word": "his",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.9991937
+                            },
+                            {
+                                "word": "pants",
+                                "start": 4.3199997,
+                                "end": 4.56,
+                                "confidence": 0.99934644
+                            },
+                            {
+                                "word": "off",
+                                "start": 4.56,
+                                "end": 5.06,
+                                "confidence": 0.9922974
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

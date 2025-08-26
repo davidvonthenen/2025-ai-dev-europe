@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "bd20daab-d2c4-4802-b32b-2d55c6e05b21",
+        "sha256": "fca52a7ba610ce5c9f7323b023b3553b60afef069c1bf81ffe5ab6f2da03827c",
+        "created": "2025-08-10T17:18:22.960Z",
+        "duration": 6.996,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "well yeah sex with you is pretty great have you ever tried it i",
+                        "confidence": 0.99292654,
+                        "words": [
+                            {
+                                "word": "well",
+                                "start": 0.88,
+                                "end": 1.38,
+                                "confidence": 0.8643857
+                            },
+                            {
+                                "word": "yeah",
+                                "start": 1.5999999,
+                                "end": 2.0,
+                                "confidence": 0.8139355
+                            },
+                            {
+                                "word": "sex",
+                                "start": 2.0,
+                                "end": 2.3999999,
+                                "confidence": 0.927746
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9595684
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.97172755
+                            },
+                            {
+                                "word": "is",
+                                "start": 2.72,
+                                "end": 2.8,
+                                "confidence": 0.99292654
+                            },
+                            {
+                                "word": "pretty",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.99921036
+                            },
+                            {
+                                "word": "great",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.99288225
+                            },
+                            {
+                                "word": "have",
+                                "start": 3.28,
+                                "end": 3.36,
+                                "confidence": 0.9982822
+                            },
+                            {
+                                "word": "you",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.9994325
+                            },
+                            {
+                                "word": "ever",
+                                "start": 3.52,
+                                "end": 3.76,
+                                "confidence": 0.997811
+                            },
+                            {
+                                "word": "tried",
+                                "start": 3.76,
+                                "end": 3.9199998,
+                                "confidence": 0.9988965
+                            },
+                            {
+                                "word": "it",
+                                "start": 3.9199998,
+                                "end": 4.0,
+                                "confidence": 0.9953102
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.0,
+                                "end": 4.5,
+                                "confidence": 0.9691683
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

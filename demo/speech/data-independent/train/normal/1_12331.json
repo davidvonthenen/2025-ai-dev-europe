@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c24bd109-cebe-4a78-a486-629ec404fbfb",
+        "sha256": "8d54d0f86ab81cf85d8d4279ba68683b38ec416428c14b1ad021706261ea8623",
+        "created": "2025-08-10T17:12:22.771Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "wow there's a denny's in vegas you can actually get married in",
+                        "confidence": 0.99823904,
+                        "words": [
+                            {
+                                "word": "wow",
+                                "start": 0.56,
+                                "end": 0.71999997,
+                                "confidence": 0.96869886
+                            },
+                            {
+                                "word": "there's",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99823904
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9956534
+                            },
+                            {
+                                "word": "denny's",
+                                "start": 1.1999999,
+                                "end": 1.5999999,
+                                "confidence": 0.99760133
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.9993259
+                            },
+                            {
+                                "word": "vegas",
+                                "start": 1.68,
+                                "end": 2.08,
+                                "confidence": 0.99971193
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.99079716
+                            },
+                            {
+                                "word": "can",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9989679
+                            },
+                            {
+                                "word": "actually",
+                                "start": 2.3999999,
+                                "end": 2.8,
+                                "confidence": 0.9982174
+                            },
+                            {
+                                "word": "get",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.9994147
+                            },
+                            {
+                                "word": "married",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.99966586
+                            },
+                            {
+                                "word": "in",
+                                "start": 3.1999998,
+                                "end": 3.6999998,
+                                "confidence": 0.99619716
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

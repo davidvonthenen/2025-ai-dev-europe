@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "dc0f17f7-ddf6-4f36-a723-3805bb1ad77e",
+        "sha256": "8244ff8163f45a0bb357b976e69c55313e343fecc2b65b2a0a86d01d833b3c84",
+        "created": "2025-08-10T17:02:21.350Z",
+        "duration": 4.5,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you were right your larynx is terribly inflamed i mean i've never seen any",
+                        "confidence": 0.9954347,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.89786345
+                            },
+                            {
+                                "word": "were",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.8695217
+                            },
+                            {
+                                "word": "right",
+                                "start": 0.64,
+                                "end": 1.04,
+                                "confidence": 0.9853152
+                            },
+                            {
+                                "word": "your",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.98635906
+                            },
+                            {
+                                "word": "larynx",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.9992843
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.92,
+                                "end": 2.32,
+                                "confidence": 0.99726
+                            },
+                            {
+                                "word": "terribly",
+                                "start": 2.32,
+                                "end": 2.82,
+                                "confidence": 0.9974233
+                            },
+                            {
+                                "word": "inflamed",
+                                "start": 2.8799999,
+                                "end": 3.36,
+                                "confidence": 0.993162
+                            },
+                            {
+                                "word": "i",
+                                "start": 3.36,
+                                "end": 3.4399998,
+                                "confidence": 0.9982528
+                            },
+                            {
+                                "word": "mean",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.99619657
+                            },
+                            {
+                                "word": "i've",
+                                "start": 3.6,
+                                "end": 3.84,
+                                "confidence": 0.993175
+                            },
+                            {
+                                "word": "never",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.9990068
+                            },
+                            {
+                                "word": "seen",
+                                "start": 4.08,
+                                "end": 4.16,
+                                "confidence": 0.9954347
+                            },
+                            {
+                                "word": "any",
+                                "start": 4.16,
+                                "end": 4.5,
+                                "confidence": 0.91365415
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "44bc0f8c-5302-4927-a7a9-a46836657abd",
+        "sha256": "4a9091f01384a8b3c990827eeb8f533bfbf6c625d20fdaaa8d4f8e03466aeaac",
+        "created": "2025-08-10T17:03:09.985Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "fourth poll hardly a day goes by when i don't think about it",
+                        "confidence": 0.99873525,
+                        "words": [
+                            {
+                                "word": "fourth",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.27180097
+                            },
+                            {
+                                "word": "poll",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.635891
+                            },
+                            {
+                                "word": "hardly",
+                                "start": 0.79999995,
+                                "end": 1.1999999,
+                                "confidence": 0.9961575
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9921773
+                            },
+                            {
+                                "word": "day",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9997609
+                            },
+                            {
+                                "word": "goes",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9992754
+                            },
+                            {
+                                "word": "by",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9990376
+                            },
+                            {
+                                "word": "when",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9942846
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.24,
+                                "end": 2.32,
+                                "confidence": 0.99873525
+                            },
+                            {
+                                "word": "don't",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99982464
+                            },
+                            {
+                                "word": "think",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.9995364
+                            },
+                            {
+                                "word": "about",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.99886864
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.96,
+                                "end": 3.46,
+                                "confidence": 0.98666817
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

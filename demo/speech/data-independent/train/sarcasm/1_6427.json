@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ef792f7f-1661-4639-b753-331f67988846",
+        "sha256": "11302a966b5b566279a7b944842b5d10d999848f37adc0cde0d08f3e83103158",
+        "created": "2025-08-10T17:07:11.621Z",
+        "duration": 3.7746875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "that's too bad could've spent new year's eve waiting for the ball to drop",
+                        "confidence": 0.9936644,
+                        "words": [
+                            {
+                                "word": "that's",
+                                "start": 0.56,
+                                "end": 0.79999995,
+                                "confidence": 0.9878857
+                            },
+                            {
+                                "word": "too",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.9993938
+                            },
+                            {
+                                "word": "bad",
+                                "start": 0.96,
+                                "end": 1.36,
+                                "confidence": 0.9915799
+                            },
+                            {
+                                "word": "could've",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.6088354
+                            },
+                            {
+                                "word": "spent",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.9936644
+                            },
+                            {
+                                "word": "new",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9894141
+                            },
+                            {
+                                "word": "year's",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.98797286
+                            },
+                            {
+                                "word": "eve",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.98643947
+                            },
+                            {
+                                "word": "waiting",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9988341
+                            },
+                            {
+                                "word": "for",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9997358
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.8799999,
+                                "end": 2.96,
+                                "confidence": 0.9994949
+                            },
+                            {
+                                "word": "ball",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9992281
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.9991041
+                            },
+                            {
+                                "word": "drop",
+                                "start": 3.36,
+                                "end": 3.7746875,
+                                "confidence": 0.9979873
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

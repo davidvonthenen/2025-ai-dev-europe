@@ -1,0 +1,178 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d7283f99-7a23-444e-aa6e-a07b28fae793",
+        "sha256": "4a305382c639c11fa4d6384de7d22b4b44b0d56d7afceaf2d14d6f7a516d124e",
+        "created": "2025-08-10T16:56:48.271Z",
+        "duration": 6.121375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh my god oh but that is it i believe you are just a horrible person no no no wait wait wait wait wait",
+                        "confidence": 0.96971536,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.97439945
+                            },
+                            {
+                                "word": "my",
+                                "start": 0.39999998,
+                                "end": 0.56,
+                                "confidence": 0.77653754
+                            },
+                            {
+                                "word": "god",
+                                "start": 0.56,
+                                "end": 0.96,
+                                "confidence": 0.9737187
+                            },
+                            {
+                                "word": "oh",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.9352328
+                            },
+                            {
+                                "word": "but",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.5640906
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99668926
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.99765694
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.96057874
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.98401433
+                            },
+                            {
+                                "word": "believe",
+                                "start": 2.3999999,
+                                "end": 2.8799999,
+                                "confidence": 0.92674875
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.45853394
+                            },
+                            {
+                                "word": "are",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.79788417
+                            },
+                            {
+                                "word": "just",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.9977266
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.4399998,
+                                "end": 3.6799998,
+                                "confidence": 0.99533576
+                            },
+                            {
+                                "word": "horrible",
+                                "start": 3.6799998,
+                                "end": 4.18,
+                                "confidence": 0.9993279
+                            },
+                            {
+                                "word": "person",
+                                "start": 4.4,
+                                "end": 4.64,
+                                "confidence": 0.96971536
+                            },
+                            {
+                                "word": "no",
+                                "start": 4.64,
+                                "end": 4.96,
+                                "confidence": 0.70236576
+                            },
+                            {
+                                "word": "no",
+                                "start": 4.96,
+                                "end": 5.12,
+                                "confidence": 0.9526449
+                            },
+                            {
+                                "word": "no",
+                                "start": 5.12,
+                                "end": 5.2799997,
+                                "confidence": 0.90740865
+                            },
+                            {
+                                "word": "wait",
+                                "start": 5.2799997,
+                                "end": 5.52,
+                                "confidence": 0.7695823
+                            },
+                            {
+                                "word": "wait",
+                                "start": 5.52,
+                                "end": 5.6,
+                                "confidence": 0.9929
+                            },
+                            {
+                                "word": "wait",
+                                "start": 5.6,
+                                "end": 5.7599998,
+                                "confidence": 0.9935694
+                            },
+                            {
+                                "word": "wait",
+                                "start": 5.7599998,
+                                "end": 5.8399997,
+                                "confidence": 0.9794517
+                            },
+                            {
+                                "word": "wait",
+                                "start": 5.8399997,
+                                "end": 6.121375,
+                                "confidence": 0.87042946
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

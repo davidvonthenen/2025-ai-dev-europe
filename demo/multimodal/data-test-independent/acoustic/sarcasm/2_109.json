@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "3526df40-48fc-4ea2-b605-219ea7853732",
+        "sha256": "be41d8785bb41e8d01eda2b84d4e1d789fd81c07cb985099bf0dbc8816ec0206",
+        "created": "2025-08-10T16:49:16.313Z",
+        "duration": 3.3886876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "well i thought if i littered that crying indian might come by and save us",
+                        "confidence": 0.9977896,
+                        "words": [
+                            {
+                                "word": "well",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.872285
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.99942976
+                            },
+                            {
+                                "word": "thought",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9989711
+                            },
+                            {
+                                "word": "if",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99078184
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9949791
+                            },
+                            {
+                                "word": "littered",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.7704538
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9990396
+                            },
+                            {
+                                "word": "crying",
+                                "start": 1.28,
+                                "end": 1.68,
+                                "confidence": 0.99588436
+                            },
+                            {
+                                "word": "indian",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.99857783
+                            },
+                            {
+                                "word": "might",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9977896
+                            },
+                            {
+                                "word": "come",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9998466
+                            },
+                            {
+                                "word": "by",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.997677
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.9982333
+                            },
+                            {
+                                "word": "save",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9997123
+                            },
+                            {
+                                "word": "us",
+                                "start": 2.72,
+                                "end": 3.22,
+                                "confidence": 0.993721
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

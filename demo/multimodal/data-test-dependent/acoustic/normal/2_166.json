@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7a1fde82-d2f6-470c-a86a-6674d56d2bce",
+        "sha256": "556fe7627dd75d57762150cb60606d7a22f1248707aa48a0acc6aa49d4edb9e4",
+        "created": "2025-08-10T16:56:14.767Z",
+        "duration": 1.321375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "but i'm the host",
+                        "confidence": 0.9745712,
+                        "words": [
+                            {
+                                "word": "but",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.81708914
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.9745712
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.56,
+                                "end": 0.71999997,
+                                "confidence": 0.93596387
+                            },
+                            {
+                                "word": "host",
+                                "start": 0.71999997,
+                                "end": 1.22,
+                                "confidence": 0.9855954
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,196 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7c3c6f9d-4b3c-419f-9515-117eaae3ded3",
+        "sha256": "79bc060a4561b207b41585bfd6adfa070ca2796d1e67011f713742695f04b412",
+        "created": "2025-08-10T17:07:17.802Z",
+        "duration": 10.985375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay so we went out saw a movie met some nice people said horrible things about each other in public all in all a pretty magical night",
+                        "confidence": 0.9908126,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.6649566
+                            },
+                            {
+                                "word": "so",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.9845675
+                            },
+                            {
+                                "word": "we",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.5895609
+                            },
+                            {
+                                "word": "went",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.9975937
+                            },
+                            {
+                                "word": "out",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.9174754
+                            },
+                            {
+                                "word": "saw",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.98599696
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.36,
+                                "end": 3.4399998,
+                                "confidence": 0.9831993
+                            },
+                            {
+                                "word": "movie",
+                                "start": 3.4399998,
+                                "end": 3.9399998,
+                                "confidence": 0.9392978
+                            },
+                            {
+                                "word": "met",
+                                "start": 4.24,
+                                "end": 4.48,
+                                "confidence": 0.997855
+                            },
+                            {
+                                "word": "some",
+                                "start": 4.48,
+                                "end": 4.72,
+                                "confidence": 0.99838626
+                            },
+                            {
+                                "word": "nice",
+                                "start": 4.72,
+                                "end": 5.04,
+                                "confidence": 0.999265
+                            },
+                            {
+                                "word": "people",
+                                "start": 5.04,
+                                "end": 5.54,
+                                "confidence": 0.9202683
+                            },
+                            {
+                                "word": "said",
+                                "start": 5.92,
+                                "end": 6.16,
+                                "confidence": 0.9694764
+                            },
+                            {
+                                "word": "horrible",
+                                "start": 6.16,
+                                "end": 6.56,
+                                "confidence": 0.9966568
+                            },
+                            {
+                                "word": "things",
+                                "start": 6.56,
+                                "end": 6.8799996,
+                                "confidence": 0.99831855
+                            },
+                            {
+                                "word": "about",
+                                "start": 6.8799996,
+                                "end": 7.04,
+                                "confidence": 0.9984285
+                            },
+                            {
+                                "word": "each",
+                                "start": 7.04,
+                                "end": 7.2799997,
+                                "confidence": 0.9990062
+                            },
+                            {
+                                "word": "other",
+                                "start": 7.2799997,
+                                "end": 7.44,
+                                "confidence": 0.99866784
+                            },
+                            {
+                                "word": "in",
+                                "start": 7.44,
+                                "end": 7.6,
+                                "confidence": 0.9967417
+                            },
+                            {
+                                "word": "public",
+                                "start": 7.6,
+                                "end": 7.9199996,
+                                "confidence": 0.7198244
+                            },
+                            {
+                                "word": "all",
+                                "start": 7.9199996,
+                                "end": 8.08,
+                                "confidence": 0.98939437
+                            },
+                            {
+                                "word": "in",
+                                "start": 8.08,
+                                "end": 8.24,
+                                "confidence": 0.9910902
+                            },
+                            {
+                                "word": "all",
+                                "start": 8.24,
+                                "end": 8.4,
+                                "confidence": 0.9908126
+                            },
+                            {
+                                "word": "a",
+                                "start": 8.4,
+                                "end": 8.48,
+                                "confidence": 0.42398214
+                            },
+                            {
+                                "word": "pretty",
+                                "start": 8.48,
+                                "end": 8.72,
+                                "confidence": 0.9991241
+                            },
+                            {
+                                "word": "magical",
+                                "start": 8.72,
+                                "end": 9.2,
+                                "confidence": 0.9966162
+                            },
+                            {
+                                "word": "night",
+                                "start": 9.2,
+                                "end": 9.7,
+                                "confidence": 0.9762391
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

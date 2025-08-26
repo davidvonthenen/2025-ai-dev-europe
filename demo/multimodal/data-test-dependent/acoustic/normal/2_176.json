@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ed92a5eb-da17-4781-a213-28a73c813df7",
+        "sha256": "caa130a63bcb3f35973e9088c565fd8e226122caa20427ae1ece07e877c12e9c",
+        "created": "2025-08-10T16:53:47.442Z",
+        "duration": 2.5586874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "on the ruptured spleen",
+                        "confidence": 0.83261585,
+                        "words": [
+                            {
+                                "word": "on",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.62890035
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9769852
+                            },
+                            {
+                                "word": "ruptured",
+                                "start": 0.39999998,
+                                "end": 0.88,
+                                "confidence": 0.63087213
+                            },
+                            {
+                                "word": "spleen",
+                                "start": 0.88,
+                                "end": 1.38,
+                                "confidence": 0.83261585
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

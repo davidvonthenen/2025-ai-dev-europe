@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8fb70a91-9667-4c7c-8021-e0e2b36c1897",
+        "sha256": "aac33b8efc7e3172511ccfdb617e8e4dd91d174bd4b2e66d7042c5e97d5c3535",
+        "created": "2025-08-10T17:24:54.814Z",
+        "duration": 3.8386874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "so what you're just gonna walk up and down the stairs",
+                        "confidence": 0.99785066,
+                        "words": [
+                            {
+                                "word": "so",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.97134113
+                            },
+                            {
+                                "word": "what",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.5539566
+                            },
+                            {
+                                "word": "you're",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.9974521
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9992506
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.93597925
+                            },
+                            {
+                                "word": "walk",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.99843675
+                            },
+                            {
+                                "word": "up",
+                                "start": 2.56,
+                                "end": 2.6399999,
+                                "confidence": 0.99975175
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.99956304
+                            },
+                            {
+                                "word": "down",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.999571
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.99785066
+                            },
+                            {
+                                "word": "stairs",
+                                "start": 3.1999998,
+                                "end": 3.6999998,
+                                "confidence": 0.99541163
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
