@@ -1,0 +1,148 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e0d2c7a6-f968-4f04-8278-5cacf2086454",
+        "sha256": "9f635ea306661759c8ab62805006df069cf8884ddf7b3429b6d5e10fddb000fe",
+        "created": "2025-08-10T17:04:57.062Z",
+        "duration": 5.268,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "why because i got an ugly itchy sweater and my brother got a car no i was her favorite",
+                        "confidence": 0.99821484,
+                        "words": [
+                            {
+                                "word": "why",
+                                "start": 0.79999995,
+                                "end": 1.1999999,
+                                "confidence": 0.97145593
+                            },
+                            {
+                                "word": "because",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9980263
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99821484
+                            },
+                            {
+                                "word": "got",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.998816
+                            },
+                            {
+                                "word": "an",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.99386954
+                            },
+                            {
+                                "word": "ugly",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.8037977
+                            },
+                            {
+                                "word": "itchy",
+                                "start": 2.24,
+                                "end": 2.6399999,
+                                "confidence": 0.9995909
+                            },
+                            {
+                                "word": "sweater",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9993573
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.6368351
+                            },
+                            {
+                                "word": "my",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.9995365
+                            },
+                            {
+                                "word": "brother",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.9997522
+                            },
+                            {
+                                "word": "got",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.99937123
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.6,
+                                "end": 3.6799998,
+                                "confidence": 0.9980373
+                            },
+                            {
+                                "word": "car",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.97527647
+                            },
+                            {
+                                "word": "no",
+                                "start": 3.9199998,
+                                "end": 4.0,
+                                "confidence": 0.98287416
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.9985012
+                            },
+                            {
+                                "word": "was",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.9997968
+                            },
+                            {
+                                "word": "her",
+                                "start": 4.3199997,
+                                "end": 4.48,
+                                "confidence": 0.99807954
+                            },
+                            {
+                                "word": "favorite",
+                                "start": 4.48,
+                                "end": 4.98,
+                                "confidence": 0.9984827
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

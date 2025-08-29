@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "278e4c92-37ba-4279-87e7-6c893fcbb43c",
+        "sha256": "b094e45b466d76d5cd1ffddd4099a6d89370f4f0b054a8d6adfb0a09df0cb840",
+        "created": "2025-08-10T16:56:41.167Z",
+        "duration": 3.3266876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "he could walk around in women's underwear i don't think you could ever do that",
+                        "confidence": 0.99292505,
+                        "words": [
+                            {
+                                "word": "he",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.46707737
+                            },
+                            {
+                                "word": "could",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.8431673
+                            },
+                            {
+                                "word": "walk",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99292505
+                            },
+                            {
+                                "word": "around",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.99676114
+                            },
+                            {
+                                "word": "in",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.99436104
+                            },
+                            {
+                                "word": "women's",
+                                "start": 0.96,
+                                "end": 1.36,
+                                "confidence": 0.99159324
+                            },
+                            {
+                                "word": "underwear",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.97570574
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.92,
+                                "end": 2.0,
+                                "confidence": 0.98936206
+                            },
+                            {
+                                "word": "don't",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9996475
+                            },
+                            {
+                                "word": "think",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9976426
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9952578
+                            },
+                            {
+                                "word": "could",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.96920365
+                            },
+                            {
+                                "word": "ever",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.99603707
+                            },
+                            {
+                                "word": "do",
+                                "start": 2.96,
+                                "end": 3.04,
+                                "confidence": 0.9989561
+                            },
+                            {
+                                "word": "that",
+                                "start": 3.04,
+                                "end": 3.3266876,
+                                "confidence": 0.99017304
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

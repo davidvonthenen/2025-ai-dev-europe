@@ -1,0 +1,166 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "cf946942-cb64-462a-a74f-81d26207cb5b",
+        "sha256": "ffe9073973c321251dba402b7cd071ef033f28faa8f60dc45eeb7b8267cceee3",
+        "created": "2025-08-10T17:13:26.979Z",
+        "duration": 7.081375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no no no i'm really good at this alright give me a hint does it involve difficulty initiating a stream of anything",
+                        "confidence": 0.9980465,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.51857686
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9773576
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.75067794
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9980465
+                            },
+                            {
+                                "word": "really",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.998909
+                            },
+                            {
+                                "word": "good",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.99966824
+                            },
+                            {
+                                "word": "at",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.99758315
+                            },
+                            {
+                                "word": "this",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.985243
+                            },
+                            {
+                                "word": "alright",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.7534559
+                            },
+                            {
+                                "word": "give",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.97090155
+                            },
+                            {
+                                "word": "me",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9994753
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.99814117
+                            },
+                            {
+                                "word": "hint",
+                                "start": 1.8399999,
+                                "end": 2.24,
+                                "confidence": 0.97298837
+                            },
+                            {
+                                "word": "does",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.997038
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.99852884
+                            },
+                            {
+                                "word": "involve",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.998131
+                            },
+                            {
+                                "word": "difficulty",
+                                "start": 3.6799998,
+                                "end": 4.18,
+                                "confidence": 0.9928504
+                            },
+                            {
+                                "word": "initiating",
+                                "start": 4.3199997,
+                                "end": 4.7999997,
+                                "confidence": 0.9992423
+                            },
+                            {
+                                "word": "a",
+                                "start": 4.7999997,
+                                "end": 5.04,
+                                "confidence": 0.99920815
+                            },
+                            {
+                                "word": "stream",
+                                "start": 5.04,
+                                "end": 5.44,
+                                "confidence": 0.99981564
+                            },
+                            {
+                                "word": "of",
+                                "start": 5.44,
+                                "end": 5.6,
+                                "confidence": 0.99873596
+                            },
+                            {
+                                "word": "anything",
+                                "start": 5.6,
+                                "end": 6.1,
+                                "confidence": 0.9963262
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

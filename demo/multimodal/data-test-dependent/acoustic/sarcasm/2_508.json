@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b5d2d686-1cc2-43d5-b9d4-c4c13b16ad39",
+        "sha256": "76167247f0f0a60e0fc6c01667cc87b83c99e3ca9abd414c26babe6342d1cce6",
+        "created": "2025-08-10T16:50:55.906Z",
+        "duration": 2.9939375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yes the doctors say if they remove it he'll die",
+                        "confidence": 0.9959049,
+                        "words": [
+                            {
+                                "word": "yes",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.94632924
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.24,
+                                "end": 0.32,
+                                "confidence": 0.9901338
+                            },
+                            {
+                                "word": "doctors",
+                                "start": 0.32,
+                                "end": 0.71999997,
+                                "confidence": 0.83658797
+                            },
+                            {
+                                "word": "say",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99654454
+                            },
+                            {
+                                "word": "if",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.942112
+                            },
+                            {
+                                "word": "they",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9987237
+                            },
+                            {
+                                "word": "remove",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.9977512
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.9824712
+                            },
+                            {
+                                "word": "he'll",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.99771637
+                            },
+                            {
+                                "word": "die",
+                                "start": 2.0,
+                                "end": 2.5,
+                                "confidence": 0.9959049
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

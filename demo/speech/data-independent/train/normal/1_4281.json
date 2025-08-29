@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "0c05477e-ff89-49ce-b8ab-fa3afaaa6765",
+        "sha256": "3180022b17f2fe131766f4c993c021031032b51d080b07daef40e3354568fd20",
+        "created": "2025-08-10T17:21:03.131Z",
+        "duration": 3.86,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "it was that kind of thing that makes it kinda hard to face her now",
+                        "confidence": 0.99676895,
+                        "words": [
+                            {
+                                "word": "it",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9608257
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.99000907
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.68719494
+                            },
+                            {
+                                "word": "kind",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.7214975
+                            },
+                            {
+                                "word": "of",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.99676895
+                            },
+                            {
+                                "word": "thing",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.99869686
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9985257
+                            },
+                            {
+                                "word": "makes",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.9985191
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9995284
+                            },
+                            {
+                                "word": "kinda",
+                                "start": 2.0,
+                                "end": 2.3999999,
+                                "confidence": 0.7583257
+                            },
+                            {
+                                "word": "hard",
+                                "start": 2.3999999,
+                                "end": 2.72,
+                                "confidence": 0.99880576
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.72,
+                                "end": 2.8,
+                                "confidence": 0.999275
+                            },
+                            {
+                                "word": "face",
+                                "start": 2.8,
+                                "end": 3.12,
+                                "confidence": 0.9996619
+                            },
+                            {
+                                "word": "her",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.98674417
+                            },
+                            {
+                                "word": "now",
+                                "start": 3.28,
+                                "end": 3.78,
+                                "confidence": 0.9964045
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

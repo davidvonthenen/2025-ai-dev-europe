@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "44472979-73d9-4c23-992c-fe12ef6ae105",
+        "sha256": "e153913a37e4ddd8ca9a481f623921092f15cc71606e2c23878570ef611db3ed",
+        "created": "2025-08-10T16:43:42.875Z",
+        "duration": 1.4614375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "it's a musical rose",
+                        "confidence": 0.9802381,
+                        "words": [
+                            {
+                                "word": "it's",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.8080317
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9845644
+                            },
+                            {
+                                "word": "musical",
+                                "start": 0.39999998,
+                                "end": 0.65,
+                                "confidence": 0.9802381
+                            },
+                            {
+                                "word": "rose",
+                                "start": 0.65,
+                                "end": 1.15,
+                                "confidence": 0.8114667
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

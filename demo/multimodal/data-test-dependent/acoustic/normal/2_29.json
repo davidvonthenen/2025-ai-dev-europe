@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "6985d9e3-6325-4f2c-8b85-4555a3f8e374",
+        "sha256": "f6cf24f7589849db257583b99669a15ba0394bc0ed541a87d949c4bd1c222f2a",
+        "created": "2025-08-10T16:58:15.837Z",
+        "duration": 1.748,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "it was like months ago",
+                        "confidence": 0.94615436,
+                        "words": [
+                            {
+                                "word": "it",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.83371264
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.8358597
+                            },
+                            {
+                                "word": "like",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9996832
+                            },
+                            {
+                                "word": "months",
+                                "start": 0.88,
+                                "end": 1.28,
+                                "confidence": 0.99878114
+                            },
+                            {
+                                "word": "ago",
+                                "start": 1.28,
+                                "end": 1.748,
+                                "confidence": 0.94615436
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

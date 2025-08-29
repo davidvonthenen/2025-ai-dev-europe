@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "6cdb669e-7c69-48ec-9d15-e5ec523f4721",
+        "sha256": "9737ffef2491714987a185208eb758eb4d53fc2ce23aa09621a6f5838ceda3fb",
+        "created": "2025-08-10T17:16:13.431Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you know goth stuff goth magazines goth music",
+                        "confidence": 0.97915125,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.98366565
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.97915125
+                            },
+                            {
+                                "word": "goth",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.7663084
+                            },
+                            {
+                                "word": "stuff",
+                                "start": 1.5999999,
+                                "end": 2.1,
+                                "confidence": 0.9556021
+                            },
+                            {
+                                "word": "goth",
+                                "start": 2.1599998,
+                                "end": 2.48,
+                                "confidence": 0.9996333
+                            },
+                            {
+                                "word": "magazines",
+                                "start": 2.48,
+                                "end": 2.98,
+                                "confidence": 0.9974872
+                            },
+                            {
+                                "word": "goth",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.9988457
+                            },
+                            {
+                                "word": "music",
+                                "start": 3.52,
+                                "end": 3.988,
+                                "confidence": 0.9766278
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

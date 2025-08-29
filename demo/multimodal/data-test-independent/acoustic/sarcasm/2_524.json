@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a97fe163-c302-4919-bcdd-7c355fc4a047",
+        "sha256": "fef02e6b32f65b924bd82c07b64a267ebf4b0a29f8a78f09ef0c73cd8746750b",
+        "created": "2025-08-10T16:49:08.133Z",
+        "duration": 2.55275,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "very excited about it",
+                        "confidence": 0.9850832,
+                        "words": [
+                            {
+                                "word": "very",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.8163599
+                            },
+                            {
+                                "word": "excited",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.9970079
+                            },
+                            {
+                                "word": "about",
+                                "start": 0.96,
+                                "end": 1.21,
+                                "confidence": 0.9850832
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.21,
+                                "end": 1.71,
+                                "confidence": 0.716453
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

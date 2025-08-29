@@ -1,0 +1,208 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f1a88b9f-0b0c-4909-b7d7-dcfa5ceebca3",
+        "sha256": "c131965dab5ec921c15b3a4022c55c95ae822ef7cd63d93706d280ff50d21afa",
+        "created": "2025-08-10T17:20:37.383Z",
+        "duration": 12.777375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i guess the sad truth is not everyone will accomplish something great some of us may just have to find meaning in the little moments that make up life",
+                        "confidence": 0.9985896,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.79999995,
+                                "end": 0.88,
+                                "confidence": 0.9710133
+                            },
+                            {
+                                "word": "guess",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9993554
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.12,
+                                "end": 1.5999999,
+                                "confidence": 0.95553887
+                            },
+                            {
+                                "word": "sad",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.99929893
+                            },
+                            {
+                                "word": "truth",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.99932265
+                            },
+                            {
+                                "word": "is",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.9977836
+                            },
+                            {
+                                "word": "not",
+                                "start": 3.6,
+                                "end": 3.9199998,
+                                "confidence": 0.7269618
+                            },
+                            {
+                                "word": "everyone",
+                                "start": 3.9199998,
+                                "end": 4.3199997,
+                                "confidence": 0.9974101
+                            },
+                            {
+                                "word": "will",
+                                "start": 4.3199997,
+                                "end": 4.72,
+                                "confidence": 0.9996264
+                            },
+                            {
+                                "word": "accomplish",
+                                "start": 4.72,
+                                "end": 5.22,
+                                "confidence": 0.9979273
+                            },
+                            {
+                                "word": "something",
+                                "start": 5.2799997,
+                                "end": 5.68,
+                                "confidence": 0.9995222
+                            },
+                            {
+                                "word": "great",
+                                "start": 5.68,
+                                "end": 6.18,
+                                "confidence": 0.99706805
+                            },
+                            {
+                                "word": "some",
+                                "start": 7.12,
+                                "end": 7.3599997,
+                                "confidence": 0.98807096
+                            },
+                            {
+                                "word": "of",
+                                "start": 7.3599997,
+                                "end": 7.52,
+                                "confidence": 0.9992028
+                            },
+                            {
+                                "word": "us",
+                                "start": 7.52,
+                                "end": 7.68,
+                                "confidence": 0.99966156
+                            },
+                            {
+                                "word": "may",
+                                "start": 7.68,
+                                "end": 7.9199996,
+                                "confidence": 0.98905015
+                            },
+                            {
+                                "word": "just",
+                                "start": 7.9199996,
+                                "end": 8.32,
+                                "confidence": 0.99303657
+                            },
+                            {
+                                "word": "have",
+                                "start": 8.32,
+                                "end": 8.559999,
+                                "confidence": 0.99673885
+                            },
+                            {
+                                "word": "to",
+                                "start": 8.559999,
+                                "end": 8.8,
+                                "confidence": 0.99946886
+                            },
+                            {
+                                "word": "find",
+                                "start": 8.8,
+                                "end": 9.12,
+                                "confidence": 0.9993856
+                            },
+                            {
+                                "word": "meaning",
+                                "start": 9.12,
+                                "end": 9.599999,
+                                "confidence": 0.99959356
+                            },
+                            {
+                                "word": "in",
+                                "start": 9.599999,
+                                "end": 10.099999,
+                                "confidence": 0.957996
+                            },
+                            {
+                                "word": "the",
+                                "start": 10.16,
+                                "end": 10.48,
+                                "confidence": 0.99379975
+                            },
+                            {
+                                "word": "little",
+                                "start": 10.48,
+                                "end": 10.88,
+                                "confidence": 0.9988966
+                            },
+                            {
+                                "word": "moments",
+                                "start": 10.88,
+                                "end": 11.28,
+                                "confidence": 0.9996867
+                            },
+                            {
+                                "word": "that",
+                                "start": 11.28,
+                                "end": 11.5199995,
+                                "confidence": 0.9994338
+                            },
+                            {
+                                "word": "make",
+                                "start": 11.5199995,
+                                "end": 11.759999,
+                                "confidence": 0.9985896
+                            },
+                            {
+                                "word": "up",
+                                "start": 11.759999,
+                                "end": 12.0,
+                                "confidence": 0.9996698
+                            },
+                            {
+                                "word": "life",
+                                "start": 12.0,
+                                "end": 12.5,
+                                "confidence": 0.99581397
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

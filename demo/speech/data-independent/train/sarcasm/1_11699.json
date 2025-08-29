@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c0320427-cfe2-43ee-b91d-703b837e804c",
+        "sha256": "85c8a3450b29e28fc325b7e5d22e73b7cc8f67699a28511c94cb0c1cf65efe0f",
+        "created": "2025-08-10T17:04:34.480Z",
+        "duration": 3.7106874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no stuart picked up those throw pillows all on his own",
+                        "confidence": 0.9880242,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.24,
+                                "end": 0.74,
+                                "confidence": 0.9880242
+                            },
+                            {
+                                "word": "stuart",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.58704233
+                            },
+                            {
+                                "word": "picked",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9986646
+                            },
+                            {
+                                "word": "up",
+                                "start": 1.36,
+                                "end": 1.4399999,
+                                "confidence": 0.55456114
+                            },
+                            {
+                                "word": "those",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.96024585
+                            },
+                            {
+                                "word": "throw",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.7840874
+                            },
+                            {
+                                "word": "pillows",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.999913
+                            },
+                            {
+                                "word": "all",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.99422824
+                            },
+                            {
+                                "word": "on",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.859966
+                            },
+                            {
+                                "word": "his",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99962366
+                            },
+                            {
+                                "word": "own",
+                                "start": 2.6399999,
+                                "end": 3.1399999,
+                                "confidence": 0.9982501
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

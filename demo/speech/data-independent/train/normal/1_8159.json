@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e82bb40a-3d14-49fc-bd9c-f44125183e49",
+        "sha256": "f306900e962f1bd11cdb0b1f988d0fdf96e79b76b4135c8381299c5adc6695da",
+        "created": "2025-08-10T17:15:21.927Z",
+        "duration": 6.4626875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "cool with surprises but nothing on the jumbotron i don't wanna cry on a big screen like that",
+                        "confidence": 0.9939108,
+                        "words": [
+                            {
+                                "word": "cool",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.97585547
+                            },
+                            {
+                                "word": "with",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9961991
+                            },
+                            {
+                                "word": "surprises",
+                                "start": 0.39999998,
+                                "end": 0.88,
+                                "confidence": 0.80681795
+                            },
+                            {
+                                "word": "but",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.99962413
+                            },
+                            {
+                                "word": "nothing",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9994455
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.9982728
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.64109695
+                            },
+                            {
+                                "word": "jumbotron",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.9069582
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.96549094
+                            },
+                            {
+                                "word": "don't",
+                                "start": 4.3199997,
+                                "end": 4.48,
+                                "confidence": 0.99889207
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 4.48,
+                                "end": 4.72,
+                                "confidence": 0.7781816
+                            },
+                            {
+                                "word": "cry",
+                                "start": 4.72,
+                                "end": 4.88,
+                                "confidence": 0.9966356
+                            },
+                            {
+                                "word": "on",
+                                "start": 4.88,
+                                "end": 5.04,
+                                "confidence": 0.6205848
+                            },
+                            {
+                                "word": "a",
+                                "start": 5.04,
+                                "end": 5.12,
+                                "confidence": 0.9928363
+                            },
+                            {
+                                "word": "big",
+                                "start": 5.12,
+                                "end": 5.2799997,
+                                "confidence": 0.9997522
+                            },
+                            {
+                                "word": "screen",
+                                "start": 5.2799997,
+                                "end": 5.6,
+                                "confidence": 0.9939108
+                            },
+                            {
+                                "word": "like",
+                                "start": 5.6,
+                                "end": 5.7599998,
+                                "confidence": 0.99714917
+                            },
+                            {
+                                "word": "that",
+                                "start": 5.7599998,
+                                "end": 6.2599998,
+                                "confidence": 0.98653245
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

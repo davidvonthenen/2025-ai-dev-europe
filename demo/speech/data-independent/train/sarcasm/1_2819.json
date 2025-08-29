@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b2091ebd-7f51-42d6-9096-b9b91642ff43",
+        "sha256": "cf21dc2833a408360f22ce29e952c6e596f1f36eb0878168e74fffaac3ea50b0",
+        "created": "2025-08-10T17:02:48.270Z",
+        "duration": 3.732,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "know i've always wanted to go to a goth nightclub really",
+                        "confidence": 0.99593794,
+                        "words": [
+                            {
+                                "word": "know",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.9582361
+                            },
+                            {
+                                "word": "i've",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.99157804
+                            },
+                            {
+                                "word": "always",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9991567
+                            },
+                            {
+                                "word": "wanted",
+                                "start": 0.71999997,
+                                "end": 0.84,
+                                "confidence": 0.9944342
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.84,
+                                "end": 0.96,
+                                "confidence": 0.9968176
+                            },
+                            {
+                                "word": "go",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.99890435
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9973642
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99593794
+                            },
+                            {
+                                "word": "goth",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.92432296
+                            },
+                            {
+                                "word": "nightclub",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.932933
+                            },
+                            {
+                                "word": "really",
+                                "start": 2.72,
+                                "end": 3.22,
+                                "confidence": 0.99805546
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

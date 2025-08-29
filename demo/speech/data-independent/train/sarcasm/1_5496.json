@@ -1,0 +1,340 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "9946b421-9898-43db-92e6-83ae5cc2b96f",
+        "sha256": "ef4d8f27210940bccb67d49f478a0f4919bfccf2169c0159a8015ff559dacd80",
+        "created": "2025-08-10T17:05:06.629Z",
+        "duration": 17.236,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay amy you're being silly i'm not concerned about who hangs out with who i certainly don't have a problem with leonard's new girlfriend who wears way too much makeup oh these are cute of course if i buy them i'll have to rent my womb out to a gay couple",
+                        "confidence": 0.9982085,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.8540019
+                            },
+                            {
+                                "word": "amy",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.93893564
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9955703
+                            },
+                            {
+                                "word": "being",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9996284
+                            },
+                            {
+                                "word": "silly",
+                                "start": 1.4399999,
+                                "end": 1.8399999,
+                                "confidence": 0.99077296
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.75116646
+                            },
+                            {
+                                "word": "not",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.9993693
+                            },
+                            {
+                                "word": "concerned",
+                                "start": 2.32,
+                                "end": 2.72,
+                                "confidence": 0.99827373
+                            },
+                            {
+                                "word": "about",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.9991008
+                            },
+                            {
+                                "word": "who",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.99900144
+                            },
+                            {
+                                "word": "hangs",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.99969995
+                            },
+                            {
+                                "word": "out",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.9993923
+                            },
+                            {
+                                "word": "with",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.9996165
+                            },
+                            {
+                                "word": "who",
+                                "start": 3.6799998,
+                                "end": 4.08,
+                                "confidence": 0.9921552
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.08,
+                                "end": 4.24,
+                                "confidence": 0.99262834
+                            },
+                            {
+                                "word": "certainly",
+                                "start": 4.24,
+                                "end": 4.72,
+                                "confidence": 0.9984151
+                            },
+                            {
+                                "word": "don't",
+                                "start": 4.72,
+                                "end": 4.88,
+                                "confidence": 0.9996067
+                            },
+                            {
+                                "word": "have",
+                                "start": 4.88,
+                                "end": 5.04,
+                                "confidence": 0.99958485
+                            },
+                            {
+                                "word": "a",
+                                "start": 5.04,
+                                "end": 5.12,
+                                "confidence": 0.9982085
+                            },
+                            {
+                                "word": "problem",
+                                "start": 5.12,
+                                "end": 5.3599997,
+                                "confidence": 0.9999429
+                            },
+                            {
+                                "word": "with",
+                                "start": 5.3599997,
+                                "end": 5.6,
+                                "confidence": 0.99909556
+                            },
+                            {
+                                "word": "leonard's",
+                                "start": 5.6,
+                                "end": 5.92,
+                                "confidence": 0.9954314
+                            },
+                            {
+                                "word": "new",
+                                "start": 5.92,
+                                "end": 6.08,
+                                "confidence": 0.99952936
+                            },
+                            {
+                                "word": "girlfriend",
+                                "start": 6.08,
+                                "end": 6.48,
+                                "confidence": 0.99862313
+                            },
+                            {
+                                "word": "who",
+                                "start": 6.48,
+                                "end": 6.64,
+                                "confidence": 0.91048974
+                            },
+                            {
+                                "word": "wears",
+                                "start": 6.64,
+                                "end": 6.8799996,
+                                "confidence": 0.99892277
+                            },
+                            {
+                                "word": "way",
+                                "start": 6.8799996,
+                                "end": 7.12,
+                                "confidence": 0.9985663
+                            },
+                            {
+                                "word": "too",
+                                "start": 7.12,
+                                "end": 7.2,
+                                "confidence": 0.996207
+                            },
+                            {
+                                "word": "much",
+                                "start": 7.2,
+                                "end": 7.44,
+                                "confidence": 0.9998068
+                            },
+                            {
+                                "word": "makeup",
+                                "start": 7.44,
+                                "end": 7.94,
+                                "confidence": 0.97668785
+                            },
+                            {
+                                "word": "oh",
+                                "start": 9.679999,
+                                "end": 10.08,
+                                "confidence": 0.84753346
+                            },
+                            {
+                                "word": "these",
+                                "start": 10.08,
+                                "end": 10.32,
+                                "confidence": 0.9948329
+                            },
+                            {
+                                "word": "are",
+                                "start": 10.32,
+                                "end": 10.559999,
+                                "confidence": 0.9971916
+                            },
+                            {
+                                "word": "cute",
+                                "start": 10.559999,
+                                "end": 11.059999,
+                                "confidence": 0.99693584
+                            },
+                            {
+                                "word": "of",
+                                "start": 12.161,
+                                "end": 12.321,
+                                "confidence": 0.9028131
+                            },
+                            {
+                                "word": "course",
+                                "start": 12.321,
+                                "end": 12.481,
+                                "confidence": 0.8372807
+                            },
+                            {
+                                "word": "if",
+                                "start": 12.481,
+                                "end": 12.641,
+                                "confidence": 0.9947031
+                            },
+                            {
+                                "word": "i",
+                                "start": 12.641,
+                                "end": 12.721,
+                                "confidence": 0.9904732
+                            },
+                            {
+                                "word": "buy",
+                                "start": 12.721,
+                                "end": 12.881,
+                                "confidence": 0.99904615
+                            },
+                            {
+                                "word": "them",
+                                "start": 12.881,
+                                "end": 13.041,
+                                "confidence": 0.8823024
+                            },
+                            {
+                                "word": "i'll",
+                                "start": 13.041,
+                                "end": 13.201,
+                                "confidence": 0.99176216
+                            },
+                            {
+                                "word": "have",
+                                "start": 13.201,
+                                "end": 13.281,
+                                "confidence": 0.99955755
+                            },
+                            {
+                                "word": "to",
+                                "start": 13.281,
+                                "end": 13.361,
+                                "confidence": 0.9991806
+                            },
+                            {
+                                "word": "rent",
+                                "start": 13.361,
+                                "end": 13.681,
+                                "confidence": 0.9970703
+                            },
+                            {
+                                "word": "my",
+                                "start": 13.681,
+                                "end": 13.841,
+                                "confidence": 0.9982856
+                            },
+                            {
+                                "word": "womb",
+                                "start": 13.841,
+                                "end": 14.080999,
+                                "confidence": 0.96464235
+                            },
+                            {
+                                "word": "out",
+                                "start": 14.080999,
+                                "end": 14.321,
+                                "confidence": 0.99757344
+                            },
+                            {
+                                "word": "to",
+                                "start": 14.321,
+                                "end": 14.481,
+                                "confidence": 0.99935836
+                            },
+                            {
+                                "word": "a",
+                                "start": 14.481,
+                                "end": 14.641,
+                                "confidence": 0.99913377
+                            },
+                            {
+                                "word": "gay",
+                                "start": 14.641,
+                                "end": 14.9609995,
+                                "confidence": 0.9997507
+                            },
+                            {
+                                "word": "couple",
+                                "start": 14.9609995,
+                                "end": 15.4609995,
+                                "confidence": 0.9977279
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

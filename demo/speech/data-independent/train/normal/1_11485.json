@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "0bb3a7e0-adef-4ec4-8b62-4a3fbd7f5442",
+        "sha256": "cf420c22f738fad54fe61462cd9e40b94b2bd33785f8f953ac15f8cc38cae8a4",
+        "created": "2025-08-10T17:18:06.355Z",
+        "duration": 2.836,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "is that why you had to take him to office depot last night",
+                        "confidence": 0.9980233,
+                        "words": [
+                            {
+                                "word": "is",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.97849727
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9988262
+                            },
+                            {
+                                "word": "why",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9960104
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.64,
+                                "end": 0.79999995,
+                                "confidence": 0.99855953
+                            },
+                            {
+                                "word": "had",
+                                "start": 0.79999995,
+                                "end": 0.88,
+                                "confidence": 0.9925206
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9971066
+                            },
+                            {
+                                "word": "take",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.99925727
+                            },
+                            {
+                                "word": "him",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9804581
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9980642
+                            },
+                            {
+                                "word": "office",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.776208
+                            },
+                            {
+                                "word": "depot",
+                                "start": 1.8399999,
+                                "end": 2.24,
+                                "confidence": 0.99997926
+                            },
+                            {
+                                "word": "last",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.99906045
+                            },
+                            {
+                                "word": "night",
+                                "start": 2.48,
+                                "end": 2.836,
+                                "confidence": 0.9980233
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

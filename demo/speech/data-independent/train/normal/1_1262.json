@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d3601558-8a1b-4348-91e8-ecfbcb5da374",
+        "sha256": "fdea54fbcfd8ab891bf89e86e03cbb68ee6b7ee87f013ba11fb494644dee906c",
+        "created": "2025-08-10T17:22:08.228Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yes you were very clear as was everyone else at the table",
+                        "confidence": 0.9987872,
+                        "words": [
+                            {
+                                "word": "yes",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.87415135
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9963961
+                            },
+                            {
+                                "word": "were",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9988092
+                            },
+                            {
+                                "word": "very",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.99881434
+                            },
+                            {
+                                "word": "clear",
+                                "start": 1.36,
+                                "end": 1.8399999,
+                                "confidence": 0.8139436
+                            },
+                            {
+                                "word": "as",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99922395
+                            },
+                            {
+                                "word": "was",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.99622715
+                            },
+                            {
+                                "word": "everyone",
+                                "start": 2.32,
+                                "end": 2.72,
+                                "confidence": 0.99763036
+                            },
+                            {
+                                "word": "else",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.99938357
+                            },
+                            {
+                                "word": "at",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.9987872
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.12,
+                                "end": 3.1999998,
+                                "confidence": 0.99930775
+                            },
+                            {
+                                "word": "table",
+                                "start": 3.1999998,
+                                "end": 3.6999998,
+                                "confidence": 0.9971869
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "97785bda-4e20-4fbd-911e-d2a269d462bb",
+        "sha256": "5adfb6ac45c9c9257d0bf134829efbfea6b3173efccf32c99d909faad7ccf403",
+        "created": "2025-08-10T17:18:09.241Z",
+        "duration": 2.985375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what else stand on ebs slightly used",
+                        "confidence": 0.85348177,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.9905037
+                            },
+                            {
+                                "word": "else",
+                                "start": 0.24,
+                                "end": 0.59999996,
+                                "confidence": 0.995926
+                            },
+                            {
+                                "word": "stand",
+                                "start": 0.59999996,
+                                "end": 0.96,
+                                "confidence": 0.31738758
+                            },
+                            {
+                                "word": "on",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.5934706
+                            },
+                            {
+                                "word": "ebs",
+                                "start": 1.1999999,
+                                "end": 1.68,
+                                "confidence": 0.75639373
+                            },
+                            {
+                                "word": "slightly",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.85348177
+                            },
+                            {
+                                "word": "used",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.99296737
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

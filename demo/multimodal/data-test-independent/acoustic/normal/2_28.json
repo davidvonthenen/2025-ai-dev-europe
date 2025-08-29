@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7ab30834-157d-4303-b98c-310d2ab690bb",
+        "sha256": "268f8fdd791fdd64e71cbbfb378e29892fb3859e8bfc797719b2f06f3ef36bba",
+        "created": "2025-08-10T16:58:27.608Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "carol called me to thank you for the lasagna i asked you told me",
+                        "confidence": 0.9983309,
+                        "words": [
+                            {
+                                "word": "carol",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.8429786
+                            },
+                            {
+                                "word": "called",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.96543825
+                            },
+                            {
+                                "word": "me",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99983895
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.99970573
+                            },
+                            {
+                                "word": "thank",
+                                "start": 0.64,
+                                "end": 0.71999997,
+                                "confidence": 0.9983309
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.5227137
+                            },
+                            {
+                                "word": "for",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99975306
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.98675656
+                            },
+                            {
+                                "word": "lasagna",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.9982063
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.9983706
+                            },
+                            {
+                                "word": "asked",
+                                "start": 2.48,
+                                "end": 2.8,
+                                "confidence": 0.7406862
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.6940717
+                            },
+                            {
+                                "word": "told",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.9998216
+                            },
+                            {
+                                "word": "me",
+                                "start": 3.12,
+                                "end": 3.62,
+                                "confidence": 0.9986371
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

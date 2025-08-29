@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5d322254-6858-4279-9a9c-b9bab641270e",
+        "sha256": "77bb6da8e262cf2344df37321e522f8ec825d8a2eb2d7fa58c622902a5bb60e3",
+        "created": "2025-08-10T16:48:45.259Z",
+        "duration": 3.9691875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and hornswoggle what are you dating a character from fraggle rock",
+                        "confidence": 0.9445021,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.81201863
+                            },
+                            {
+                                "word": "hornswoggle",
+                                "start": 0.39999998,
+                                "end": 0.9,
+                                "confidence": 0.80707073
+                            },
+                            {
+                                "word": "what",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.67576694
+                            },
+                            {
+                                "word": "are",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.84690034
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99881834
+                            },
+                            {
+                                "word": "dating",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.40024814
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.92,
+                                "end": 2.0,
+                                "confidence": 0.96496695
+                            },
+                            {
+                                "word": "character",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.9996979
+                            },
+                            {
+                                "word": "from",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99819213
+                            },
+                            {
+                                "word": "fraggle",
+                                "start": 2.48,
+                                "end": 2.8799999,
+                                "confidence": 0.9445021
+                            },
+                            {
+                                "word": "rock",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.9910155
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

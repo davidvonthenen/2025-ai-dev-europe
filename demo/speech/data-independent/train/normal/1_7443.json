@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "6e7870fe-6f6f-455a-b83b-b130d41e5342",
+        "sha256": "4534830f5c60890f17441ad0c69e49e6bfec6b1c2940195838df33020d68bd13",
+        "created": "2025-08-10T17:16:28.698Z",
+        "duration": 3.5048125,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "we've kind of been involved in a five year experiment",
+                        "confidence": 0.995538,
+                        "words": [
+                            {
+                                "word": "we've",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.8365574
+                            },
+                            {
+                                "word": "kind",
+                                "start": 0.64,
+                                "end": 0.76,
+                                "confidence": 0.8110413
+                            },
+                            {
+                                "word": "of",
+                                "start": 0.76,
+                                "end": 0.88,
+                                "confidence": 0.9982862
+                            },
+                            {
+                                "word": "been",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.995538
+                            },
+                            {
+                                "word": "involved",
+                                "start": 1.04,
+                                "end": 1.4399999,
+                                "confidence": 0.99807227
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9989298
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.5999999,
+                                "end": 2.08,
+                                "confidence": 0.9941375
+                            },
+                            {
+                                "word": "five",
+                                "start": 2.08,
+                                "end": 2.48,
+                                "confidence": 0.9632038
+                            },
+                            {
+                                "word": "year",
+                                "start": 2.48,
+                                "end": 2.8,
+                                "confidence": 0.99900585
+                            },
+                            {
+                                "word": "experiment",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.9892907
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

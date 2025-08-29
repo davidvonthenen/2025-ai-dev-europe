@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "fe6711e7-1590-4f15-8bef-d0908de27844",
+        "sha256": "b00f64e59975320dab1786e625ed03a35984506fe840132f8513bea40aff3859",
+        "created": "2025-08-10T17:01:48.239Z",
+        "duration": 2.772,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no no no it's firing",
+                        "confidence": 0.9953057,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.97685325
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.24,
+                                "end": 0.63,
+                                "confidence": 0.999056
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.63,
+                                "end": 0.88,
+                                "confidence": 0.9953057
+                            },
+                            {
+                                "word": "it's",
+                                "start": 0.88,
+                                "end": 1.28,
+                                "confidence": 0.9970176
+                            },
+                            {
+                                "word": "firing",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.9873972
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

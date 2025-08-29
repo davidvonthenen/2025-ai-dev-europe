@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "bbe5c7e6-fde8-4d89-962a-b8071f8abcc0",
+        "sha256": "0edcb2f1c3f7e9dcd664bd3f154b0f04eb42818b16289bca63e16a7c2cc86f98",
+        "created": "2025-08-10T16:58:44.138Z",
+        "duration": 11.26025,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "because his penis was too big i'm sorry that's the kind of thing i do",
+                        "confidence": 0.99500495,
+                        "words": [
+                            {
+                                "word": "because",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.4816104
+                            },
+                            {
+                                "word": "his",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.98975205
+                            },
+                            {
+                                "word": "penis",
+                                "start": 0.56,
+                                "end": 0.96,
+                                "confidence": 0.99500495
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.99618393
+                            },
+                            {
+                                "word": "too",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9964797
+                            },
+                            {
+                                "word": "big",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.9945227
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 6.64,
+                                "end": 6.8799996,
+                                "confidence": 0.9701552
+                            },
+                            {
+                                "word": "sorry",
+                                "start": 6.8799996,
+                                "end": 7.2,
+                                "confidence": 0.9657647
+                            },
+                            {
+                                "word": "that's",
+                                "start": 7.2,
+                                "end": 7.52,
+                                "confidence": 0.99943995
+                            },
+                            {
+                                "word": "the",
+                                "start": 7.52,
+                                "end": 7.68,
+                                "confidence": 0.9980552
+                            },
+                            {
+                                "word": "kind",
+                                "start": 7.68,
+                                "end": 7.8399997,
+                                "confidence": 0.891947
+                            },
+                            {
+                                "word": "of",
+                                "start": 7.8399997,
+                                "end": 7.9199996,
+                                "confidence": 0.99548113
+                            },
+                            {
+                                "word": "thing",
+                                "start": 7.9199996,
+                                "end": 8.24,
+                                "confidence": 0.99942696
+                            },
+                            {
+                                "word": "i",
+                                "start": 8.24,
+                                "end": 8.32,
+                                "confidence": 0.99661285
+                            },
+                            {
+                                "word": "do",
+                                "start": 8.32,
+                                "end": 8.82,
+                                "confidence": 0.9920026
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

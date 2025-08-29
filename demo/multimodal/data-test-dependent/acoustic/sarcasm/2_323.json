@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "63819595-3946-4ada-ad41-17db064b9026",
+        "sha256": "08cbf9dfd730cfb1557744061a12a6a10f08c61d09e2f25bef42ca19695f93c0",
+        "created": "2025-08-10T16:53:15.447Z",
+        "duration": 1.4614375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "that monkey's got a ross on his end",
+                        "confidence": 0.9721201,
+                        "words": [
+                            {
+                                "word": "that",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.69622886
+                            },
+                            {
+                                "word": "monkey's",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.9721201
+                            },
+                            {
+                                "word": "got",
+                                "start": 0.48,
+                                "end": 0.59999996,
+                                "confidence": 0.98737425
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.59999996,
+                                "end": 0.71999997,
+                                "confidence": 0.99635637
+                            },
+                            {
+                                "word": "ross",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.73273134
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9813421
+                            },
+                            {
+                                "word": "his",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.9173852
+                            },
+                            {
+                                "word": "end",
+                                "start": 1.28,
+                                "end": 1.4614375,
+                                "confidence": 0.7773218
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

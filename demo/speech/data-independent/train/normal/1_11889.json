@@ -1,0 +1,148 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "9823ab5d-cf34-459b-b0f8-0bb87853cd54",
+        "sha256": "5ceb7f90568a1f37a52c47bdc1a1504402a0452107aaaf46c6437add42a4ff02",
+        "created": "2025-08-10T17:18:19.953Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah we just wanna have the kind of dinner that we've all had here so many times before good",
+                        "confidence": 0.99778336,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9700991
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99542505
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.99931216
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.6885194
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.99757296
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.99534744
+                            },
+                            {
+                                "word": "kind",
+                                "start": 1.36,
+                                "end": 1.44,
+                                "confidence": 0.9223104
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.44,
+                                "end": 1.52,
+                                "confidence": 0.9983907
+                            },
+                            {
+                                "word": "dinner",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.9990011
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.99694014
+                            },
+                            {
+                                "word": "we've",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.99853814
+                            },
+                            {
+                                "word": "all",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9992235
+                            },
+                            {
+                                "word": "had",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99869883
+                            },
+                            {
+                                "word": "here",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.99896026
+                            },
+                            {
+                                "word": "so",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.99778336
+                            },
+                            {
+                                "word": "many",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.9996344
+                            },
+                            {
+                                "word": "times",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.99935895
+                            },
+                            {
+                                "word": "before",
+                                "start": 3.28,
+                                "end": 3.76,
+                                "confidence": 0.9952958
+                            },
+                            {
+                                "word": "good",
+                                "start": 3.76,
+                                "end": 3.988,
+                                "confidence": 0.9748783
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

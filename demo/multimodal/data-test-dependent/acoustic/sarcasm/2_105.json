@@ -1,0 +1,166 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d2217639-e1a1-46fa-81ad-66dabac85e74",
+        "sha256": "44dbcb0f89bb943d0865adc0a5f59db001427b87e7a2eb5b7b9c0dd4207eaae5",
+        "created": "2025-08-10T16:48:29.306Z",
+        "duration": 7.8005,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what you never looked down in the shower oh please i'm not allowed to make one joke in the monkey's penis genre",
+                        "confidence": 0.9968539,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.8579273
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.93485874
+                            },
+                            {
+                                "word": "never",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99770457
+                            },
+                            {
+                                "word": "looked",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.56284446
+                            },
+                            {
+                                "word": "down",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.9671458
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.99665546
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9924494
+                            },
+                            {
+                                "word": "shower",
+                                "start": 1.5999999,
+                                "end": 2.1,
+                                "confidence": 0.9975599
+                            },
+                            {
+                                "word": "oh",
+                                "start": 3.6799998,
+                                "end": 4.0,
+                                "confidence": 0.99096
+                            },
+                            {
+                                "word": "please",
+                                "start": 4.0,
+                                "end": 4.4,
+                                "confidence": 0.9822469
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 4.4,
+                                "end": 4.56,
+                                "confidence": 0.9991134
+                            },
+                            {
+                                "word": "not",
+                                "start": 4.56,
+                                "end": 4.72,
+                                "confidence": 0.9996152
+                            },
+                            {
+                                "word": "allowed",
+                                "start": 4.72,
+                                "end": 4.88,
+                                "confidence": 0.9968539
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.88,
+                                "end": 4.96,
+                                "confidence": 0.99699605
+                            },
+                            {
+                                "word": "make",
+                                "start": 4.96,
+                                "end": 5.12,
+                                "confidence": 0.9995376
+                            },
+                            {
+                                "word": "one",
+                                "start": 5.12,
+                                "end": 5.3599997,
+                                "confidence": 0.99787533
+                            },
+                            {
+                                "word": "joke",
+                                "start": 5.3599997,
+                                "end": 5.6,
+                                "confidence": 0.99937075
+                            },
+                            {
+                                "word": "in",
+                                "start": 5.6,
+                                "end": 5.7599998,
+                                "confidence": 0.9971111
+                            },
+                            {
+                                "word": "the",
+                                "start": 5.7599998,
+                                "end": 5.92,
+                                "confidence": 0.995884
+                            },
+                            {
+                                "word": "monkey's",
+                                "start": 5.92,
+                                "end": 6.24,
+                                "confidence": 0.59971416
+                            },
+                            {
+                                "word": "penis",
+                                "start": 6.24,
+                                "end": 6.64,
+                                "confidence": 0.98886174
+                            },
+                            {
+                                "word": "genre",
+                                "start": 6.64,
+                                "end": 7.14,
+                                "confidence": 0.9975325
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

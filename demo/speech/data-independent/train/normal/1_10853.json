@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "147f6342-d12e-48e2-91ce-6bf5fb276ead",
+        "sha256": "9b263e5a77cc53359c0e74d03a8e489130f4855ccc65588ee5a656807f78f305",
+        "created": "2025-08-10T17:21:32.077Z",
+        "duration": 4.9906874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay sit down listen emily what happened between me and raj was a long time ago it was",
+                        "confidence": 0.9965642,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.98861796
+                            },
+                            {
+                                "word": "sit",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.99804604
+                            },
+                            {
+                                "word": "down",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9984805
+                            },
+                            {
+                                "word": "listen",
+                                "start": 0.96,
+                                "end": 1.36,
+                                "confidence": 0.77911985
+                            },
+                            {
+                                "word": "emily",
+                                "start": 1.36,
+                                "end": 1.8399999,
+                                "confidence": 0.9933132
+                            },
+                            {
+                                "word": "what",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9971706
+                            },
+                            {
+                                "word": "happened",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.9989525
+                            },
+                            {
+                                "word": "between",
+                                "start": 2.32,
+                                "end": 2.6399999,
+                                "confidence": 0.9933391
+                            },
+                            {
+                                "word": "me",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.9989442
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.9993235
+                            },
+                            {
+                                "word": "raj",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9876825
+                            },
+                            {
+                                "word": "was",
+                                "start": 3.1999998,
+                                "end": 3.52,
+                                "confidence": 0.9965642
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.99812394
+                            },
+                            {
+                                "word": "long",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.99974626
+                            },
+                            {
+                                "word": "time",
+                                "start": 3.9199998,
+                                "end": 4.16,
+                                "confidence": 0.9953583
+                            },
+                            {
+                                "word": "ago",
+                                "start": 4.16,
+                                "end": 4.56,
+                                "confidence": 0.98324573
+                            },
+                            {
+                                "word": "it",
+                                "start": 4.56,
+                                "end": 4.72,
+                                "confidence": 0.9941573
+                            },
+                            {
+                                "word": "was",
+                                "start": 4.72,
+                                "end": 4.9906874,
+                                "confidence": 0.76196265
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

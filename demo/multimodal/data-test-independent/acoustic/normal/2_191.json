@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a0a3fe0a-46c1-49d4-9825-1ff4a4d4f8c2",
+        "sha256": "d7d2352ff3a0e7f14edead33bcf775f0b051c9c55cd66774332ebbfc16f61bc0",
+        "created": "2025-08-10T17:01:31.241Z",
+        "duration": 3.284,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "so you just ping",
+                        "confidence": 0.80618936,
+                        "words": [
+                            {
+                                "word": "so",
+                                "start": 0.24,
+                                "end": 0.74,
+                                "confidence": 0.7263956
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.92784953
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.80618936
+                            },
+                            {
+                                "word": "ping",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.74189365
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

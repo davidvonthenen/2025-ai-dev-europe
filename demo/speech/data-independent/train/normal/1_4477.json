@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7c83d81b-526e-4390-8f30-a652a9edd2aa",
+        "sha256": "4e8c01e8560cdf1dc876c4d6f06b912b73102ca43ba2cff4afcd12bbd4f99726",
+        "created": "2025-08-10T17:12:45.162Z",
+        "duration": 4.521375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i just wanna ask you a few questions about howard wolowitz",
+                        "confidence": 0.9948132,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9354063
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.4399999,
+                                "end": 1.76,
+                                "confidence": 0.99563843
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.7076774
+                            },
+                            {
+                                "word": "ask",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9979443
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.99866724
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.9938745
+                            },
+                            {
+                                "word": "few",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9993511
+                            },
+                            {
+                                "word": "questions",
+                                "start": 2.8,
+                                "end": 3.1999998,
+                                "confidence": 0.99783355
+                            },
+                            {
+                                "word": "about",
+                                "start": 3.1999998,
+                                "end": 3.52,
+                                "confidence": 0.9916003
+                            },
+                            {
+                                "word": "howard",
+                                "start": 3.52,
+                                "end": 3.84,
+                                "confidence": 0.9948132
+                            },
+                            {
+                                "word": "wolowitz",
+                                "start": 3.84,
+                                "end": 4.34,
+                                "confidence": 0.90661985
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

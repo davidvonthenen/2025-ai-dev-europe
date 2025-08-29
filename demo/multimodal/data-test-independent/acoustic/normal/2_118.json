@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "afc1a6ab-b25c-41ac-99b7-e31378965d79",
+        "sha256": "4b610c17e3c1496bce2d29137a9ca2eee31323e92e1c3dbbe1120ed41000fae1",
+        "created": "2025-08-10T16:59:31.048Z",
+        "duration": 1.7906874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "seriously it's moving",
+                        "confidence": 0.9932947,
+                        "words": [
+                            {
+                                "word": "seriously",
+                                "start": 0.32,
+                                "end": 0.79999995,
+                                "confidence": 0.6137035
+                            },
+                            {
+                                "word": "it's",
+                                "start": 0.79999995,
+                                "end": 1.05,
+                                "confidence": 0.9939895
+                            },
+                            {
+                                "word": "moving",
+                                "start": 1.05,
+                                "end": 1.55,
+                                "confidence": 0.9932947
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

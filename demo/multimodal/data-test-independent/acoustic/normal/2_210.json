@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a88f0285-cb8f-4c01-bd7e-06d3944fc50d",
+        "sha256": "5c6c1b460ae9f8f2ed8c24df419178d28fb21881342facad2a92f10ee1f1004d",
+        "created": "2025-08-10T16:56:03.547Z",
+        "duration": 2.3666875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "when are you coming home what",
+                        "confidence": 0.9982376,
+                        "words": [
+                            {
+                                "word": "when",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.98951054
+                            },
+                            {
+                                "word": "are",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.99774337
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99939084
+                            },
+                            {
+                                "word": "coming",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.99933004
+                            },
+                            {
+                                "word": "home",
+                                "start": 0.88,
+                                "end": 1.36,
+                                "confidence": 0.9982376
+                            },
+                            {
+                                "word": "what",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.97284573
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7f5596e5-03d5-4c78-a64c-d0b538b33e05",
+        "sha256": "24833d9128b79890488e49d0a276a05b1d80490fbf00cad035dd9e25ff4fe220",
+        "created": "2025-08-10T16:51:18.279Z",
+        "duration": 5.0140624,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh sure she was probably up all night excited about the party she knows is happening",
+                        "confidence": 0.998143,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.8270029
+                            },
+                            {
+                                "word": "sure",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9217913
+                            },
+                            {
+                                "word": "she",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99883395
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.996944
+                            },
+                            {
+                                "word": "probably",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.99514174
+                            },
+                            {
+                                "word": "up",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9982432
+                            },
+                            {
+                                "word": "all",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99864036
+                            },
+                            {
+                                "word": "night",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.999796
+                            },
+                            {
+                                "word": "excited",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.9731671
+                            },
+                            {
+                                "word": "about",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.99936324
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.24,
+                                "end": 2.32,
+                                "confidence": 0.99925977
+                            },
+                            {
+                                "word": "party",
+                                "start": 2.32,
+                                "end": 2.72,
+                                "confidence": 0.9930835
+                            },
+                            {
+                                "word": "she",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.86629754
+                            },
+                            {
+                                "word": "knows",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.99884725
+                            },
+                            {
+                                "word": "is",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.98243815
+                            },
+                            {
+                                "word": "happening",
+                                "start": 3.36,
+                                "end": 3.86,
+                                "confidence": 0.998143
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

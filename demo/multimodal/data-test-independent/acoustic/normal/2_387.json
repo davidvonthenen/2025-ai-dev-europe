@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7216ed7a-67b7-456b-8be1-59d96d899780",
+        "sha256": "ec473ebf998e8ce1b84f0b71916a30e0f35a37b13af8ded39127c259f8db34b9",
+        "created": "2025-08-10T17:01:26.683Z",
+        "duration": 3.113375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i know but her friend sounds like such a pathetic mess i know",
+                        "confidence": 0.98855424,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.0,
+                                "end": 0.08,
+                                "confidence": 0.9638906
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.76994747
+                            },
+                            {
+                                "word": "but",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9992872
+                            },
+                            {
+                                "word": "her",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99799144
+                            },
+                            {
+                                "word": "friend",
+                                "start": 0.71999997,
+                                "end": 1.12,
+                                "confidence": 0.9600619
+                            },
+                            {
+                                "word": "sounds",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.99892175
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.99497944
+                            },
+                            {
+                                "word": "such",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.99811685
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.9887185
+                            },
+                            {
+                                "word": "pathetic",
+                                "start": 2.0,
+                                "end": 2.5,
+                                "confidence": 0.9358835
+                            },
+                            {
+                                "word": "mess",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.98855424
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.8,
+                                "end": 2.8799999,
+                                "confidence": 0.8448824
+                            },
+                            {
+                                "word": "know",
+                                "start": 2.8799999,
+                                "end": 3.113375,
+                                "confidence": 0.94080985
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

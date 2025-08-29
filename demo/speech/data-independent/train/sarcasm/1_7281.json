@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "6e00732c-f916-4ab1-a1e1-50f2d9bf2c38",
+        "sha256": "2959fb78aeffcbb82e3fc6662e03b3b59efe79626f5aca3f129384fa44948f48",
+        "created": "2025-08-10T17:05:02.734Z",
+        "duration": 3.732,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "darn if you weren't busy i'd ask you to join us",
+                        "confidence": 0.9981509,
+                        "words": [
+                            {
+                                "word": "darn",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.9696619
+                            },
+                            {
+                                "word": "if",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.95134324
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.9987546
+                            },
+                            {
+                                "word": "weren't",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.99960685
+                            },
+                            {
+                                "word": "busy",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9921905
+                            },
+                            {
+                                "word": "i'd",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.9994084
+                            },
+                            {
+                                "word": "ask",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9965462
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9997857
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.8,
+                                "end": 2.8799999,
+                                "confidence": 0.9981509
+                            },
+                            {
+                                "word": "join",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.9998765
+                            },
+                            {
+                                "word": "us",
+                                "start": 3.12,
+                                "end": 3.62,
+                                "confidence": 0.99638367
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

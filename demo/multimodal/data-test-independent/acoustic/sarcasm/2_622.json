@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ae8a7886-6075-409a-bfb2-ebe804f00529",
+        "sha256": "60fdde34552ba684370b98103c264d4b7d340a27a2d36fd3c96c23710a978397",
+        "created": "2025-08-10T16:52:59.372Z",
+        "duration": 6.2911873,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "peebs you may know this you know strange things what is the boiling point of brain",
+                        "confidence": 0.9981316,
+                        "words": [
+                            {
+                                "word": "peebs",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.79599977
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9964489
+                            },
+                            {
+                                "word": "may",
+                                "start": 1.36,
+                                "end": 1.4399999,
+                                "confidence": 0.9926621
+                            },
+                            {
+                                "word": "know",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9981316
+                            },
+                            {
+                                "word": "this",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.96190894
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.99941623
+                            },
+                            {
+                                "word": "know",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.9997087
+                            },
+                            {
+                                "word": "strange",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.9715092
+                            },
+                            {
+                                "word": "things",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9963145
+                            },
+                            {
+                                "word": "what",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.9989316
+                            },
+                            {
+                                "word": "is",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.9968836
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.9995759
+                            },
+                            {
+                                "word": "boiling",
+                                "start": 3.76,
+                                "end": 4.08,
+                                "confidence": 0.99963343
+                            },
+                            {
+                                "word": "point",
+                                "start": 4.08,
+                                "end": 4.4,
+                                "confidence": 0.9996389
+                            },
+                            {
+                                "word": "of",
+                                "start": 4.4,
+                                "end": 4.72,
+                                "confidence": 0.9990213
+                            },
+                            {
+                                "word": "brain",
+                                "start": 4.72,
+                                "end": 5.22,
+                                "confidence": 0.9744054
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

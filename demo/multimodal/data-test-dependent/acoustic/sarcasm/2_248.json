@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e4c40d52-4afe-4b84-a1bb-32acac79a454",
+        "sha256": "e04c36da98f55e8c304a86e7b9429f0ebbaf3afc40b11d06b03ebc415e0f7d91",
+        "created": "2025-08-10T16:47:38.413Z",
+        "duration": 3.604,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "man i am so so fine i mean you and i were just you know we're",
+                        "confidence": 0.99284405,
+                        "words": [
+                            {
+                                "word": "man",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.6992661
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9948272
+                            },
+                            {
+                                "word": "am",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9322229
+                            },
+                            {
+                                "word": "so",
+                                "start": 0.79999995,
+                                "end": 1.1999999,
+                                "confidence": 0.7570406
+                            },
+                            {
+                                "word": "so",
+                                "start": 1.1999999,
+                                "end": 1.5999999,
+                                "confidence": 0.99876726
+                            },
+                            {
+                                "word": "fine",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.9976641
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.92,
+                                "end": 2.0,
+                                "confidence": 0.996342
+                            },
+                            {
+                                "word": "mean",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.99760616
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9978022
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99284405
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.9983968
+                            },
+                            {
+                                "word": "were",
+                                "start": 2.6399999,
+                                "end": 2.72,
+                                "confidence": 0.59227675
+                            },
+                            {
+                                "word": "just",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9958534
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.9882388
+                            },
+                            {
+                                "word": "know",
+                                "start": 3.12,
+                                "end": 3.1999998,
+                                "confidence": 0.9072423
+                            },
+                            {
+                                "word": "we're",
+                                "start": 3.1999998,
+                                "end": 3.604,
+                                "confidence": 0.8651659
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

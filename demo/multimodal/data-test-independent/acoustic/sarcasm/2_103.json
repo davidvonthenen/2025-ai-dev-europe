@@ -1,0 +1,172 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "10d22e84-2b7d-4788-9182-59c78fe3d4e4",
+        "sha256": "1df1a42e4f41775cedc82a112184664a2adf55c0a0559e00c2456a13ac52a445",
+        "created": "2025-08-10T16:47:47.896Z",
+        "duration": 6.1750627,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no this is just part of a daredevil game that i play called wait until the last moment before i burst and die",
+                        "confidence": 0.9974643,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.24,
+                                "end": 0.74,
+                                "confidence": 0.82073057
+                            },
+                            {
+                                "word": "this",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.99156475
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.99948967
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9994005
+                            },
+                            {
+                                "word": "part",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9991835
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.99971014
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.68,
+                                "end": 1.76,
+                                "confidence": 0.9880903
+                            },
+                            {
+                                "word": "daredevil",
+                                "start": 1.76,
+                                "end": 2.26,
+                                "confidence": 0.9864857
+                            },
+                            {
+                                "word": "game",
+                                "start": 2.32,
+                                "end": 2.3999999,
+                                "confidence": 0.9993716
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.9974643
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.6399999,
+                                "end": 2.72,
+                                "confidence": 0.9989986
+                            },
+                            {
+                                "word": "play",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.98985845
+                            },
+                            {
+                                "word": "called",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.8757674
+                            },
+                            {
+                                "word": "wait",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.9229225
+                            },
+                            {
+                                "word": "until",
+                                "start": 3.36,
+                                "end": 3.6,
+                                "confidence": 0.9987676
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.6,
+                                "end": 3.6799998,
+                                "confidence": 0.9690596
+                            },
+                            {
+                                "word": "last",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.9997558
+                            },
+                            {
+                                "word": "moment",
+                                "start": 3.9199998,
+                                "end": 4.24,
+                                "confidence": 0.9995783
+                            },
+                            {
+                                "word": "before",
+                                "start": 4.24,
+                                "end": 4.56,
+                                "confidence": 0.9986523
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.56,
+                                "end": 4.7999997,
+                                "confidence": 0.9981633
+                            },
+                            {
+                                "word": "burst",
+                                "start": 4.7999997,
+                                "end": 5.12,
+                                "confidence": 0.99449545
+                            },
+                            {
+                                "word": "and",
+                                "start": 5.12,
+                                "end": 5.3599997,
+                                "confidence": 0.9971641
+                            },
+                            {
+                                "word": "die",
+                                "start": 5.3599997,
+                                "end": 5.8599997,
+                                "confidence": 0.99649715
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

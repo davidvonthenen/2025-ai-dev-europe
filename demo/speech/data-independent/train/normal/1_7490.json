@@ -1,0 +1,220 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "642d8230-dd51-44c5-9979-f635c012f30f",
+        "sha256": "efc250a229879660ee469c50d817cf7429c7a96e62f84f5a4de7c8d3e00feabb",
+        "created": "2025-08-10T17:14:18.644Z",
+        "duration": 12.258688,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "it's okay you know we space cowboys don't do what we do for glory and fame and we leave that to your rock stars and your athletes and your howie mandels",
+                        "confidence": 0.99181587,
+                        "words": [
+                            {
+                                "word": "it's",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.89793944
+                            },
+                            {
+                                "word": "okay",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9738669
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9925419
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.98362195
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.9937038
+                            },
+                            {
+                                "word": "space",
+                                "start": 1.68,
+                                "end": 2.1599998,
+                                "confidence": 0.7322858
+                            },
+                            {
+                                "word": "cowboys",
+                                "start": 2.1599998,
+                                "end": 2.6599998,
+                                "confidence": 0.9950799
+                            },
+                            {
+                                "word": "don't",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.99107486
+                            },
+                            {
+                                "word": "do",
+                                "start": 3.1999998,
+                                "end": 3.6,
+                                "confidence": 0.9984993
+                            },
+                            {
+                                "word": "what",
+                                "start": 3.6,
+                                "end": 3.9199998,
+                                "confidence": 0.99513346
+                            },
+                            {
+                                "word": "we",
+                                "start": 3.9199998,
+                                "end": 4.16,
+                                "confidence": 0.99845576
+                            },
+                            {
+                                "word": "do",
+                                "start": 4.16,
+                                "end": 4.56,
+                                "confidence": 0.9990693
+                            },
+                            {
+                                "word": "for",
+                                "start": 4.56,
+                                "end": 4.96,
+                                "confidence": 0.9946538
+                            },
+                            {
+                                "word": "glory",
+                                "start": 4.96,
+                                "end": 5.46,
+                                "confidence": 0.9978999
+                            },
+                            {
+                                "word": "and",
+                                "start": 5.52,
+                                "end": 5.8399997,
+                                "confidence": 0.99210745
+                            },
+                            {
+                                "word": "fame",
+                                "start": 5.8399997,
+                                "end": 6.24,
+                                "confidence": 0.8600983
+                            },
+                            {
+                                "word": "and",
+                                "start": 6.24,
+                                "end": 6.3999996,
+                                "confidence": 0.40016815
+                            },
+                            {
+                                "word": "we",
+                                "start": 6.3999996,
+                                "end": 6.56,
+                                "confidence": 0.962974
+                            },
+                            {
+                                "word": "leave",
+                                "start": 6.56,
+                                "end": 6.8799996,
+                                "confidence": 0.9886867
+                            },
+                            {
+                                "word": "that",
+                                "start": 6.8799996,
+                                "end": 7.12,
+                                "confidence": 0.99882156
+                            },
+                            {
+                                "word": "to",
+                                "start": 7.12,
+                                "end": 7.62,
+                                "confidence": 0.99181587
+                            },
+                            {
+                                "word": "your",
+                                "start": 7.8399997,
+                                "end": 8.16,
+                                "confidence": 0.982301
+                            },
+                            {
+                                "word": "rock",
+                                "start": 8.16,
+                                "end": 8.4,
+                                "confidence": 0.999087
+                            },
+                            {
+                                "word": "stars",
+                                "start": 8.4,
+                                "end": 8.9,
+                                "confidence": 0.95006657
+                            },
+                            {
+                                "word": "and",
+                                "start": 8.96,
+                                "end": 9.12,
+                                "confidence": 0.66719896
+                            },
+                            {
+                                "word": "your",
+                                "start": 9.12,
+                                "end": 9.36,
+                                "confidence": 0.99292773
+                            },
+                            {
+                                "word": "athletes",
+                                "start": 9.36,
+                                "end": 9.86,
+                                "confidence": 0.99576086
+                            },
+                            {
+                                "word": "and",
+                                "start": 10.16,
+                                "end": 10.4,
+                                "confidence": 0.9111621
+                            },
+                            {
+                                "word": "your",
+                                "start": 10.4,
+                                "end": 10.639999,
+                                "confidence": 0.9852903
+                            },
+                            {
+                                "word": "howie",
+                                "start": 10.639999,
+                                "end": 11.04,
+                                "confidence": 0.9921465
+                            },
+                            {
+                                "word": "mandels",
+                                "start": 11.04,
+                                "end": 11.54,
+                                "confidence": 0.8922839
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

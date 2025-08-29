@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "802ca3d5-36ae-4e53-831c-2127b150667d",
+        "sha256": "f75a7aa77fde2370eab4df4c8f8a684124e421820506ce70b49b9d802c66db2e",
+        "created": "2025-08-10T17:06:57.046Z",
+        "duration": 3.625375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "they might be starting to zero in on your problem",
+                        "confidence": 0.9988127,
+                        "words": [
+                            {
+                                "word": "they",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.52875036
+                            },
+                            {
+                                "word": "might",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.99905604
+                            },
+                            {
+                                "word": "be",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9988127
+                            },
+                            {
+                                "word": "starting",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.99364424
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.99738497
+                            },
+                            {
+                                "word": "zero",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.99960583
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.9991359
+                            },
+                            {
+                                "word": "on",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.9977168
+                            },
+                            {
+                                "word": "your",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.99902654
+                            },
+                            {
+                                "word": "problem",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.97519755
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

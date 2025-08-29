@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f8f10b7d-5173-4c79-a8ce-ab79e898478d",
+        "sha256": "3cadee9d11b68bcd653916846b7d112f90be7ab38934a174756ecce9de89666f",
+        "created": "2025-08-10T16:50:01.837Z",
+        "duration": 3.92275,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "d the sarcastic sister from what's happened",
+                        "confidence": 0.98926276,
+                        "words": [
+                            {
+                                "word": "d",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.6882103
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.98926276
+                            },
+                            {
+                                "word": "sarcastic",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.9931264
+                            },
+                            {
+                                "word": "sister",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.9973385
+                            },
+                            {
+                                "word": "from",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.99765044
+                            },
+                            {
+                                "word": "what's",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.8862299
+                            },
+                            {
+                                "word": "happened",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.9800437
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "67ce7883-4242-42ab-8a40-67d63ee09f2c",
+        "sha256": "f4d1e80ca89b445d93649170747fc64f400ae57696beb2ea68e22cd500a9f044",
+        "created": "2025-08-10T16:55:21.897Z",
+        "duration": 1.449375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah she's fine",
+                        "confidence": 0.9921874,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.74635947
+                            },
+                            {
+                                "word": "she's",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9921874
+                            },
+                            {
+                                "word": "fine",
+                                "start": 0.64,
+                                "end": 1.14,
+                                "confidence": 0.9972184
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

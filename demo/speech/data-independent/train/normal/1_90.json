@@ -1,0 +1,364 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "65739453-7ee6-4494-9084-ca41efdb1059",
+        "sha256": "fb098c637b546808b2e2e930ae0f28632239d4096ca4e393bb49963dd10f92ea",
+        "created": "2025-08-10T17:17:20.001Z",
+        "duration": 14.036,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "lois lane is falling accelerating at an initial rate of thirty two feet per second per second superman swoops down to save her by reaching out two arms of steel miss lane who is now traveling at approximately a hundred and twenty miles an hour hits them and is immediately sliced into three equal pieces",
+                        "confidence": 0.9904592,
+                        "words": [
+                            {
+                                "word": "lois",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.7645912
+                            },
+                            {
+                                "word": "lane",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99117017
+                            },
+                            {
+                                "word": "is",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99560153
+                            },
+                            {
+                                "word": "falling",
+                                "start": 0.88,
+                                "end": 1.28,
+                                "confidence": 0.7625307
+                            },
+                            {
+                                "word": "accelerating",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.99621284
+                            },
+                            {
+                                "word": "at",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.90907544
+                            },
+                            {
+                                "word": "an",
+                                "start": 2.0,
+                                "end": 2.08,
+                                "confidence": 0.98993754
+                            },
+                            {
+                                "word": "initial",
+                                "start": 2.08,
+                                "end": 2.3999999,
+                                "confidence": 0.9948473
+                            },
+                            {
+                                "word": "rate",
+                                "start": 2.3999999,
+                                "end": 2.52,
+                                "confidence": 0.9901751
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.52,
+                                "end": 2.6399999,
+                                "confidence": 0.95849824
+                            },
+                            {
+                                "word": "thirty",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.99714214
+                            },
+                            {
+                                "word": "two",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.9863961
+                            },
+                            {
+                                "word": "feet",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.998642
+                            },
+                            {
+                                "word": "per",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.9766545
+                            },
+                            {
+                                "word": "second",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.9979644
+                            },
+                            {
+                                "word": "per",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.9076484
+                            },
+                            {
+                                "word": "second",
+                                "start": 3.76,
+                                "end": 4.16,
+                                "confidence": 0.9912638
+                            },
+                            {
+                                "word": "superman",
+                                "start": 4.16,
+                                "end": 4.66,
+                                "confidence": 0.95806134
+                            },
+                            {
+                                "word": "swoops",
+                                "start": 4.7999997,
+                                "end": 5.12,
+                                "confidence": 0.9904592
+                            },
+                            {
+                                "word": "down",
+                                "start": 5.12,
+                                "end": 5.2799997,
+                                "confidence": 0.9976914
+                            },
+                            {
+                                "word": "to",
+                                "start": 5.2799997,
+                                "end": 5.3599997,
+                                "confidence": 0.9491461
+                            },
+                            {
+                                "word": "save",
+                                "start": 5.3599997,
+                                "end": 5.6,
+                                "confidence": 0.9640092
+                            },
+                            {
+                                "word": "her",
+                                "start": 5.6,
+                                "end": 5.68,
+                                "confidence": 0.9897975
+                            },
+                            {
+                                "word": "by",
+                                "start": 5.68,
+                                "end": 5.8399997,
+                                "confidence": 0.9956684
+                            },
+                            {
+                                "word": "reaching",
+                                "start": 5.8399997,
+                                "end": 6.08,
+                                "confidence": 0.99929595
+                            },
+                            {
+                                "word": "out",
+                                "start": 6.08,
+                                "end": 6.24,
+                                "confidence": 0.93510365
+                            },
+                            {
+                                "word": "two",
+                                "start": 6.24,
+                                "end": 6.48,
+                                "confidence": 0.65844613
+                            },
+                            {
+                                "word": "arms",
+                                "start": 6.48,
+                                "end": 6.7999997,
+                                "confidence": 0.99518186
+                            },
+                            {
+                                "word": "of",
+                                "start": 6.7999997,
+                                "end": 6.8799996,
+                                "confidence": 0.99484235
+                            },
+                            {
+                                "word": "steel",
+                                "start": 6.8799996,
+                                "end": 7.3599997,
+                                "confidence": 0.9644773
+                            },
+                            {
+                                "word": "miss",
+                                "start": 7.3599997,
+                                "end": 7.6,
+                                "confidence": 0.96810687
+                            },
+                            {
+                                "word": "lane",
+                                "start": 7.6,
+                                "end": 7.8399997,
+                                "confidence": 0.87793934
+                            },
+                            {
+                                "word": "who",
+                                "start": 7.8399997,
+                                "end": 8.08,
+                                "confidence": 0.99915075
+                            },
+                            {
+                                "word": "is",
+                                "start": 8.08,
+                                "end": 8.24,
+                                "confidence": 0.99688536
+                            },
+                            {
+                                "word": "now",
+                                "start": 8.24,
+                                "end": 8.4,
+                                "confidence": 0.99852246
+                            },
+                            {
+                                "word": "traveling",
+                                "start": 8.4,
+                                "end": 8.72,
+                                "confidence": 0.9097524
+                            },
+                            {
+                                "word": "at",
+                                "start": 8.72,
+                                "end": 8.96,
+                                "confidence": 0.7904747
+                            },
+                            {
+                                "word": "approximately",
+                                "start": 8.96,
+                                "end": 9.46,
+                                "confidence": 0.99759585
+                            },
+                            {
+                                "word": "a",
+                                "start": 9.5199995,
+                                "end": 9.599999,
+                                "confidence": 0.9083042
+                            },
+                            {
+                                "word": "hundred",
+                                "start": 9.599999,
+                                "end": 9.84,
+                                "confidence": 0.99718225
+                            },
+                            {
+                                "word": "and",
+                                "start": 9.84,
+                                "end": 9.92,
+                                "confidence": 0.9407399
+                            },
+                            {
+                                "word": "twenty",
+                                "start": 9.92,
+                                "end": 10.24,
+                                "confidence": 0.9993144
+                            },
+                            {
+                                "word": "miles",
+                                "start": 10.24,
+                                "end": 10.4,
+                                "confidence": 0.9989422
+                            },
+                            {
+                                "word": "an",
+                                "start": 10.4,
+                                "end": 10.639999,
+                                "confidence": 0.9943686
+                            },
+                            {
+                                "word": "hour",
+                                "start": 10.639999,
+                                "end": 10.88,
+                                "confidence": 0.93847746
+                            },
+                            {
+                                "word": "hits",
+                                "start": 10.88,
+                                "end": 11.12,
+                                "confidence": 0.99562174
+                            },
+                            {
+                                "word": "them",
+                                "start": 11.12,
+                                "end": 11.36,
+                                "confidence": 0.9991486
+                            },
+                            {
+                                "word": "and",
+                                "start": 11.36,
+                                "end": 11.5199995,
+                                "confidence": 0.7645022
+                            },
+                            {
+                                "word": "is",
+                                "start": 11.5199995,
+                                "end": 11.759999,
+                                "confidence": 0.9378819
+                            },
+                            {
+                                "word": "immediately",
+                                "start": 11.759999,
+                                "end": 12.16,
+                                "confidence": 0.9991696
+                            },
+                            {
+                                "word": "sliced",
+                                "start": 12.16,
+                                "end": 12.48,
+                                "confidence": 0.9549509
+                            },
+                            {
+                                "word": "into",
+                                "start": 12.48,
+                                "end": 12.719999,
+                                "confidence": 0.97320527
+                            },
+                            {
+                                "word": "three",
+                                "start": 12.719999,
+                                "end": 12.88,
+                                "confidence": 0.99607134
+                            },
+                            {
+                                "word": "equal",
+                                "start": 12.88,
+                                "end": 13.2,
+                                "confidence": 0.9987423
+                            },
+                            {
+                                "word": "pieces",
+                                "start": 13.2,
+                                "end": 13.7,
+                                "confidence": 0.9974855
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

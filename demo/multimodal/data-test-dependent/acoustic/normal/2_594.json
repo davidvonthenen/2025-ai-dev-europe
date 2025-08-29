@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7af932a5-16a8-4bbc-84f5-c110bd38ca11",
+        "sha256": "d4c9d57cecfc920b5551501dc0b25e3b8e213f7c21f5d940dac04a45f61f622c",
+        "created": "2025-08-10T17:01:50.710Z",
+        "duration": 7.081375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "can't believe it can i tell you something i'm a little mad at him now",
+                        "confidence": 0.9994874,
+                        "words": [
+                            {
+                                "word": "can't",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.95972824
+                            },
+                            {
+                                "word": "believe",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9994874
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.88,
+                                "end": 1.38,
+                                "confidence": 0.99806666
+                            },
+                            {
+                                "word": "can",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.9903922
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9994117
+                            },
+                            {
+                                "word": "tell",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.99956506
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.9997266
+                            },
+                            {
+                                "word": "something",
+                                "start": 3.12,
+                                "end": 3.62,
+                                "confidence": 0.99704087
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 4.88,
+                                "end": 5.12,
+                                "confidence": 0.99654484
+                            },
+                            {
+                                "word": "a",
+                                "start": 5.12,
+                                "end": 5.2799997,
+                                "confidence": 0.99961984
+                            },
+                            {
+                                "word": "little",
+                                "start": 5.2799997,
+                                "end": 5.52,
+                                "confidence": 0.9999256
+                            },
+                            {
+                                "word": "mad",
+                                "start": 5.52,
+                                "end": 5.7599998,
+                                "confidence": 0.9995167
+                            },
+                            {
+                                "word": "at",
+                                "start": 5.7599998,
+                                "end": 5.92,
+                                "confidence": 0.9995079
+                            },
+                            {
+                                "word": "him",
+                                "start": 5.92,
+                                "end": 6.16,
+                                "confidence": 0.99980897
+                            },
+                            {
+                                "word": "now",
+                                "start": 6.16,
+                                "end": 6.66,
+                                "confidence": 0.9973068
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

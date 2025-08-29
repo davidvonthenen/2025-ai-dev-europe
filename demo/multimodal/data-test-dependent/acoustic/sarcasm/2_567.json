@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8fdfd841-c68d-4e12-9b3d-a9fce68021d0",
+        "sha256": "8b0e50fc26d8ccde23cea4482bf33b260a81a77ac0ed65f3c7b22352bc9baf13",
+        "created": "2025-08-10T16:45:08.629Z",
+        "duration": 6.8949375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "why yes ross pressing my third nipple opens the delivery entrance to the magical land of narnia",
+                        "confidence": 0.99927217,
+                        "words": [
+                            {
+                                "word": "why",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.8338904
+                            },
+                            {
+                                "word": "yes",
+                                "start": 1.28,
+                                "end": 1.5999999,
+                                "confidence": 0.98390996
+                            },
+                            {
+                                "word": "ross",
+                                "start": 1.5999999,
+                                "end": 2.0,
+                                "confidence": 0.93971086
+                            },
+                            {
+                                "word": "pressing",
+                                "start": 2.0,
+                                "end": 2.3999999,
+                                "confidence": 0.999095
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9993894
+                            },
+                            {
+                                "word": "third",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9998579
+                            },
+                            {
+                                "word": "nipple",
+                                "start": 2.8,
+                                "end": 3.1999998,
+                                "confidence": 0.9997503
+                            },
+                            {
+                                "word": "opens",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.9991431
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.999416
+                            },
+                            {
+                                "word": "delivery",
+                                "start": 3.6,
+                                "end": 4.0,
+                                "confidence": 0.99927217
+                            },
+                            {
+                                "word": "entrance",
+                                "start": 4.0,
+                                "end": 4.3199997,
+                                "confidence": 0.99947435
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.3199997,
+                                "end": 4.4,
+                                "confidence": 0.9987936
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.4,
+                                "end": 4.56,
+                                "confidence": 0.9994141
+                            },
+                            {
+                                "word": "magical",
+                                "start": 4.56,
+                                "end": 4.96,
+                                "confidence": 0.9995018
+                            },
+                            {
+                                "word": "land",
+                                "start": 4.96,
+                                "end": 5.2,
+                                "confidence": 0.9966614
+                            },
+                            {
+                                "word": "of",
+                                "start": 5.2,
+                                "end": 5.44,
+                                "confidence": 0.9995321
+                            },
+                            {
+                                "word": "narnia",
+                                "start": 5.44,
+                                "end": 5.94,
+                                "confidence": 0.9986785
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

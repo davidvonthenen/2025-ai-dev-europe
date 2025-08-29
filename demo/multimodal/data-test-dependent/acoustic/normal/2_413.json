@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "fa78e671-f6fd-40a4-b2ad-851ab6267e84",
+        "sha256": "55175b3ba68d6126ca10fecc506828befea89809ccfad9ba3a6486ae3128c3d6",
+        "created": "2025-08-10T16:54:13.199Z",
+        "duration": 3.86,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "some guy bought it i'm sorry i tried to stop it but they put me in jail",
+                        "confidence": 0.9983121,
+                        "words": [
+                            {
+                                "word": "some",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.97298616
+                            },
+                            {
+                                "word": "guy",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9983121
+                            },
+                            {
+                                "word": "bought",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99964666
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9890543
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.99434036
+                            },
+                            {
+                                "word": "sorry",
+                                "start": 1.04,
+                                "end": 1.4399999,
+                                "confidence": 0.98658586
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.7619254
+                            },
+                            {
+                                "word": "tried",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.9987728
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.92,
+                                "end": 2.0,
+                                "confidence": 0.9989371
+                            },
+                            {
+                                "word": "stop",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.99986935
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.93611944
+                            },
+                            {
+                                "word": "but",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.99972516
+                            },
+                            {
+                                "word": "they",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.99783844
+                            },
+                            {
+                                "word": "put",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9995234
+                            },
+                            {
+                                "word": "me",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.9997042
+                            },
+                            {
+                                "word": "in",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.9989379
+                            },
+                            {
+                                "word": "jail",
+                                "start": 3.1999998,
+                                "end": 3.6999998,
+                                "confidence": 0.9882806
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

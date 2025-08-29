@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "bebc14f3-0a68-44fe-83ad-861b450db98e",
+        "sha256": "50ec95537ec3e6855fb06044616c8393dcccc29a8aca1133eef424925bd3c81d",
+        "created": "2025-08-10T16:54:16.088Z",
+        "duration": 2.4946876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "up again i was thinking about maybe going into the robot",
+                        "confidence": 0.99244446,
+                        "words": [
+                            {
+                                "word": "up",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.31201378
+                            },
+                            {
+                                "word": "again",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.73158324
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9957594
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9988753
+                            },
+                            {
+                                "word": "thinking",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.99651414
+                            },
+                            {
+                                "word": "about",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9957066
+                            },
+                            {
+                                "word": "maybe",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.98476416
+                            },
+                            {
+                                "word": "going",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.99600595
+                            },
+                            {
+                                "word": "into",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.99244446
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9868205
+                            },
+                            {
+                                "word": "robot",
+                                "start": 2.1599998,
+                                "end": 2.4946876,
+                                "confidence": 0.7565639
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

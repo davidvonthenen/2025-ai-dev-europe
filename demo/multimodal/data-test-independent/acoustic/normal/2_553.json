@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5e4c5ee5-0810-4632-83f4-b1c6e4f62b05",
+        "sha256": "72ab419d19c349312abd3d7b6e9f6a4f51060581eab9119e8b5eddb5b437fce6",
+        "created": "2025-08-10T16:59:52.364Z",
+        "duration": 3.113375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no just nobody press on my stomach",
+                        "confidence": 0.9808719,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.8719311
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.9808719
+                            },
+                            {
+                                "word": "nobody",
+                                "start": 1.36,
+                                "end": 1.8399999,
+                                "confidence": 0.94894505
+                            },
+                            {
+                                "word": "press",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.96013147
+                            },
+                            {
+                                "word": "on",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.99590695
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9992422
+                            },
+                            {
+                                "word": "stomach",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.98917806
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

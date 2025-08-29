@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e1fcc8f3-1868-457c-87c1-d1186d823de1",
+        "sha256": "7b69d12c4e80125fed08aa95d96d931bd589fe79933b17c70eda448b12b728b7",
+        "created": "2025-08-10T17:00:06.218Z",
+        "duration": 1.577375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "the whole sensitive thing",
+                        "confidence": 0.98878175,
+                        "words": [
+                            {
+                                "word": "the",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.34142944
+                            },
+                            {
+                                "word": "whole",
+                                "start": 0.32,
+                                "end": 0.71999997,
+                                "confidence": 0.98878175
+                            },
+                            {
+                                "word": "sensitive",
+                                "start": 0.71999997,
+                                "end": 1.1999999,
+                                "confidence": 0.99696356
+                            },
+                            {
+                                "word": "thing",
+                                "start": 1.1999999,
+                                "end": 1.577375,
+                                "confidence": 0.9573562
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

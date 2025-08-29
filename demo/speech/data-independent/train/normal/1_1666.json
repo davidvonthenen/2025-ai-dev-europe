@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "0512f913-70af-493f-885b-fb9a3ec262d8",
+        "sha256": "fc7c52e216342da2b3c7e570a1fa9d6433b12f18da287c799839cd3ffe34418d",
+        "created": "2025-08-10T17:20:15.156Z",
+        "duration": 2.985375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "would it work if i just punched you in the face",
+                        "confidence": 0.9997166,
+                        "words": [
+                            {
+                                "word": "would",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.97383004
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9995635
+                            },
+                            {
+                                "word": "work",
+                                "start": 0.64,
+                                "end": 0.79999995,
+                                "confidence": 0.99985516
+                            },
+                            {
+                                "word": "if",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.99971944
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.04,
+                                "end": 1.12,
+                                "confidence": 0.99963033
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9991634
+                            },
+                            {
+                                "word": "punched",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9999075
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9998555
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.99981636
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9997166
+                            },
+                            {
+                                "word": "face",
+                                "start": 2.0,
+                                "end": 2.5,
+                                "confidence": 0.99942434
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

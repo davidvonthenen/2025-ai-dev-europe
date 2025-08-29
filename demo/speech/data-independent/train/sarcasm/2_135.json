@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "98dfd0ee-6d5b-425b-b183-151e45ba23fc",
+        "sha256": "37a076df0c61534d578bd8e6cf4bbae481448fd8448ebb4794f45db48d4a825c",
+        "created": "2025-08-10T16:43:31.586Z",
+        "duration": 5.199875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh no go ahead she's upset because jimmy swaggart can't cover his motel bill",
+                        "confidence": 0.9965165,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.5804194
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.75841564
+                            },
+                            {
+                                "word": "go",
+                                "start": 0.48,
+                                "end": 0.68,
+                                "confidence": 0.17105098
+                            },
+                            {
+                                "word": "ahead",
+                                "start": 0.68,
+                                "end": 0.88,
+                                "confidence": 0.9649737
+                            },
+                            {
+                                "word": "she's",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9965165
+                            },
+                            {
+                                "word": "upset",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.99982435
+                            },
+                            {
+                                "word": "because",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.99043965
+                            },
+                            {
+                                "word": "jimmy",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.99730104
+                            },
+                            {
+                                "word": "swaggart",
+                                "start": 2.1599998,
+                                "end": 2.6399999,
+                                "confidence": 0.97638243
+                            },
+                            {
+                                "word": "can't",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.99815583
+                            },
+                            {
+                                "word": "cover",
+                                "start": 2.96,
+                                "end": 3.28,
+                                "confidence": 0.9998497
+                            },
+                            {
+                                "word": "his",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.9992042
+                            },
+                            {
+                                "word": "motel",
+                                "start": 3.52,
+                                "end": 3.9199998,
+                                "confidence": 0.9975358
+                            },
+                            {
+                                "word": "bill",
+                                "start": 3.9199998,
+                                "end": 4.42,
+                                "confidence": 0.99493915
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

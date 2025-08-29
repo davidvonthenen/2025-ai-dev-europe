@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "de5c18a0-2a3f-41e6-b570-d89dbb5f4502",
+        "sha256": "c6b976b2e61d1a8d3a3e60364178a4844057b8baf07f49b2487fd36526ab7509",
+        "created": "2025-08-10T17:14:12.268Z",
+        "duration": 4.9906874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "broadband leonard may i present live from new delhi doctor and missus vm koothripa",
+                        "confidence": 0.9685205,
+                        "words": [
+                            {
+                                "word": "broadband",
+                                "start": 0.08,
+                                "end": 0.58,
+                                "confidence": 0.93758154
+                            },
+                            {
+                                "word": "leonard",
+                                "start": 1.1999999,
+                                "end": 1.5999999,
+                                "confidence": 0.91992885
+                            },
+                            {
+                                "word": "may",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.99069667
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.9991097
+                            },
+                            {
+                                "word": "present",
+                                "start": 1.92,
+                                "end": 2.3999999,
+                                "confidence": 0.8501355
+                            },
+                            {
+                                "word": "live",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.9685205
+                            },
+                            {
+                                "word": "from",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.99925166
+                            },
+                            {
+                                "word": "new",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.9925208
+                            },
+                            {
+                                "word": "delhi",
+                                "start": 2.96,
+                                "end": 3.4399998,
+                                "confidence": 0.9900133
+                            },
+                            {
+                                "word": "doctor",
+                                "start": 3.4399998,
+                                "end": 3.6799998,
+                                "confidence": 0.89281183
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.9963684
+                            },
+                            {
+                                "word": "missus",
+                                "start": 3.84,
+                                "end": 4.16,
+                                "confidence": 0.962299
+                            },
+                            {
+                                "word": "vm",
+                                "start": 4.16,
+                                "end": 4.48,
+                                "confidence": 0.7518025
+                            },
+                            {
+                                "word": "koothripa",
+                                "start": 4.48,
+                                "end": 4.98,
+                                "confidence": 0.7151015
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

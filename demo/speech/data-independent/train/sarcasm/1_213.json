@@ -1,0 +1,460 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f7e0fcb5-317f-423b-ba52-523071d9f10f",
+        "sha256": "aeac5d3c1a98e9b7cb05a6ecd91c8de62f297a3173d88ebe6e1fb91a65e80954",
+        "created": "2025-08-10T17:06:43.125Z",
+        "duration": 19.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "his hand and glove how's this pleased to meet you doctor gabelhauser how fortunate for you that the university has chosen to hire you despite the fact that you've done no original research in twenty five years and instead have written a series of popular books that reduce the great concepts of science to a series of anecdotes each one dumbed down to accommodate the duration of an average bowel movement",
+                        "confidence": 0.9977502,
+                        "words": [
+                            {
+                                "word": "his",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.38169026
+                            },
+                            {
+                                "word": "hand",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.89575523
+                            },
+                            {
+                                "word": "and",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.64595854
+                            },
+                            {
+                                "word": "glove",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.82082933
+                            },
+                            {
+                                "word": "how's",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.96538776
+                            },
+                            {
+                                "word": "this",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.9812696
+                            },
+                            {
+                                "word": "pleased",
+                                "start": 2.0,
+                                "end": 2.3999999,
+                                "confidence": 0.98383844
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.99971634
+                            },
+                            {
+                                "word": "meet",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.999456
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.8203747
+                            },
+                            {
+                                "word": "doctor",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.920083
+                            },
+                            {
+                                "word": "gabelhauser",
+                                "start": 3.1999998,
+                                "end": 3.6999998,
+                                "confidence": 0.7766905
+                            },
+                            {
+                                "word": "how",
+                                "start": 4.08,
+                                "end": 4.3199997,
+                                "confidence": 0.9967372
+                            },
+                            {
+                                "word": "fortunate",
+                                "start": 4.3199997,
+                                "end": 4.7999997,
+                                "confidence": 0.9998229
+                            },
+                            {
+                                "word": "for",
+                                "start": 4.7999997,
+                                "end": 4.88,
+                                "confidence": 0.99776506
+                            },
+                            {
+                                "word": "you",
+                                "start": 4.88,
+                                "end": 5.04,
+                                "confidence": 0.9996762
+                            },
+                            {
+                                "word": "that",
+                                "start": 5.04,
+                                "end": 5.2,
+                                "confidence": 0.98652726
+                            },
+                            {
+                                "word": "the",
+                                "start": 5.2,
+                                "end": 5.44,
+                                "confidence": 0.99905616
+                            },
+                            {
+                                "word": "university",
+                                "start": 5.44,
+                                "end": 5.92,
+                                "confidence": 0.87262875
+                            },
+                            {
+                                "word": "has",
+                                "start": 5.92,
+                                "end": 6.0,
+                                "confidence": 0.90768754
+                            },
+                            {
+                                "word": "chosen",
+                                "start": 6.0,
+                                "end": 6.3999996,
+                                "confidence": 0.99932027
+                            },
+                            {
+                                "word": "to",
+                                "start": 6.3999996,
+                                "end": 6.48,
+                                "confidence": 0.9991586
+                            },
+                            {
+                                "word": "hire",
+                                "start": 6.48,
+                                "end": 6.7999997,
+                                "confidence": 0.9989754
+                            },
+                            {
+                                "word": "you",
+                                "start": 6.7999997,
+                                "end": 7.04,
+                                "confidence": 0.99965096
+                            },
+                            {
+                                "word": "despite",
+                                "start": 7.04,
+                                "end": 7.3599997,
+                                "confidence": 0.7931773
+                            },
+                            {
+                                "word": "the",
+                                "start": 7.3599997,
+                                "end": 7.52,
+                                "confidence": 0.9991411
+                            },
+                            {
+                                "word": "fact",
+                                "start": 7.52,
+                                "end": 7.68,
+                                "confidence": 0.9998976
+                            },
+                            {
+                                "word": "that",
+                                "start": 7.68,
+                                "end": 7.8399997,
+                                "confidence": 0.9977502
+                            },
+                            {
+                                "word": "you've",
+                                "start": 7.8399997,
+                                "end": 8.0,
+                                "confidence": 0.99729764
+                            },
+                            {
+                                "word": "done",
+                                "start": 8.0,
+                                "end": 8.24,
+                                "confidence": 0.999642
+                            },
+                            {
+                                "word": "no",
+                                "start": 8.24,
+                                "end": 8.48,
+                                "confidence": 0.99926394
+                            },
+                            {
+                                "word": "original",
+                                "start": 8.48,
+                                "end": 8.88,
+                                "confidence": 0.999529
+                            },
+                            {
+                                "word": "research",
+                                "start": 8.88,
+                                "end": 9.28,
+                                "confidence": 0.9993148
+                            },
+                            {
+                                "word": "in",
+                                "start": 9.28,
+                                "end": 9.44,
+                                "confidence": 0.999156
+                            },
+                            {
+                                "word": "twenty",
+                                "start": 9.44,
+                                "end": 9.679999,
+                                "confidence": 0.9997155
+                            },
+                            {
+                                "word": "five",
+                                "start": 9.679999,
+                                "end": 9.92,
+                                "confidence": 0.9993131
+                            },
+                            {
+                                "word": "years",
+                                "start": 9.92,
+                                "end": 10.32,
+                                "confidence": 0.79030395
+                            },
+                            {
+                                "word": "and",
+                                "start": 10.32,
+                                "end": 10.48,
+                                "confidence": 0.9988181
+                            },
+                            {
+                                "word": "instead",
+                                "start": 10.48,
+                                "end": 10.8,
+                                "confidence": 0.99662507
+                            },
+                            {
+                                "word": "have",
+                                "start": 10.8,
+                                "end": 10.96,
+                                "confidence": 0.7135732
+                            },
+                            {
+                                "word": "written",
+                                "start": 10.96,
+                                "end": 11.2,
+                                "confidence": 0.99765044
+                            },
+                            {
+                                "word": "a",
+                                "start": 11.2,
+                                "end": 11.28,
+                                "confidence": 0.98541427
+                            },
+                            {
+                                "word": "series",
+                                "start": 11.28,
+                                "end": 11.599999,
+                                "confidence": 0.9987074
+                            },
+                            {
+                                "word": "of",
+                                "start": 11.599999,
+                                "end": 11.759999,
+                                "confidence": 0.99906105
+                            },
+                            {
+                                "word": "popular",
+                                "start": 11.759999,
+                                "end": 12.16,
+                                "confidence": 0.99944466
+                            },
+                            {
+                                "word": "books",
+                                "start": 12.16,
+                                "end": 12.4,
+                                "confidence": 0.9997335
+                            },
+                            {
+                                "word": "that",
+                                "start": 12.4,
+                                "end": 12.559999,
+                                "confidence": 0.99790525
+                            },
+                            {
+                                "word": "reduce",
+                                "start": 12.559999,
+                                "end": 12.88,
+                                "confidence": 0.8275215
+                            },
+                            {
+                                "word": "the",
+                                "start": 12.88,
+                                "end": 13.04,
+                                "confidence": 0.9987765
+                            },
+                            {
+                                "word": "great",
+                                "start": 13.04,
+                                "end": 13.28,
+                                "confidence": 0.99476045
+                            },
+                            {
+                                "word": "concepts",
+                                "start": 13.28,
+                                "end": 13.679999,
+                                "confidence": 0.8239035
+                            },
+                            {
+                                "word": "of",
+                                "start": 13.679999,
+                                "end": 13.759999,
+                                "confidence": 0.97785723
+                            },
+                            {
+                                "word": "science",
+                                "start": 13.759999,
+                                "end": 14.08,
+                                "confidence": 0.9975799
+                            },
+                            {
+                                "word": "to",
+                                "start": 14.08,
+                                "end": 14.24,
+                                "confidence": 0.987283
+                            },
+                            {
+                                "word": "a",
+                                "start": 14.24,
+                                "end": 14.32,
+                                "confidence": 0.99751484
+                            },
+                            {
+                                "word": "series",
+                                "start": 14.32,
+                                "end": 14.639999,
+                                "confidence": 0.99903846
+                            },
+                            {
+                                "word": "of",
+                                "start": 14.639999,
+                                "end": 14.88,
+                                "confidence": 0.9992705
+                            },
+                            {
+                                "word": "anecdotes",
+                                "start": 14.88,
+                                "end": 15.38,
+                                "confidence": 0.8320662
+                            },
+                            {
+                                "word": "each",
+                                "start": 15.583,
+                                "end": 15.823,
+                                "confidence": 0.9983808
+                            },
+                            {
+                                "word": "one",
+                                "start": 15.823,
+                                "end": 16.143,
+                                "confidence": 0.9983046
+                            },
+                            {
+                                "word": "dumbed",
+                                "start": 16.143,
+                                "end": 16.463,
+                                "confidence": 0.9807522
+                            },
+                            {
+                                "word": "down",
+                                "start": 16.463,
+                                "end": 16.783,
+                                "confidence": 0.999308
+                            },
+                            {
+                                "word": "to",
+                                "start": 16.783,
+                                "end": 17.023,
+                                "confidence": 0.90163624
+                            },
+                            {
+                                "word": "accommodate",
+                                "start": 17.023,
+                                "end": 17.423,
+                                "confidence": 0.9956714
+                            },
+                            {
+                                "word": "the",
+                                "start": 17.423,
+                                "end": 17.503,
+                                "confidence": 0.9974009
+                            },
+                            {
+                                "word": "duration",
+                                "start": 17.503,
+                                "end": 17.903,
+                                "confidence": 0.9994961
+                            },
+                            {
+                                "word": "of",
+                                "start": 17.903,
+                                "end": 17.983,
+                                "confidence": 0.9991666
+                            },
+                            {
+                                "word": "an",
+                                "start": 17.983,
+                                "end": 18.143,
+                                "confidence": 0.99768126
+                            },
+                            {
+                                "word": "average",
+                                "start": 18.143,
+                                "end": 18.543,
+                                "confidence": 0.99972135
+                            },
+                            {
+                                "word": "bowel",
+                                "start": 18.543,
+                                "end": 18.783,
+                                "confidence": 0.9993394
+                            },
+                            {
+                                "word": "movement",
+                                "start": 18.783,
+                                "end": 19.283,
+                                "confidence": 0.9964181
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

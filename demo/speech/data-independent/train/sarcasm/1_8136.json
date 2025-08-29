@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a19ac94a-6fbe-43d5-a273-ed143ddae577",
+        "sha256": "7b325a2b2a21d7260fdf3390d7a4706cc883429db633a71d4f744359ccfb7fb9",
+        "created": "2025-08-10T17:11:08.548Z",
+        "duration": 3.476,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "forward to it in fact there's no place i would rather be than here",
+                        "confidence": 0.99801576,
+                        "words": [
+                            {
+                                "word": "forward",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.35285535
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.24,
+                                "end": 0.59999996,
+                                "confidence": 0.99801576
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.59999996,
+                                "end": 0.96,
+                                "confidence": 0.9963894
+                            },
+                            {
+                                "word": "in",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9965358
+                            },
+                            {
+                                "word": "fact",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99643254
+                            },
+                            {
+                                "word": "there's",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.99701023
+                            },
+                            {
+                                "word": "no",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99979943
+                            },
+                            {
+                                "word": "place",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99975866
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.9987343
+                            },
+                            {
+                                "word": "would",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.99972016
+                            },
+                            {
+                                "word": "rather",
+                                "start": 2.48,
+                                "end": 2.8,
+                                "confidence": 0.9996094
+                            },
+                            {
+                                "word": "be",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.99859804
+                            },
+                            {
+                                "word": "than",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9968387
+                            },
+                            {
+                                "word": "here",
+                                "start": 3.1999998,
+                                "end": 3.476,
+                                "confidence": 0.9960401
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

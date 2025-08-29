@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "74c97959-1b84-4a12-a373-87150e545b0e",
+        "sha256": "08ab095bf04350a1b7869b9da4c06c845f61d72c3002412091d07235cfe7c997",
+        "created": "2025-08-10T16:57:11.731Z",
+        "duration": 2.9,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "take a deep breath",
+                        "confidence": 0.7906713,
+                        "words": [
+                            {
+                                "word": "take",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.47504812
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.43878788
+                            },
+                            {
+                                "word": "deep",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.7906713
+                            },
+                            {
+                                "word": "breath",
+                                "start": 0.64,
+                                "end": 1.14,
+                                "confidence": 0.94092536
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

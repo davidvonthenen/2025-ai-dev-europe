@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f9a9938b-b50f-49b5-8423-5e936d448b7f",
+        "sha256": "6e19e86fd78698936f6ea9c9c6e59bc6d9ff6a1932c3544165f6fdd496ba8cff",
+        "created": "2025-08-10T16:52:41.262Z",
+        "duration": 2.9243126,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you sure he's gonna be able to crack that code",
+                        "confidence": 0.99691933,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.5094789
+                            },
+                            {
+                                "word": "sure",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.99536383
+                            },
+                            {
+                                "word": "he's",
+                                "start": 1.36,
+                                "end": 1.4399999,
+                                "confidence": 0.99691933
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 1.4399999,
+                                "end": 1.56,
+                                "confidence": 0.97655165
+                            },
+                            {
+                                "word": "be",
+                                "start": 1.56,
+                                "end": 1.68,
+                                "confidence": 0.9978301
+                            },
+                            {
+                                "word": "able",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.9997086
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.92,
+                                "end": 2.0,
+                                "confidence": 0.9958372
+                            },
+                            {
+                                "word": "crack",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.99926025
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.9988655
+                            },
+                            {
+                                "word": "code",
+                                "start": 2.48,
+                                "end": 2.9243126,
+                                "confidence": 0.9955228
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

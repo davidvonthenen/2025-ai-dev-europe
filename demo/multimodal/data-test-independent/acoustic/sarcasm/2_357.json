@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ee578057-4413-4e38-af0d-c8a22e9bfe4c",
+        "sha256": "9d0e4d689c10d8650ec8963e41c64df83926d8e5f92d5f83f51d805fe3437fc3",
+        "created": "2025-08-10T16:52:14.764Z",
+        "duration": 6.868,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "stating the obvious but thank you and it's not weird is it no",
+                        "confidence": 0.9961079,
+                        "words": [
+                            {
+                                "word": "stating",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.97567415
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9996136
+                            },
+                            {
+                                "word": "obvious",
+                                "start": 0.79999995,
+                                "end": 1.12,
+                                "confidence": 0.8996968
+                            },
+                            {
+                                "word": "but",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9994468
+                            },
+                            {
+                                "word": "thank",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99578
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.9955667
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.72812027
+                            },
+                            {
+                                "word": "it's",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.9961079
+                            },
+                            {
+                                "word": "not",
+                                "start": 3.4399998,
+                                "end": 3.6799998,
+                                "confidence": 0.9995154
+                            },
+                            {
+                                "word": "weird",
+                                "start": 3.6799998,
+                                "end": 4.0,
+                                "confidence": 0.93237275
+                            },
+                            {
+                                "word": "is",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.9990971
+                            },
+                            {
+                                "word": "it",
+                                "start": 4.16,
+                                "end": 4.66,
+                                "confidence": 0.999393
+                            },
+                            {
+                                "word": "no",
+                                "start": 4.88,
+                                "end": 5.38,
+                                "confidence": 0.9992629
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "889e7a7d-f56b-42d1-8ff2-26280abbfa50",
+        "sha256": "46b824e6b7d51f0e3b26124c35428d27c588c48feaf9be4d057f7d4e0fb0eccd",
+        "created": "2025-08-10T16:56:59.031Z",
+        "duration": 1.641375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "that is the coast guard",
+                        "confidence": 0.94458526,
+                        "words": [
+                            {
+                                "word": "that",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.8295644
+                            },
+                            {
+                                "word": "is",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99953365
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.998698
+                            },
+                            {
+                                "word": "coast",
+                                "start": 0.71999997,
+                                "end": 1.12,
+                                "confidence": 0.85436845
+                            },
+                            {
+                                "word": "guard",
+                                "start": 1.12,
+                                "end": 1.62,
+                                "confidence": 0.94458526
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

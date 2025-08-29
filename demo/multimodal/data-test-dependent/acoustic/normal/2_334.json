@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "cd9d476a-c036-4dc8-83ad-166f9fdccd5e",
+        "sha256": "57c180ea65d09649c2eb646c05d07b5d4d45fe02d95b3c0dbd564d385b19dd7b",
+        "created": "2025-08-10T16:58:32.186Z",
+        "duration": 2.1106875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "when they're hungry enough they'll come in",
+                        "confidence": 0.9981229,
+                        "words": [
+                            {
+                                "word": "when",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.86798275
+                            },
+                            {
+                                "word": "they're",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9981229
+                            },
+                            {
+                                "word": "hungry",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9996314
+                            },
+                            {
+                                "word": "enough",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.95595
+                            },
+                            {
+                                "word": "they'll",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9994479
+                            },
+                            {
+                                "word": "come",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9998807
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.9945015
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

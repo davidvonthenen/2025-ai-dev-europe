@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e6661a4f-bd0a-46dd-9093-6d17abbcb1b7",
+        "sha256": "7a35b5e809a7a80f8839f3a41afd65d35d7ee99ce240ef749c319aae858c9e10",
+        "created": "2025-08-10T16:57:53.087Z",
+        "duration": 1.6626875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you know what i mean like doobies",
+                        "confidence": 0.98170507,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.5099179
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.99795485
+                            },
+                            {
+                                "word": "what",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9821008
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9861966
+                            },
+                            {
+                                "word": "mean",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.98170507
+                            },
+                            {
+                                "word": "like",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.8111789
+                            },
+                            {
+                                "word": "doobies",
+                                "start": 1.04,
+                                "end": 1.54,
+                                "confidence": 0.86241287
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

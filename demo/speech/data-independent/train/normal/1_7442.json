@@ -1,0 +1,226 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "036bfb2f-ee5b-4c2e-9de0-b84470f4cbee",
+        "sha256": "ac78973c8a619b17583cecca40dd27136de00129c492327f13fd702fa0ef3467",
+        "created": "2025-08-10T17:16:31.828Z",
+        "duration": 10.006375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "the original title was a rederivation of maxwell's equations regarding electromagnetism i dumbed it down because some of the more religious people in town were starting to say i was a witch",
+                        "confidence": 0.9988368,
+                        "words": [
+                            {
+                                "word": "the",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.8365621
+                            },
+                            {
+                                "word": "original",
+                                "start": 0.24,
+                                "end": 0.71999997,
+                                "confidence": 0.9988933
+                            },
+                            {
+                                "word": "title",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9989484
+                            },
+                            {
+                                "word": "was",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9996406
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9988368
+                            },
+                            {
+                                "word": "rederivation",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.8088673
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.9995369
+                            },
+                            {
+                                "word": "maxwell's",
+                                "start": 2.48,
+                                "end": 2.98,
+                                "confidence": 0.998829
+                            },
+                            {
+                                "word": "equations",
+                                "start": 3.04,
+                                "end": 3.54,
+                                "confidence": 0.9839714
+                            },
+                            {
+                                "word": "regarding",
+                                "start": 3.6799998,
+                                "end": 4.18,
+                                "confidence": 0.9965405
+                            },
+                            {
+                                "word": "electromagnetism",
+                                "start": 4.24,
+                                "end": 4.74,
+                                "confidence": 0.99679977
+                            },
+                            {
+                                "word": "i",
+                                "start": 5.3599997,
+                                "end": 5.6,
+                                "confidence": 0.9982153
+                            },
+                            {
+                                "word": "dumbed",
+                                "start": 5.6,
+                                "end": 6.0,
+                                "confidence": 0.86203957
+                            },
+                            {
+                                "word": "it",
+                                "start": 6.0,
+                                "end": 6.16,
+                                "confidence": 0.9987373
+                            },
+                            {
+                                "word": "down",
+                                "start": 6.16,
+                                "end": 6.48,
+                                "confidence": 0.9998598
+                            },
+                            {
+                                "word": "because",
+                                "start": 6.48,
+                                "end": 6.8799996,
+                                "confidence": 0.97225666
+                            },
+                            {
+                                "word": "some",
+                                "start": 6.8799996,
+                                "end": 7.04,
+                                "confidence": 0.9992854
+                            },
+                            {
+                                "word": "of",
+                                "start": 7.04,
+                                "end": 7.12,
+                                "confidence": 0.9998487
+                            },
+                            {
+                                "word": "the",
+                                "start": 7.12,
+                                "end": 7.2,
+                                "confidence": 0.9998259
+                            },
+                            {
+                                "word": "more",
+                                "start": 7.2,
+                                "end": 7.44,
+                                "confidence": 0.9998777
+                            },
+                            {
+                                "word": "religious",
+                                "start": 7.44,
+                                "end": 7.7599998,
+                                "confidence": 0.9999018
+                            },
+                            {
+                                "word": "people",
+                                "start": 7.7599998,
+                                "end": 8.0,
+                                "confidence": 0.99991536
+                            },
+                            {
+                                "word": "in",
+                                "start": 8.0,
+                                "end": 8.16,
+                                "confidence": 0.99957126
+                            },
+                            {
+                                "word": "town",
+                                "start": 8.16,
+                                "end": 8.4,
+                                "confidence": 0.99835086
+                            },
+                            {
+                                "word": "were",
+                                "start": 8.4,
+                                "end": 8.639999,
+                                "confidence": 0.98538256
+                            },
+                            {
+                                "word": "starting",
+                                "start": 8.639999,
+                                "end": 8.88,
+                                "confidence": 0.9980515
+                            },
+                            {
+                                "word": "to",
+                                "start": 8.88,
+                                "end": 9.04,
+                                "confidence": 0.9990048
+                            },
+                            {
+                                "word": "say",
+                                "start": 9.04,
+                                "end": 9.2,
+                                "confidence": 0.99969435
+                            },
+                            {
+                                "word": "i",
+                                "start": 9.2,
+                                "end": 9.28,
+                                "confidence": 0.9668314
+                            },
+                            {
+                                "word": "was",
+                                "start": 9.28,
+                                "end": 9.5199995,
+                                "confidence": 0.99973315
+                            },
+                            {
+                                "word": "a",
+                                "start": 9.5199995,
+                                "end": 9.599999,
+                                "confidence": 0.99838877
+                            },
+                            {
+                                "word": "witch",
+                                "start": 9.599999,
+                                "end": 10.006375,
+                                "confidence": 0.9978626
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

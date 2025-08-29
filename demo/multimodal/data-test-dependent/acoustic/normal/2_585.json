@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "fcc237da-a6e4-4706-8df4-ba9b4741451a",
+        "sha256": "13624c97b17a15edd84655fa70803af52cfa7d244a687a0bf91271b4e1c638c1",
+        "created": "2025-08-10T17:00:07.950Z",
+        "duration": 2.537375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and i we're we're interfacing",
+                        "confidence": 0.99718165,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.0,
+                                "end": 0.08,
+                                "confidence": 0.9994647
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.9705779
+                            },
+                            {
+                                "word": "we're",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9968221
+                            },
+                            {
+                                "word": "we're",
+                                "start": 0.39999998,
+                                "end": 0.88,
+                                "confidence": 0.99718165
+                            },
+                            {
+                                "word": "interfacing",
+                                "start": 0.88,
+                                "end": 1.38,
+                                "confidence": 0.9972706
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "3d1e551c-baa3-47b5-a141-fa0eccb0a012",
+        "sha256": "a8523444645a46b5aecbda95afa626db58cfd664c48254435136d8e82140cba4",
+        "created": "2025-08-10T17:20:53.070Z",
+        "duration": 2.089375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "going to bother him i'm going to talk to him",
+                        "confidence": 0.99850875,
+                        "words": [
+                            {
+                                "word": "going",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.5207986
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9956279
+                            },
+                            {
+                                "word": "bother",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99943596
+                            },
+                            {
+                                "word": "him",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.85346293
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9992589
+                            },
+                            {
+                                "word": "going",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.99850875
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.36,
+                                "end": 1.4399999,
+                                "confidence": 0.9981482
+                            },
+                            {
+                                "word": "talk",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.9991959
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.68,
+                                "end": 1.76,
+                                "confidence": 0.9976497
+                            },
+                            {
+                                "word": "him",
+                                "start": 1.76,
+                                "end": 2.089375,
+                                "confidence": 0.9989334
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

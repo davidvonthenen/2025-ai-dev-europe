@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f165c7e8-e7e5-448a-8ebb-6df5c046d2d0",
+        "sha256": "44d834262e914f4f85d6ebfd7c85df18ef62625333a268422e4bf30d38acd575",
+        "created": "2025-08-10T16:58:43.928Z",
+        "duration": 5.204,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what do you wanna show us because all i can see is this bitchin' van",
+                        "confidence": 0.9948626,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.08,
+                                "end": 0.12,
+                                "confidence": 0.71593213
+                            },
+                            {
+                                "word": "do",
+                                "start": 0.12,
+                                "end": 0.16,
+                                "confidence": 0.9642156
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9975243
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.83756894
+                            },
+                            {
+                                "word": "show",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9952864
+                            },
+                            {
+                                "word": "us",
+                                "start": 0.79999995,
+                                "end": 1.12,
+                                "confidence": 0.97637
+                            },
+                            {
+                                "word": "because",
+                                "start": 1.12,
+                                "end": 1.62,
+                                "confidence": 0.99679655
+                            },
+                            {
+                                "word": "all",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.9948626
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9983941
+                            },
+                            {
+                                "word": "can",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.99605995
+                            },
+                            {
+                                "word": "see",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.99241567
+                            },
+                            {
+                                "word": "is",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9977501
+                            },
+                            {
+                                "word": "this",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.9979603
+                            },
+                            {
+                                "word": "bitchin'",
+                                "start": 3.6,
+                                "end": 4.1,
+                                "confidence": 0.91693753
+                            },
+                            {
+                                "word": "van",
+                                "start": 4.24,
+                                "end": 4.74,
+                                "confidence": 0.9706228
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f623794d-928c-4dc5-8d6b-e54f3a7097cf",
+        "sha256": "894746132223d9098113d2cda2cc06a60701d319cbdfb2759623249218699e4f",
+        "created": "2025-08-10T16:43:44.536Z",
+        "duration": 3.1565,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no it's the rose in the kitchen thing",
+                        "confidence": 0.99846303,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.32,
+                                "end": 0.64,
+                                "confidence": 0.98819804
+                            },
+                            {
+                                "word": "it's",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.99865997
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99846303
+                            },
+                            {
+                                "word": "rose",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.6954123
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99757224
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.998287
+                            },
+                            {
+                                "word": "kitchen",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.9996039
+                            },
+                            {
+                                "word": "thing",
+                                "start": 2.0,
+                                "end": 2.5,
+                                "confidence": 0.9988514
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

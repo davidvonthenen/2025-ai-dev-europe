@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "0490e81d-6334-4c86-b25f-c17399aa7866",
+        "sha256": "1e2fe13f5a1b86c5e3dbf992809250eeae0bb0326fae9b39921cd59a2ecceec7",
+        "created": "2025-08-10T16:56:51.987Z",
+        "duration": 2.196,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh no no no i i just meant hypothetic",
+                        "confidence": 0.99140275,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.9033379
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.99140275
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9989651
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9954188
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.8956206
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9609928
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99450433
+                            },
+                            {
+                                "word": "meant",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.99443454
+                            },
+                            {
+                                "word": "hypothetic",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.82931036
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

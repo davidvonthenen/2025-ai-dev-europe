@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "79d26453-b9b7-464b-909b-b77ba370c064",
+        "sha256": "a9d38f7c5f704bd707a768109b7ea764495074b2a92d4323a12b41f8d76ed20d",
+        "created": "2025-08-10T16:57:01.964Z",
+        "duration": 4.201375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "a minute to wake up for this",
+                        "confidence": 0.99779356,
+                        "words": [
+                            {
+                                "word": "a",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.6555944
+                            },
+                            {
+                                "word": "minute",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.99779356
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99839467
+                            },
+                            {
+                                "word": "wake",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99951553
+                            },
+                            {
+                                "word": "up",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99820757
+                            },
+                            {
+                                "word": "for",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9925222
+                            },
+                            {
+                                "word": "this",
+                                "start": 1.12,
+                                "end": 1.62,
+                                "confidence": 0.99487066
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

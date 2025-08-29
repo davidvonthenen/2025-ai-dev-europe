@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7fbc47e2-d293-4e3d-afa6-c822638ae8fc",
+        "sha256": "43ce67b8179c73dd4a852a5152fb4a679dc8be2a486694c2b20d678f02c275b8",
+        "created": "2025-08-10T16:47:30.296Z",
+        "duration": 2.5063126,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh no thanks i just had an m and m",
+                        "confidence": 0.9965479,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.86591715
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.73644596
+                            },
+                            {
+                                "word": "thanks",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9965479
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.9994661
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.99936634
+                            },
+                            {
+                                "word": "had",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.99777323
+                            },
+                            {
+                                "word": "an",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9979164
+                            },
+                            {
+                                "word": "m",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.98045176
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.9985582
+                            },
+                            {
+                                "word": "m",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.996206
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

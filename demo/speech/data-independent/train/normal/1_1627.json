@@ -1,0 +1,184 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "14257b86-3309-403d-81cd-1939c5401e8b",
+        "sha256": "1d4d460bb99a5aba3ed95e5f1edf126bc7109ccf4d5710578a0600b5f727e608",
+        "created": "2025-08-10T17:15:17.861Z",
+        "duration": 5.716,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what do you think i did i discreetly slipped off the other earring put it in my pocket and then got the hell out of",
+                        "confidence": 0.99863404,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.98903346
+                            },
+                            {
+                                "word": "do",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9984847
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99880743
+                            },
+                            {
+                                "word": "think",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9994319
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9982691
+                            },
+                            {
+                                "word": "did",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.9990203
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.99718153
+                            },
+                            {
+                                "word": "discreetly",
+                                "start": 1.76,
+                                "end": 2.26,
+                                "confidence": 0.90393376
+                            },
+                            {
+                                "word": "slipped",
+                                "start": 2.56,
+                                "end": 2.8799999,
+                                "confidence": 0.9920889
+                            },
+                            {
+                                "word": "off",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.99863404
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.99968994
+                            },
+                            {
+                                "word": "other",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.99982387
+                            },
+                            {
+                                "word": "earring",
+                                "start": 3.36,
+                                "end": 3.6799998,
+                                "confidence": 0.99330217
+                            },
+                            {
+                                "word": "put",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.9992391
+                            },
+                            {
+                                "word": "it",
+                                "start": 3.84,
+                                "end": 3.9199998,
+                                "confidence": 0.9980411
+                            },
+                            {
+                                "word": "in",
+                                "start": 3.9199998,
+                                "end": 4.08,
+                                "confidence": 0.9993475
+                            },
+                            {
+                                "word": "my",
+                                "start": 4.08,
+                                "end": 4.24,
+                                "confidence": 0.99974674
+                            },
+                            {
+                                "word": "pocket",
+                                "start": 4.24,
+                                "end": 4.48,
+                                "confidence": 0.96602726
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.48,
+                                "end": 4.64,
+                                "confidence": 0.9991271
+                            },
+                            {
+                                "word": "then",
+                                "start": 4.64,
+                                "end": 4.7999997,
+                                "confidence": 0.99933344
+                            },
+                            {
+                                "word": "got",
+                                "start": 4.7999997,
+                                "end": 4.96,
+                                "confidence": 0.996042
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.96,
+                                "end": 5.12,
+                                "confidence": 0.99876714
+                            },
+                            {
+                                "word": "hell",
+                                "start": 5.12,
+                                "end": 5.2799997,
+                                "confidence": 0.99948055
+                            },
+                            {
+                                "word": "out",
+                                "start": 5.2799997,
+                                "end": 5.44,
+                                "confidence": 0.9968472
+                            },
+                            {
+                                "word": "of",
+                                "start": 5.44,
+                                "end": 5.716,
+                                "confidence": 0.9943889
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

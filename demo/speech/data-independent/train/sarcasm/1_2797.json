@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d2883302-acd5-4ed0-a387-d196e7e1f93c",
+        "sha256": "eca31ca0d5e20a0adb07c6844fa30f85f7979079fdcbc7a8f872632b1db85365",
+        "created": "2025-08-10T17:10:32.859Z",
+        "duration": 3.22,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "it's an ical download she can put it right in her phone",
+                        "confidence": 0.99666095,
+                        "words": [
+                            {
+                                "word": "it's",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.7872361
+                            },
+                            {
+                                "word": "an",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.997216
+                            },
+                            {
+                                "word": "ical",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.9302563
+                            },
+                            {
+                                "word": "download",
+                                "start": 0.96,
+                                "end": 1.4399999,
+                                "confidence": 0.9169708
+                            },
+                            {
+                                "word": "she",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.98397577
+                            },
+                            {
+                                "word": "can",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.51765096
+                            },
+                            {
+                                "word": "put",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.9996475
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.9991922
+                            },
+                            {
+                                "word": "right",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9990134
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9894042
+                            },
+                            {
+                                "word": "her",
+                                "start": 2.32,
+                                "end": 2.3999999,
+                                "confidence": 0.9979644
+                            },
+                            {
+                                "word": "phone",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.99666095
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

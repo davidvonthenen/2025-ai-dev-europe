@@ -1,0 +1,178 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "74b817ce-5703-4099-8d95-593bd6bd8632",
+        "sha256": "24c4678b99bda7e8baa6e65c1715efcc848026659d5bb408e49c40ffb8700b96",
+        "created": "2025-08-10T17:18:15.651Z",
+        "duration": 6.313375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "because you don't have a girlfriend well good lord that becomes the reason not to play dungeons and dragons this game's in serious trouble",
+                        "confidence": 0.99491996,
+                        "words": [
+                            {
+                                "word": "because",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.45119536
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99810946
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99989605
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9998305
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.99900836
+                            },
+                            {
+                                "word": "girlfriend",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.9901077
+                            },
+                            {
+                                "word": "well",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.9003729
+                            },
+                            {
+                                "word": "good",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9920333
+                            },
+                            {
+                                "word": "lord",
+                                "start": 2.1599998,
+                                "end": 2.56,
+                                "confidence": 0.63388115
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.99491996
+                            },
+                            {
+                                "word": "becomes",
+                                "start": 2.72,
+                                "end": 2.88,
+                                "confidence": 0.9977381
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.88,
+                                "end": 3.04,
+                                "confidence": 0.5992186
+                            },
+                            {
+                                "word": "reason",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.99974245
+                            },
+                            {
+                                "word": "not",
+                                "start": 3.28,
+                                "end": 3.4,
+                                "confidence": 0.9893048
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.4,
+                                "end": 3.52,
+                                "confidence": 0.9879638
+                            },
+                            {
+                                "word": "play",
+                                "start": 3.52,
+                                "end": 3.84,
+                                "confidence": 0.9991202
+                            },
+                            {
+                                "word": "dungeons",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.97461516
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.08,
+                                "end": 4.3199997,
+                                "confidence": 0.99726796
+                            },
+                            {
+                                "word": "dragons",
+                                "start": 4.3199997,
+                                "end": 4.64,
+                                "confidence": 0.98211753
+                            },
+                            {
+                                "word": "this",
+                                "start": 4.64,
+                                "end": 4.7999997,
+                                "confidence": 0.9989511
+                            },
+                            {
+                                "word": "game's",
+                                "start": 4.7999997,
+                                "end": 5.04,
+                                "confidence": 0.90033925
+                            },
+                            {
+                                "word": "in",
+                                "start": 5.04,
+                                "end": 5.2799997,
+                                "confidence": 0.99842536
+                            },
+                            {
+                                "word": "serious",
+                                "start": 5.2799997,
+                                "end": 5.6,
+                                "confidence": 0.99950147
+                            },
+                            {
+                                "word": "trouble",
+                                "start": 5.6,
+                                "end": 6.1,
+                                "confidence": 0.98715174
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

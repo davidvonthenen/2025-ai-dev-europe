@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "78662d8c-4a32-43cf-bdec-ee07e3865239",
+        "sha256": "62b7572fe166150bb69a1b3aa8a2306e5d878bc21204c0c7cad99d61f7bf2206",
+        "created": "2025-08-10T17:09:06.035Z",
+        "duration": 6.9746876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "there they go fighting again you'd never hear her talk that way to sauvignon blanc",
+                        "confidence": 0.995024,
+                        "words": [
+                            {
+                                "word": "there",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.83882743
+                            },
+                            {
+                                "word": "they",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.995024
+                            },
+                            {
+                                "word": "go",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.99911445
+                            },
+                            {
+                                "word": "fighting",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.946372
+                            },
+                            {
+                                "word": "again",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.9668069
+                            },
+                            {
+                                "word": "you'd",
+                                "start": 3.4399998,
+                                "end": 3.84,
+                                "confidence": 0.737743
+                            },
+                            {
+                                "word": "never",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.99958986
+                            },
+                            {
+                                "word": "hear",
+                                "start": 4.08,
+                                "end": 4.24,
+                                "confidence": 0.99440515
+                            },
+                            {
+                                "word": "her",
+                                "start": 4.24,
+                                "end": 4.4,
+                                "confidence": 0.99699485
+                            },
+                            {
+                                "word": "talk",
+                                "start": 4.4,
+                                "end": 4.64,
+                                "confidence": 0.9975922
+                            },
+                            {
+                                "word": "that",
+                                "start": 4.64,
+                                "end": 4.7999997,
+                                "confidence": 0.99863845
+                            },
+                            {
+                                "word": "way",
+                                "start": 4.7999997,
+                                "end": 4.96,
+                                "confidence": 0.99917114
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.96,
+                                "end": 5.04,
+                                "confidence": 0.9951858
+                            },
+                            {
+                                "word": "sauvignon",
+                                "start": 5.04,
+                                "end": 5.54,
+                                "confidence": 0.9546864
+                            },
+                            {
+                                "word": "blanc",
+                                "start": 5.68,
+                                "end": 6.18,
+                                "confidence": 0.9461372
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

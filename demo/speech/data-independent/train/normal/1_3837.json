@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ec116ac0-cdbe-41ba-9653-70ea6061eceb",
+        "sha256": "f691c36a5965bbd01334f9cd2b79272d50b4b2de4208707ec30fbe3a47a34439",
+        "created": "2025-08-10T17:19:18.835Z",
+        "duration": 7.977375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "excuse me i'm thirsty so i'm going to go to the refrigerator and get myself a refreshing beverage",
+                        "confidence": 0.9983712,
+                        "words": [
+                            {
+                                "word": "excuse",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.98961306
+                            },
+                            {
+                                "word": "me",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.7974638
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.998561
+                            },
+                            {
+                                "word": "thirsty",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.8457462
+                            },
+                            {
+                                "word": "so",
+                                "start": 2.08,
+                                "end": 2.3999999,
+                                "confidence": 0.9978277
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9971391
+                            },
+                            {
+                                "word": "going",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9983712
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.8,
+                                "end": 2.8799999,
+                                "confidence": 0.9983815
+                            },
+                            {
+                                "word": "go",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.9969351
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.994288
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.999463
+                            },
+                            {
+                                "word": "refrigerator",
+                                "start": 3.36,
+                                "end": 3.86,
+                                "confidence": 0.9993624
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.986654
+                            },
+                            {
+                                "word": "get",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.999876
+                            },
+                            {
+                                "word": "myself",
+                                "start": 4.3199997,
+                                "end": 4.64,
+                                "confidence": 0.9995648
+                            },
+                            {
+                                "word": "a",
+                                "start": 4.64,
+                                "end": 4.7999997,
+                                "confidence": 0.99961424
+                            },
+                            {
+                                "word": "refreshing",
+                                "start": 4.7999997,
+                                "end": 5.2999997,
+                                "confidence": 0.99935895
+                            },
+                            {
+                                "word": "beverage",
+                                "start": 5.3599997,
+                                "end": 5.8599997,
+                                "confidence": 0.99624383
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

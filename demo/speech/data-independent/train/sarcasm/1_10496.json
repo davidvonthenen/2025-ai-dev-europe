@@ -1,0 +1,208 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "fe59166a-7469-47ec-813e-f09f7bbc4ddd",
+        "sha256": "7093396d8b0738113a366fa46d8a2633c90e63612784fdc679336fc842000b5e",
+        "created": "2025-08-10T17:03:38.504Z",
+        "duration": 8.638687,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "while we're headed why don't we get engaged too why don't we get a little house start a family enjoy our sunset years together do you hear yourself woman",
+                        "confidence": 0.99590474,
+                        "words": [
+                            {
+                                "word": "while",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.73746914
+                            },
+                            {
+                                "word": "we're",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9970863
+                            },
+                            {
+                                "word": "headed",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.92504525
+                            },
+                            {
+                                "word": "why",
+                                "start": 0.64,
+                                "end": 0.79999995,
+                                "confidence": 0.99862146
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.79999995,
+                                "end": 0.88,
+                                "confidence": 0.99889326
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99038106
+                            },
+                            {
+                                "word": "get",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.99590474
+                            },
+                            {
+                                "word": "engaged",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.9970686
+                            },
+                            {
+                                "word": "too",
+                                "start": 1.8399999,
+                                "end": 2.24,
+                                "confidence": 0.9643022
+                            },
+                            {
+                                "word": "why",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.55043054
+                            },
+                            {
+                                "word": "don't",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.9955255
+                            },
+                            {
+                                "word": "we",
+                                "start": 2.56,
+                                "end": 2.6399999,
+                                "confidence": 0.9908312
+                            },
+                            {
+                                "word": "get",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.9958533
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.8,
+                                "end": 2.8799999,
+                                "confidence": 0.98727673
+                            },
+                            {
+                                "word": "little",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.9977507
+                            },
+                            {
+                                "word": "house",
+                                "start": 3.1999998,
+                                "end": 3.52,
+                                "confidence": 0.78056073
+                            },
+                            {
+                                "word": "start",
+                                "start": 3.52,
+                                "end": 3.76,
+                                "confidence": 0.99874485
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.76,
+                                "end": 3.9199998,
+                                "confidence": 0.9992576
+                            },
+                            {
+                                "word": "family",
+                                "start": 3.9199998,
+                                "end": 4.42,
+                                "confidence": 0.9810852
+                            },
+                            {
+                                "word": "enjoy",
+                                "start": 4.48,
+                                "end": 4.7999997,
+                                "confidence": 0.9975363
+                            },
+                            {
+                                "word": "our",
+                                "start": 4.7999997,
+                                "end": 4.96,
+                                "confidence": 0.9989405
+                            },
+                            {
+                                "word": "sunset",
+                                "start": 4.96,
+                                "end": 5.44,
+                                "confidence": 0.9991798
+                            },
+                            {
+                                "word": "years",
+                                "start": 5.44,
+                                "end": 5.8399997,
+                                "confidence": 0.9992613
+                            },
+                            {
+                                "word": "together",
+                                "start": 5.8399997,
+                                "end": 6.24,
+                                "confidence": 0.88481736
+                            },
+                            {
+                                "word": "do",
+                                "start": 6.24,
+                                "end": 6.3999996,
+                                "confidence": 0.8948103
+                            },
+                            {
+                                "word": "you",
+                                "start": 6.3999996,
+                                "end": 6.56,
+                                "confidence": 0.9984694
+                            },
+                            {
+                                "word": "hear",
+                                "start": 6.56,
+                                "end": 6.7999997,
+                                "confidence": 0.9992729
+                            },
+                            {
+                                "word": "yourself",
+                                "start": 6.7999997,
+                                "end": 7.12,
+                                "confidence": 0.95294714
+                            },
+                            {
+                                "word": "woman",
+                                "start": 7.12,
+                                "end": 7.62,
+                                "confidence": 0.99778235
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

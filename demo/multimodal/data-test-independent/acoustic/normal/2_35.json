@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "6b637c7f-d50f-4e3e-8966-052e1d0ee477",
+        "sha256": "fe7583bc8c34fe1341722d6594d8a2637d416b5d258cc2d8a184fce6b6817dc7",
+        "created": "2025-08-10T16:56:54.003Z",
+        "duration": 5.2463126,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh don't go i've scared you i've said too much i'm hopeless and awkward and desperate for love",
+                        "confidence": 0.9982309,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.65796196
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.7833661
+                            },
+                            {
+                                "word": "go",
+                                "start": 0.39999998,
+                                "end": 0.88,
+                                "confidence": 0.99395764
+                            },
+                            {
+                                "word": "i've",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.97428954
+                            },
+                            {
+                                "word": "scared",
+                                "start": 1.12,
+                                "end": 1.4399999,
+                                "confidence": 0.99958843
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.4399999,
+                                "end": 1.76,
+                                "confidence": 0.9982309
+                            },
+                            {
+                                "word": "i've",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.9986951
+                            },
+                            {
+                                "word": "said",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9997794
+                            },
+                            {
+                                "word": "too",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9996092
+                            },
+                            {
+                                "word": "much",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.9997077
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 3.04,
+                                "end": 3.36,
+                                "confidence": 0.99295795
+                            },
+                            {
+                                "word": "hopeless",
+                                "start": 3.36,
+                                "end": 3.76,
+                                "confidence": 0.99947566
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.76,
+                                "end": 3.9199998,
+                                "confidence": 0.9818994
+                            },
+                            {
+                                "word": "awkward",
+                                "start": 3.9199998,
+                                "end": 4.24,
+                                "confidence": 0.9997937
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.24,
+                                "end": 4.4,
+                                "confidence": 0.9909679
+                            },
+                            {
+                                "word": "desperate",
+                                "start": 4.4,
+                                "end": 4.7999997,
+                                "confidence": 0.9998623
+                            },
+                            {
+                                "word": "for",
+                                "start": 4.7999997,
+                                "end": 4.88,
+                                "confidence": 0.99800164
+                            },
+                            {
+                                "word": "love",
+                                "start": 4.88,
+                                "end": 5.2463126,
+                                "confidence": 0.9836066
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

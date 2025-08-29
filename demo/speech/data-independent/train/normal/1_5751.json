@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "eea9ef65-87fb-4043-8f75-5c381638e7cd",
+        "sha256": "420f494dfdca2e6f9db33e326e992dabf7baf3677451f078d2a1fdc13d558a8d",
+        "created": "2025-08-10T17:13:11.677Z",
+        "duration": 4.18,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "of course you do you're a cutie pie any girl would be lucky to have you",
+                        "confidence": 0.9921204,
+                        "words": [
+                            {
+                                "word": "of",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.40609345
+                            },
+                            {
+                                "word": "course",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.9921204
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.81395024
+                            },
+                            {
+                                "word": "do",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.6959866
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9919138
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9874406
+                            },
+                            {
+                                "word": "cutie",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9518347
+                            },
+                            {
+                                "word": "pie",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.7763223
+                            },
+                            {
+                                "word": "any",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.99601763
+                            },
+                            {
+                                "word": "girl",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.9937443
+                            },
+                            {
+                                "word": "would",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9959353
+                            },
+                            {
+                                "word": "be",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9989324
+                            },
+                            {
+                                "word": "lucky",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.9965418
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.1999998,
+                                "end": 3.28,
+                                "confidence": 0.9987889
+                            },
+                            {
+                                "word": "have",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.999416
+                            },
+                            {
+                                "word": "you",
+                                "start": 3.52,
+                                "end": 4.02,
+                                "confidence": 0.925562
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

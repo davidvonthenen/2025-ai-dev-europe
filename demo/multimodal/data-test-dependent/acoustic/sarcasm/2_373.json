@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "050cf486-2666-4c25-8e18-eea2146af5d2",
+        "sha256": "6465aba16c700512360217ee1fa375de8e7246fe5baf88bf99e29b81002b134c",
+        "created": "2025-08-10T16:46:19.913Z",
+        "duration": 3.528,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i was making a coconut phone with the professor",
+                        "confidence": 0.996309,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9625897
+                            },
+                            {
+                                "word": "was",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.99822026
+                            },
+                            {
+                                "word": "making",
+                                "start": 1.28,
+                                "end": 1.5999999,
+                                "confidence": 0.999501
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9970325
+                            },
+                            {
+                                "word": "coconut",
+                                "start": 1.76,
+                                "end": 2.24,
+                                "confidence": 0.996309
+                            },
+                            {
+                                "word": "phone",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.8850458
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.56,
+                                "end": 2.6399999,
+                                "confidence": 0.9993874
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.9632574
+                            },
+                            {
+                                "word": "professor",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.95729303
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

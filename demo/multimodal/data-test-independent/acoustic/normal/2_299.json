@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5bd1e581-df12-4431-baf2-0b14682ec10f",
+        "sha256": "89b2f7511c5b82fe1567121d2dbdbb46127224d3ed2f473681274ff067fb15f2",
+        "created": "2025-08-10T16:57:25.726Z",
+        "duration": 3.028,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay what would you give to a kid if you wanted a ticket to play with",
+                        "confidence": 0.99841106,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.39999998,
+                                "end": 0.56,
+                                "confidence": 0.9004752
+                            },
+                            {
+                                "word": "what",
+                                "start": 0.56,
+                                "end": 0.71999997,
+                                "confidence": 0.96882254
+                            },
+                            {
+                                "word": "would",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9993819
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.9990495
+                            },
+                            {
+                                "word": "give",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.99966717
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.99837863
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.99841106
+                            },
+                            {
+                                "word": "kid",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9999436
+                            },
+                            {
+                                "word": "if",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.99251527
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.9471947
+                            },
+                            {
+                                "word": "wanted",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99604034
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.08,
+                                "end": 2.1599998,
+                                "confidence": 0.9922443
+                            },
+                            {
+                                "word": "ticket",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.9998299
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9997062
+                            },
+                            {
+                                "word": "play",
+                                "start": 2.56,
+                                "end": 2.6399999,
+                                "confidence": 0.9998311
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.6399999,
+                                "end": 3.028,
+                                "confidence": 0.9982172
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

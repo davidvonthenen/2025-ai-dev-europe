@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e1240a90-2a74-4c2f-b17d-f7930def2426",
+        "sha256": "975a55af1cc4460664f08570c7cf250d1b200168678ca70d5292d9ba639d19f6",
+        "created": "2025-08-10T16:49:22.844Z",
+        "duration": 4.5729375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yes yes it is in prison",
+                        "confidence": 0.97067505,
+                        "words": [
+                            {
+                                "word": "yes",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.989534
+                            },
+                            {
+                                "word": "yes",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9913728
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.97067505
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.03,
+                                "end": 1.28,
+                                "confidence": 0.96919036
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.28,
+                                "end": 1.5999999,
+                                "confidence": 0.9045433
+                            },
+                            {
+                                "word": "prison",
+                                "start": 1.5999999,
+                                "end": 2.1,
+                                "confidence": 0.9088638
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

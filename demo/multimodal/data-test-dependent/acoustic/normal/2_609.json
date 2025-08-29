@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8036e386-7db2-437b-b191-b0d30ab6c316",
+        "sha256": "1d144be7108734af707e22988c5eaea5223cdd832d97591e9bb39a0812637f0f",
+        "created": "2025-08-10T17:01:57.027Z",
+        "duration": 1.492,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i just called a friend of mine",
+                        "confidence": 0.99778974,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.78806216
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9967698
+                            },
+                            {
+                                "word": "called",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9994665
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9985738
+                            },
+                            {
+                                "word": "friend",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.99968505
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.12,
+                                "end": 1.1999999,
+                                "confidence": 0.99778974
+                            },
+                            {
+                                "word": "mine",
+                                "start": 1.1999999,
+                                "end": 1.492,
+                                "confidence": 0.9928975
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

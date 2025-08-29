@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b511555b-ba75-4942-ac00-44f2de59011d",
+        "sha256": "8ba3ca480b44412632be0ed9513f64215dbca81392d69ab2d7d5693f02c46213",
+        "created": "2025-08-10T16:58:32.198Z",
+        "duration": 3.2626874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i know but it's so hard nothing rhymes with your stupid name",
+                        "confidence": 0.99868864,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.9852267
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.879865
+                            },
+                            {
+                                "word": "but",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99939406
+                            },
+                            {
+                                "word": "it's",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9992939
+                            },
+                            {
+                                "word": "so",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.99868864
+                            },
+                            {
+                                "word": "hard",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.9940716
+                            },
+                            {
+                                "word": "nothing",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.99636406
+                            },
+                            {
+                                "word": "rhymes",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9364853
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.9994374
+                            },
+                            {
+                                "word": "your",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9987122
+                            },
+                            {
+                                "word": "stupid",
+                                "start": 2.3999999,
+                                "end": 2.8,
+                                "confidence": 0.99905366
+                            },
+                            {
+                                "word": "name",
+                                "start": 2.8,
+                                "end": 3.2626874,
+                                "confidence": 0.9900576
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

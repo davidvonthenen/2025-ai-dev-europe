@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "85f9eb97-8ba6-43d2-92a6-8d46e66e9f65",
+        "sha256": "a2676ced1fa19f6d164c442514a443f4eeda004d0ca5238e3afee182212bc101",
+        "created": "2025-08-10T16:59:12.854Z",
+        "duration": 2.1580625,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "really don't wanna sit with allen iverson over there",
+                        "confidence": 0.9969357,
+                        "words": [
+                            {
+                                "word": "really",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9986933
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9996383
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.8081386
+                            },
+                            {
+                                "word": "sit",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.998703
+                            },
+                            {
+                                "word": "with",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.99648535
+                            },
+                            {
+                                "word": "allen",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.87087756
+                            },
+                            {
+                                "word": "iverson",
+                                "start": 1.1999999,
+                                "end": 1.5999999,
+                                "confidence": 0.9993924
+                            },
+                            {
+                                "word": "over",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9969357
+                            },
+                            {
+                                "word": "there",
+                                "start": 1.8399999,
+                                "end": 2.1580625,
+                                "confidence": 0.9935689
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

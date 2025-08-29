@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "544ad2d7-192f-4bde-8d10-bdeb72c3ca47",
+        "sha256": "6603a3ceffd4951688ebd029b7a7de761b6b9d669a410abd61e50bab44207537",
+        "created": "2025-08-10T17:07:34.500Z",
+        "duration": 4.9906874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no the dark crescent shaped patterns under your arms conceal it nicely",
+                        "confidence": 0.9952826,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.39999998,
+                                "end": 0.9,
+                                "confidence": 0.85821176
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.97584766
+                            },
+                            {
+                                "word": "dark",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99537116
+                            },
+                            {
+                                "word": "crescent",
+                                "start": 2.08,
+                                "end": 2.3999999,
+                                "confidence": 0.99202645
+                            },
+                            {
+                                "word": "shaped",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.79945695
+                            },
+                            {
+                                "word": "patterns",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.9952826
+                            },
+                            {
+                                "word": "under",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9950794
+                            },
+                            {
+                                "word": "your",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.9992693
+                            },
+                            {
+                                "word": "arms",
+                                "start": 3.36,
+                                "end": 3.6799998,
+                                "confidence": 0.9988972
+                            },
+                            {
+                                "word": "conceal",
+                                "start": 3.6799998,
+                                "end": 4.0,
+                                "confidence": 0.9008256
+                            },
+                            {
+                                "word": "it",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.9987307
+                            },
+                            {
+                                "word": "nicely",
+                                "start": 4.16,
+                                "end": 4.66,
+                                "confidence": 0.9974237
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

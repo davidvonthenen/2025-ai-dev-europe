@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d35c1ade-adc1-4a55-9a41-43f3983625a4",
+        "sha256": "d1f8c516463f370bbe4623e9cc852cf140a1be8bd61da1239ad1259df0bfcaea",
+        "created": "2025-08-10T16:44:02.990Z",
+        "duration": 3.829875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "on the home shopping network",
+                        "confidence": 0.9534274,
+                        "words": [
+                            {
+                                "word": "on",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.8223183
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9534274
+                            },
+                            {
+                                "word": "home",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.51388615
+                            },
+                            {
+                                "word": "shopping",
+                                "start": 0.88,
+                                "end": 1.36,
+                                "confidence": 0.98271865
+                            },
+                            {
+                                "word": "network",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.9737735
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

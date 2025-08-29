@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d56acb4a-d46d-40d8-9d66-f88647f4f1ba",
+        "sha256": "5a8ef7b6c0c68bc5c8cbb3e607835be2e11118468f1cb81cfaf5ca56ebff5633",
+        "created": "2025-08-10T17:00:17.626Z",
+        "duration": 7.0386877,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "are you kidding i love that guy",
+                        "confidence": 0.99463785,
+                        "words": [
+                            {
+                                "word": "are",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.99034345
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9990639
+                            },
+                            {
+                                "word": "kidding",
+                                "start": 0.32,
+                                "end": 0.82,
+                                "confidence": 0.8609701
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.9553165
+                            },
+                            {
+                                "word": "love",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.99867815
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.76,
+                                "end": 2.01,
+                                "confidence": 0.9998006
+                            },
+                            {
+                                "word": "guy",
+                                "start": 2.01,
+                                "end": 2.51,
+                                "confidence": 0.99463785
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "235b5a3d-c622-4573-92f7-4a6e9eb9aaaf",
+        "sha256": "fe5dcbc4b1f7652bc6e926dff15a39d501488c283169bc5ac6964af2dd42e77f",
+        "created": "2025-08-10T17:21:09.560Z",
+        "duration": 8.98,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "we don't say that either i'll make you a list oh that'd be mighty white of you",
+                        "confidence": 0.99737656,
+                        "words": [
+                            {
+                                "word": "we",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.6282485
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.99972
+                            },
+                            {
+                                "word": "say",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99915564
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.9998727
+                            },
+                            {
+                                "word": "either",
+                                "start": 2.12,
+                                "end": 2.62,
+                                "confidence": 0.98903847
+                            },
+                            {
+                                "word": "i'll",
+                                "start": 4.08,
+                                "end": 4.16,
+                                "confidence": 0.99737656
+                            },
+                            {
+                                "word": "make",
+                                "start": 4.16,
+                                "end": 4.4,
+                                "confidence": 0.9976265
+                            },
+                            {
+                                "word": "you",
+                                "start": 4.4,
+                                "end": 4.48,
+                                "confidence": 0.6685224
+                            },
+                            {
+                                "word": "a",
+                                "start": 4.48,
+                                "end": 4.56,
+                                "confidence": 0.98613936
+                            },
+                            {
+                                "word": "list",
+                                "start": 4.56,
+                                "end": 5.06,
+                                "confidence": 0.9987389
+                            },
+                            {
+                                "word": "oh",
+                                "start": 5.44,
+                                "end": 5.92,
+                                "confidence": 0.9076608
+                            },
+                            {
+                                "word": "that'd",
+                                "start": 5.92,
+                                "end": 6.24,
+                                "confidence": 0.9804634
+                            },
+                            {
+                                "word": "be",
+                                "start": 6.24,
+                                "end": 6.3999996,
+                                "confidence": 0.9988011
+                            },
+                            {
+                                "word": "mighty",
+                                "start": 6.3999996,
+                                "end": 6.72,
+                                "confidence": 0.99153066
+                            },
+                            {
+                                "word": "white",
+                                "start": 6.72,
+                                "end": 6.96,
+                                "confidence": 0.94527715
+                            },
+                            {
+                                "word": "of",
+                                "start": 6.96,
+                                "end": 7.12,
+                                "confidence": 0.99911636
+                            },
+                            {
+                                "word": "you",
+                                "start": 7.12,
+                                "end": 7.62,
+                                "confidence": 0.99752736
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

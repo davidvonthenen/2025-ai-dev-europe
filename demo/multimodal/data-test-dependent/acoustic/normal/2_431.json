@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8410c5a0-e706-457e-901b-0179a8ad90e8",
+        "sha256": "46222a9f0e2e0732e94871c5bcb39185bd9ec4b566e9ee96e9868d9d126a300d",
+        "created": "2025-08-10T17:00:48.717Z",
+        "duration": 1.577375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "never gonna get to meet her anyway",
+                        "confidence": 0.99737334,
+                        "words": [
+                            {
+                                "word": "never",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9983302
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.98842245
+                            },
+                            {
+                                "word": "get",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9981021
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.64,
+                                "end": 0.71999997,
+                                "confidence": 0.99597245
+                            },
+                            {
+                                "word": "meet",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9994062
+                            },
+                            {
+                                "word": "her",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.99737334
+                            },
+                            {
+                                "word": "anyway",
+                                "start": 1.04,
+                                "end": 1.54,
+                                "confidence": 0.9276737
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

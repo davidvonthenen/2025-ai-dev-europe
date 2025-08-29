@@ -1,0 +1,160 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "dab5ba25-19a7-4747-999b-dab166c18ba4",
+        "sha256": "2b2daf639339ee22da22eb922e06306c25463cb15b5ba248dc4b4cdb7df879f3",
+        "created": "2025-08-10T17:20:28.451Z",
+        "duration": 6.6546874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah provided he has already read infinite crisis and fifty two and is familiar with the reestablishment of the dc multiverse",
+                        "confidence": 0.99039465,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.69026613
+                            },
+                            {
+                                "word": "provided",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.92120737
+                            },
+                            {
+                                "word": "he",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.95842487
+                            },
+                            {
+                                "word": "has",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.96891004
+                            },
+                            {
+                                "word": "already",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.999522
+                            },
+                            {
+                                "word": "read",
+                                "start": 1.12,
+                                "end": 1.4399999,
+                                "confidence": 0.9988078
+                            },
+                            {
+                                "word": "infinite",
+                                "start": 1.4399999,
+                                "end": 1.8399999,
+                                "confidence": 0.80439335
+                            },
+                            {
+                                "word": "crisis",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.9926831
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.96056706
+                            },
+                            {
+                                "word": "fifty",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.9601789
+                            },
+                            {
+                                "word": "two",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9993876
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.7731725
+                            },
+                            {
+                                "word": "is",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.99039465
+                            },
+                            {
+                                "word": "familiar",
+                                "start": 3.52,
+                                "end": 3.84,
+                                "confidence": 0.99931526
+                            },
+                            {
+                                "word": "with",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.9995396
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.0,
+                                "end": 4.08,
+                                "confidence": 0.99887913
+                            },
+                            {
+                                "word": "reestablishment",
+                                "start": 4.08,
+                                "end": 4.58,
+                                "confidence": 0.8968116
+                            },
+                            {
+                                "word": "of",
+                                "start": 4.64,
+                                "end": 4.7999997,
+                                "confidence": 0.9986872
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.7999997,
+                                "end": 4.88,
+                                "confidence": 0.9983204
+                            },
+                            {
+                                "word": "dc",
+                                "start": 4.88,
+                                "end": 5.2799997,
+                                "confidence": 0.9947131
+                            },
+                            {
+                                "word": "multiverse",
+                                "start": 5.2799997,
+                                "end": 5.7799997,
+                                "confidence": 0.9146213
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

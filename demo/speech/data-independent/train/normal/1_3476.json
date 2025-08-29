@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "1d7ea4ea-2c33-48af-9018-f0f7049faa0e",
+        "sha256": "93864fe812a75360f17c0bbb5d289559dd594d8c1c0be71288fd387c305cb217",
+        "created": "2025-08-10T17:20:40.807Z",
+        "duration": 4.969375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "don't you think looking for a new city to live in is a bit of an overreaction",
+                        "confidence": 0.99886477,
+                        "words": [
+                            {
+                                "word": "don't",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.8747313
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9986313
+                            },
+                            {
+                                "word": "think",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.99904174
+                            },
+                            {
+                                "word": "looking",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9956856
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9990693
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.9994337
+                            },
+                            {
+                                "word": "new",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99942696
+                            },
+                            {
+                                "word": "city",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99890924
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.99808633
+                            },
+                            {
+                                "word": "live",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9997495
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.99851495
+                            },
+                            {
+                                "word": "is",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.99409205
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.9970215
+                            },
+                            {
+                                "word": "bit",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.99919933
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.1999998,
+                                "end": 3.28,
+                                "confidence": 0.99886477
+                            },
+                            {
+                                "word": "an",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.99915695
+                            },
+                            {
+                                "word": "overreaction",
+                                "start": 3.4399998,
+                                "end": 3.9399998,
+                                "confidence": 0.9910926
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

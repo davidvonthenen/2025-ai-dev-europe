@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "9b0cee22-41f2-4940-b9f4-cd8674e77b61",
+        "sha256": "7eef106a39b9ed693446f9ab4a114874584f93d13f903772745f423271800587",
+        "created": "2025-08-10T17:05:00.426Z",
+        "duration": 2.665375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh i don't think i'll be able to stop thinking about it",
+                        "confidence": 0.9989353,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.7061202
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.99783546
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99978185
+                            },
+                            {
+                                "word": "think",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9989353
+                            },
+                            {
+                                "word": "i'll",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99293625
+                            },
+                            {
+                                "word": "be",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.99909234
+                            },
+                            {
+                                "word": "able",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.99977094
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.99851614
+                            },
+                            {
+                                "word": "stop",
+                                "start": 1.28,
+                                "end": 1.5999999,
+                                "confidence": 0.9995505
+                            },
+                            {
+                                "word": "thinking",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9950427
+                            },
+                            {
+                                "word": "about",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99898595
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.08,
+                                "end": 2.58,
+                                "confidence": 0.9927854
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

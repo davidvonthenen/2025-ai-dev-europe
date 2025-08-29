@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "bbc2208f-d683-417f-8882-5f5884b71e5b",
+        "sha256": "c40c05ba976350ca0a012f8ff3435fc4e65631ae4af6225b2fc10fe7210618aa",
+        "created": "2025-08-10T16:55:39.603Z",
+        "duration": 2.452,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i talked to you and nothing",
+                        "confidence": 0.9851576,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.9851576
+                            },
+                            {
+                                "word": "talked",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.86917955
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.39999998,
+                                "end": 0.71,
+                                "confidence": 0.99930465
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.71,
+                                "end": 0.96,
+                                "confidence": 0.9995672
+                            },
+                            {
+                                "word": "and",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.78893787
+                            },
+                            {
+                                "word": "nothing",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.9313269
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "78fa4f3e-361e-4119-9363-d6e3cb8683e7",
+        "sha256": "2e651e679543673babab3f1492bb31cb9c0293bfd9856e7c430e3796ae2dce24",
+        "created": "2025-08-10T17:09:31.601Z",
+        "duration": 2.409375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "when you're done copying a field that goes on my wrist",
+                        "confidence": 0.9947948,
+                        "words": [
+                            {
+                                "word": "when",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.60919154
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9975464
+                            },
+                            {
+                                "word": "done",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9988765
+                            },
+                            {
+                                "word": "copying",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.39436975
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.9947948
+                            },
+                            {
+                                "word": "field",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.70498234
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.28,
+                                "end": 1.36,
+                                "confidence": 0.8322363
+                            },
+                            {
+                                "word": "goes",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9995846
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.99844104
+                            },
+                            {
+                                "word": "my",
+                                "start": 1.68,
+                                "end": 1.76,
+                                "confidence": 0.9994287
+                            },
+                            {
+                                "word": "wrist",
+                                "start": 1.76,
+                                "end": 2.26,
+                                "confidence": 0.9640123
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

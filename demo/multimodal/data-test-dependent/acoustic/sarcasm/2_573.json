@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "28f654ac-fd89-4f2a-a557-6ca946bcbcd8",
+        "sha256": "b474704d3e6a0d8c84aba64a3f3c35ef10bdc169cd8e8d1544a9cf1a2950097a",
+        "created": "2025-08-10T16:45:14.039Z",
+        "duration": 4.8283124,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh i see i thought you just really really liked your new couch",
+                        "confidence": 0.99649066,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9439794
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.9974546
+                            },
+                            {
+                                "word": "see",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.99117136
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.24,
+                                "end": 2.32,
+                                "confidence": 0.9948084
+                            },
+                            {
+                                "word": "thought",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99764353
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99894434
+                            },
+                            {
+                                "word": "just",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.99649066
+                            },
+                            {
+                                "word": "really",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.91049
+                            },
+                            {
+                                "word": "really",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.9997477
+                            },
+                            {
+                                "word": "liked",
+                                "start": 3.36,
+                                "end": 3.6799998,
+                                "confidence": 0.9731512
+                            },
+                            {
+                                "word": "your",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.9988697
+                            },
+                            {
+                                "word": "new",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.99929917
+                            },
+                            {
+                                "word": "couch",
+                                "start": 4.0,
+                                "end": 4.5,
+                                "confidence": 0.95733964
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

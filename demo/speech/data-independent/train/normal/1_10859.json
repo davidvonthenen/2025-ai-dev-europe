@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c789fc01-bbac-4863-aa18-7840b697b67f",
+        "sha256": "c082d54afa93fa3f8701fba61f7cde07743708a7202e08f84a37f92ca96792ef",
+        "created": "2025-08-10T17:13:24.220Z",
+        "duration": 2.324,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "need a reason it's my house",
+                        "confidence": 0.9976468,
+                        "words": [
+                            {
+                                "word": "need",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.7021926
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.24,
+                                "end": 0.32,
+                                "confidence": 0.99169683
+                            },
+                            {
+                                "word": "reason",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.96263313
+                            },
+                            {
+                                "word": "it's",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.99870574
+                            },
+                            {
+                                "word": "my",
+                                "start": 0.88,
+                                "end": 1.13,
+                                "confidence": 0.99924207
+                            },
+                            {
+                                "word": "house",
+                                "start": 1.13,
+                                "end": 1.63,
+                                "confidence": 0.9976468
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

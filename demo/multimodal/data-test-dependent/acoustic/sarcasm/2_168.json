@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7b1f8250-f483-42d7-b1fb-a5eb8f43be46",
+        "sha256": "56f5ddd7e2d50e09650383e88ffe82ed55319369fbaa14a4ec7fc39a0c2b1482",
+        "created": "2025-08-10T16:51:30.737Z",
+        "duration": 13.698375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh oh did did did i wake you",
+                        "confidence": 0.96281415,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 10.4,
+                                "end": 10.719999,
+                                "confidence": 0.95086384
+                            },
+                            {
+                                "word": "oh",
+                                "start": 10.719999,
+                                "end": 11.2,
+                                "confidence": 0.70534074
+                            },
+                            {
+                                "word": "did",
+                                "start": 11.2,
+                                "end": 11.5199995,
+                                "confidence": 0.96997225
+                            },
+                            {
+                                "word": "did",
+                                "start": 11.5199995,
+                                "end": 11.679999,
+                                "confidence": 0.9684836
+                            },
+                            {
+                                "word": "did",
+                                "start": 11.679999,
+                                "end": 11.84,
+                                "confidence": 0.6229447
+                            },
+                            {
+                                "word": "i",
+                                "start": 11.84,
+                                "end": 12.0,
+                                "confidence": 0.96281415
+                            },
+                            {
+                                "word": "wake",
+                                "start": 12.0,
+                                "end": 12.24,
+                                "confidence": 0.99578226
+                            },
+                            {
+                                "word": "you",
+                                "start": 12.24,
+                                "end": 12.74,
+                                "confidence": 0.94106674
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

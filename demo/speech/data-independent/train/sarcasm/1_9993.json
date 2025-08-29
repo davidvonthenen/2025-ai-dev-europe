@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "9f37d646-b2bf-408a-ba93-d981f4b77429",
+        "sha256": "4b8bf9d88a053dc27feb0d8d3c259aa1d9b1b61ac995aa49c398ec0640713451",
+        "created": "2025-08-10T17:09:58.218Z",
+        "duration": 3.6466875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "my beer isn't flat and my rack's not saggy so far the feature's great",
+                        "confidence": 0.88891244,
+                        "words": [
+                            {
+                                "word": "my",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.23074187
+                            },
+                            {
+                                "word": "beer",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.88891244
+                            },
+                            {
+                                "word": "isn't",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99787396
+                            },
+                            {
+                                "word": "flat",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.99947876
+                            },
+                            {
+                                "word": "and",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.5358001
+                            },
+                            {
+                                "word": "my",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.99927765
+                            },
+                            {
+                                "word": "rack's",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.79955727
+                            },
+                            {
+                                "word": "not",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.99940443
+                            },
+                            {
+                                "word": "saggy",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.99296355
+                            },
+                            {
+                                "word": "so",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.8139805
+                            },
+                            {
+                                "word": "far",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.87574255
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.32,
+                                "end": 2.3999999,
+                                "confidence": 0.7896005
+                            },
+                            {
+                                "word": "feature's",
+                                "start": 2.3999999,
+                                "end": 2.8,
+                                "confidence": 0.86647546
+                            },
+                            {
+                                "word": "great",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.99675053
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

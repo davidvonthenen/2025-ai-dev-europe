@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "6ba66e0b-6d8a-491e-8fa1-084b0ae5489c",
+        "sha256": "2acd02d91bbd9b0caead68c15956d509bd5e88292c6fa2827c28b79fd1c55da2",
+        "created": "2025-08-10T16:52:02.716Z",
+        "duration": 5.6178126,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "great now i can do laundry all night all night laundry",
+                        "confidence": 0.99811566,
+                        "words": [
+                            {
+                                "word": "great",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.9721055
+                            },
+                            {
+                                "word": "now",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9987795
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.1599998,
+                                "end": 2.24,
+                                "confidence": 0.8097206
+                            },
+                            {
+                                "word": "can",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9994635
+                            },
+                            {
+                                "word": "do",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.9997217
+                            },
+                            {
+                                "word": "laundry",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.9937184
+                            },
+                            {
+                                "word": "all",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.99882466
+                            },
+                            {
+                                "word": "night",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.9649657
+                            },
+                            {
+                                "word": "all",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.99811566
+                            },
+                            {
+                                "word": "night",
+                                "start": 3.52,
+                                "end": 3.76,
+                                "confidence": 0.998718
+                            },
+                            {
+                                "word": "laundry",
+                                "start": 3.76,
+                                "end": 4.26,
+                                "confidence": 0.9175353
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

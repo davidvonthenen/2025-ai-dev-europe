@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "938bf40c-92cc-4a85-879b-9d1d57fa5e39",
+        "sha256": "8cd08e6d4abb04ebeda1ba91b3b716f1c0a0b41d6e766c04c25ae2eeb27f6d0e",
+        "created": "2025-08-10T17:21:00.828Z",
+        "duration": 2.985375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no i mean we can always go back to being friends",
+                        "confidence": 0.99836725,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.7691737
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9969511
+                            },
+                            {
+                                "word": "mean",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.9248326
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9976344
+                            },
+                            {
+                                "word": "can",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.9984883
+                            },
+                            {
+                                "word": "always",
+                                "start": 1.28,
+                                "end": 1.5999999,
+                                "confidence": 0.99839145
+                            },
+                            {
+                                "word": "go",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9987577
+                            },
+                            {
+                                "word": "back",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.9994929
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.99905413
+                            },
+                            {
+                                "word": "being",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.99836725
+                            },
+                            {
+                                "word": "friends",
+                                "start": 2.32,
+                                "end": 2.82,
+                                "confidence": 0.99255127
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

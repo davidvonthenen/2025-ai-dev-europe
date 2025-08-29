@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7d7926fe-64d3-4d25-8c12-bf9589c861d9",
+        "sha256": "f84b3d56d5aee6f03c7bee005575244f8beb8477388aef314b0273cacca6a985",
+        "created": "2025-08-10T16:55:18.663Z",
+        "duration": 2.6866875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh wait there he goes",
+                        "confidence": 0.9789457,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.0,
+                                "end": 0.39999998,
+                                "confidence": 0.6737043
+                            },
+                            {
+                                "word": "wait",
+                                "start": 0.39999998,
+                                "end": 0.9,
+                                "confidence": 0.8717312
+                            },
+                            {
+                                "word": "there",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.99738926
+                            },
+                            {
+                                "word": "he",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9789457
+                            },
+                            {
+                                "word": "goes",
+                                "start": 2.0,
+                                "end": 2.5,
+                                "confidence": 0.99809825
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

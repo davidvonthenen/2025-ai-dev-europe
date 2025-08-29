@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b3553092-c2d5-497c-9ea5-7e2fc74795f8",
+        "sha256": "c1191a8b100aa50b4de262642c625933511801a8e4aaa6f0118d77f46036c8db",
+        "created": "2025-08-10T17:03:50.664Z",
+        "duration": 5.076,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "inferring that this is a couch because the evidence suggests the coffee table's having a tiny garage sale",
+                        "confidence": 0.9920581,
+                        "words": [
+                            {
+                                "word": "inferring",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.74149764
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9268007
+                            },
+                            {
+                                "word": "this",
+                                "start": 0.48,
+                                "end": 0.59999996,
+                                "confidence": 0.99800307
+                            },
+                            {
+                                "word": "is",
+                                "start": 0.59999996,
+                                "end": 0.71999997,
+                                "confidence": 0.9920581
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.98988056
+                            },
+                            {
+                                "word": "couch",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9995307
+                            },
+                            {
+                                "word": "because",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.80724615
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99406177
+                            },
+                            {
+                                "word": "evidence",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.99853086
+                            },
+                            {
+                                "word": "suggests",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.9539027
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.8088349
+                            },
+                            {
+                                "word": "coffee",
+                                "start": 2.3999999,
+                                "end": 2.72,
+                                "confidence": 0.99859434
+                            },
+                            {
+                                "word": "table's",
+                                "start": 2.72,
+                                "end": 3.04,
+                                "confidence": 0.7970144
+                            },
+                            {
+                                "word": "having",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.9985606
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.1999998,
+                                "end": 3.28,
+                                "confidence": 0.9989511
+                            },
+                            {
+                                "word": "tiny",
+                                "start": 3.28,
+                                "end": 3.6799998,
+                                "confidence": 0.9995023
+                            },
+                            {
+                                "word": "garage",
+                                "start": 3.6799998,
+                                "end": 4.08,
+                                "confidence": 0.99871325
+                            },
+                            {
+                                "word": "sale",
+                                "start": 4.08,
+                                "end": 4.58,
+                                "confidence": 0.9737667
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

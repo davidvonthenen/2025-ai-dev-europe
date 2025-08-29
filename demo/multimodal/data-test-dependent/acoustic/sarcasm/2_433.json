@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2e34685d-0494-4463-8ef4-704a5f346ac4",
+        "sha256": "11b2671b8aeb23ef2427252adb4ab4a29e442b619b03e74a9e21042223309dd4",
+        "created": "2025-08-10T16:51:16.635Z",
+        "duration": 1.7633125,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yes and i was saying the actual words",
+                        "confidence": 0.99894935,
+                        "words": [
+                            {
+                                "word": "yes",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.7794633
+                            },
+                            {
+                                "word": "and",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9955135
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.99894935
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99911004
+                            },
+                            {
+                                "word": "saying",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9997259
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.79999995,
+                                "end": 0.88,
+                                "confidence": 0.9974125
+                            },
+                            {
+                                "word": "actual",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9991093
+                            },
+                            {
+                                "word": "words",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.9977341
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

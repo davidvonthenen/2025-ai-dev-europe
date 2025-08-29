@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "34048cb0-7ff6-410e-b4ce-7428e2e4b562",
+        "sha256": "3a4d980bc5793215a3fa6bf10ac2ff7e747a485c91a1b6052b174b36beb46920",
+        "created": "2025-08-10T16:49:32.584Z",
+        "duration": 7.9398127,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'm sorry man there's never a good time to have to stop catching on fire",
+                        "confidence": 0.9962276,
+                        "words": [
+                            {
+                                "word": "i'm",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.97757363
+                            },
+                            {
+                                "word": "sorry",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.89198536
+                            },
+                            {
+                                "word": "man",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.92367876
+                            },
+                            {
+                                "word": "there's",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.9976208
+                            },
+                            {
+                                "word": "never",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9996153
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.8799999,
+                                "end": 2.96,
+                                "confidence": 0.9920088
+                            },
+                            {
+                                "word": "good",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.9995541
+                            },
+                            {
+                                "word": "time",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.99986756
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.9988586
+                            },
+                            {
+                                "word": "have",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.9933014
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.6799998,
+                                "end": 4.18,
+                                "confidence": 0.997569
+                            },
+                            {
+                                "word": "stop",
+                                "start": 4.64,
+                                "end": 5.04,
+                                "confidence": 0.93903416
+                            },
+                            {
+                                "word": "catching",
+                                "start": 5.04,
+                                "end": 5.44,
+                                "confidence": 0.9944559
+                            },
+                            {
+                                "word": "on",
+                                "start": 5.44,
+                                "end": 5.6,
+                                "confidence": 0.998262
+                            },
+                            {
+                                "word": "fire",
+                                "start": 5.6,
+                                "end": 6.1,
+                                "confidence": 0.9962276
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

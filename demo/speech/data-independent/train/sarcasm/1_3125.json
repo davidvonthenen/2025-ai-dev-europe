@@ -1,0 +1,178 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b0c090e7-60a5-4c84-a9c6-357b578caf4a",
+        "sha256": "2a3817c116f5b0f18cbe67346702e5e17333c1d691c8643ba91d5489bec01c8e",
+        "created": "2025-08-10T17:02:24.909Z",
+        "duration": 5.929375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "so you shall have a new boyfriend by tomorrow morning and you'll have a new girlfriend when you figure out how to build one",
+                        "confidence": 0.99879056,
+                        "words": [
+                            {
+                                "word": "so",
+                                "start": 0.24,
+                                "end": 0.32,
+                                "confidence": 0.9564534
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.6381921
+                            },
+                            {
+                                "word": "shall",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.392589
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.64,
+                                "end": 0.76,
+                                "confidence": 0.99879056
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.76,
+                                "end": 0.88,
+                                "confidence": 0.9992568
+                            },
+                            {
+                                "word": "new",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.998454
+                            },
+                            {
+                                "word": "boyfriend",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.9996772
+                            },
+                            {
+                                "word": "by",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.99903
+                            },
+                            {
+                                "word": "tomorrow",
+                                "start": 1.76,
+                                "end": 2.1599998,
+                                "confidence": 0.99971014
+                            },
+                            {
+                                "word": "morning",
+                                "start": 2.1599998,
+                                "end": 2.48,
+                                "confidence": 0.9347751
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.9993899
+                            },
+                            {
+                                "word": "you'll",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.99953747
+                            },
+                            {
+                                "word": "have",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.9993981
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.04,
+                                "end": 3.12,
+                                "confidence": 0.9993174
+                            },
+                            {
+                                "word": "new",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.9982799
+                            },
+                            {
+                                "word": "girlfriend",
+                                "start": 3.36,
+                                "end": 3.84,
+                                "confidence": 0.9993808
+                            },
+                            {
+                                "word": "when",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.9984611
+                            },
+                            {
+                                "word": "you",
+                                "start": 4.0,
+                                "end": 4.24,
+                                "confidence": 0.99963117
+                            },
+                            {
+                                "word": "figure",
+                                "start": 4.24,
+                                "end": 4.56,
+                                "confidence": 0.99515957
+                            },
+                            {
+                                "word": "out",
+                                "start": 4.56,
+                                "end": 4.72,
+                                "confidence": 0.9983663
+                            },
+                            {
+                                "word": "how",
+                                "start": 4.72,
+                                "end": 4.88,
+                                "confidence": 0.9987098
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.88,
+                                "end": 5.04,
+                                "confidence": 0.99952304
+                            },
+                            {
+                                "word": "build",
+                                "start": 5.04,
+                                "end": 5.3599997,
+                                "confidence": 0.999734
+                            },
+                            {
+                                "word": "one",
+                                "start": 5.3599997,
+                                "end": 5.8599997,
+                                "confidence": 0.9965887
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

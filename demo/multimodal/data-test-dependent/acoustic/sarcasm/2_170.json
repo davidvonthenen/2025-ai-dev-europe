@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "1ccfcb7e-94a2-452e-aba9-7a0b32b81ff7",
+        "sha256": "c7eb6cbe80690eac8c7c966d8244301df071956ae02d6db3c2556c3d9598771d",
+        "created": "2025-08-10T16:46:01.225Z",
+        "duration": 1.4614375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "the british are coming",
+                        "confidence": 0.9962741,
+                        "words": [
+                            {
+                                "word": "the",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9962741
+                            },
+                            {
+                                "word": "british",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9995183
+                            },
+                            {
+                                "word": "are",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99604297
+                            },
+                            {
+                                "word": "coming",
+                                "start": 0.88,
+                                "end": 1.38,
+                                "confidence": 0.8460639
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

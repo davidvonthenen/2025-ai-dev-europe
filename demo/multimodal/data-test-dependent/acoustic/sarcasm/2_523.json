@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ee7dbfed-abb5-483f-b1b7-9152b962bf53",
+        "sha256": "e7b0d0afc0cc4c5435e37a9a26b3a245b29d6ce9e90bdb172cad347b2538c94c",
+        "created": "2025-08-10T16:50:28.131Z",
+        "duration": 4.990875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "joy i'm a headhunter i hook up out of work soviet scientists with rogue third world nations",
+                        "confidence": 0.99586284,
+                        "words": [
+                            {
+                                "word": "joy",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.8012443
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.99763983
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9971324
+                            },
+                            {
+                                "word": "headhunter",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.96734625
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99933547
+                            },
+                            {
+                                "word": "hook",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9985281
+                            },
+                            {
+                                "word": "up",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9892371
+                            },
+                            {
+                                "word": "out",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.9966893
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.99910396
+                            },
+                            {
+                                "word": "work",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.99519783
+                            },
+                            {
+                                "word": "soviet",
+                                "start": 2.32,
+                                "end": 2.8,
+                                "confidence": 0.9660305
+                            },
+                            {
+                                "word": "scientists",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.9336383
+                            },
+                            {
+                                "word": "with",
+                                "start": 3.36,
+                                "end": 3.6,
+                                "confidence": 0.9991429
+                            },
+                            {
+                                "word": "rogue",
+                                "start": 3.6,
+                                "end": 3.9199998,
+                                "confidence": 0.9963133
+                            },
+                            {
+                                "word": "third",
+                                "start": 3.9199998,
+                                "end": 4.16,
+                                "confidence": 0.895163
+                            },
+                            {
+                                "word": "world",
+                                "start": 4.16,
+                                "end": 4.4,
+                                "confidence": 0.99586284
+                            },
+                            {
+                                "word": "nations",
+                                "start": 4.4,
+                                "end": 4.9,
+                                "confidence": 0.9936161
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

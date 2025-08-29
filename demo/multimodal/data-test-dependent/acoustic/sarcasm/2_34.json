@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "59924bc3-5a40-43ce-b4af-a2fe29388618",
+        "sha256": "c4462187c406ef5927e72cfcd994d4d7fdfac79c0d953fe7254e40681ad26d4c",
+        "created": "2025-08-10T16:47:34.028Z",
+        "duration": 4.4335623,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "is it me or have the greetings gone downhill around here",
+                        "confidence": 0.9890468,
+                        "words": [
+                            {
+                                "word": "is",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.53854275
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9985852
+                            },
+                            {
+                                "word": "me",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.99501026
+                            },
+                            {
+                                "word": "or",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.7715019
+                            },
+                            {
+                                "word": "have",
+                                "start": 2.3999999,
+                                "end": 2.48,
+                                "confidence": 0.9880371
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.9969913
+                            },
+                            {
+                                "word": "greetings",
+                                "start": 2.56,
+                                "end": 2.96,
+                                "confidence": 0.9547435
+                            },
+                            {
+                                "word": "gone",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9979894
+                            },
+                            {
+                                "word": "downhill",
+                                "start": 3.1999998,
+                                "end": 3.6799998,
+                                "confidence": 0.98318785
+                            },
+                            {
+                                "word": "around",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.99746513
+                            },
+                            {
+                                "word": "here",
+                                "start": 3.9199998,
+                                "end": 4.42,
+                                "confidence": 0.9890468
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

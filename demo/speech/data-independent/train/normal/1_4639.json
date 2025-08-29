@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d6e666ae-8ec1-424c-bb8e-d040da98c42d",
+        "sha256": "ab5a3df282faf4334c8938df1cd05c80d069ed06e4f9f059ecb2795cbee81574",
+        "created": "2025-08-10T17:16:37.763Z",
+        "duration": 2.8146875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "well i'm just glad you finally found yourself a caper",
+                        "confidence": 0.99554235,
+                        "words": [
+                            {
+                                "word": "well",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9430398
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9984777
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9979049
+                            },
+                            {
+                                "word": "glad",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.99977785
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.99554235
+                            },
+                            {
+                                "word": "finally",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9908913
+                            },
+                            {
+                                "word": "found",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.85227025
+                            },
+                            {
+                                "word": "yourself",
+                                "start": 1.76,
+                                "end": 2.1599998,
+                                "confidence": 0.9993304
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.1599998,
+                                "end": 2.24,
+                                "confidence": 0.9698252
+                            },
+                            {
+                                "word": "caper",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.9797814
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

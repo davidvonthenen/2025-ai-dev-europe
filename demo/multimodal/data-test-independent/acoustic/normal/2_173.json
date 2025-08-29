@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "49a442f4-99d9-428a-ac01-302887af9cf4",
+        "sha256": "6ae8009000408baddc9dcafbe78cf8b24337cb57e5747b0853b22ebc41a22fe7",
+        "created": "2025-08-10T16:55:28.973Z",
+        "duration": 2.58,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "we we had our first fight this morning",
+                        "confidence": 0.9946622,
+                        "words": [
+                            {
+                                "word": "we",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.76674956
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.39999998,
+                                "end": 0.88,
+                                "confidence": 0.982547
+                            },
+                            {
+                                "word": "had",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.8609449
+                            },
+                            {
+                                "word": "our",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.99824286
+                            },
+                            {
+                                "word": "first",
+                                "start": 1.28,
+                                "end": 1.5999999,
+                                "confidence": 0.9946622
+                            },
+                            {
+                                "word": "fight",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.9953566
+                            },
+                            {
+                                "word": "this",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9992872
+                            },
+                            {
+                                "word": "morning",
+                                "start": 2.1599998,
+                                "end": 2.58,
+                                "confidence": 0.96313643
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

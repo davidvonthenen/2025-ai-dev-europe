@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c171ccfd-2c88-4436-a9ca-cdee9c23509c",
+        "sha256": "b80529eb90aaec274ce1ffad93cb38c13d387fa7e3bbeb4c30671409a3177e9e",
+        "created": "2025-08-10T16:43:35.292Z",
+        "duration": 2.4134376,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what was i doing my ben gessara in person",
+                        "confidence": 0.95976156,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.5048538
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.99806577
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9971769
+                            },
+                            {
+                                "word": "doing",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.97526217
+                            },
+                            {
+                                "word": "my",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9632428
+                            },
+                            {
+                                "word": "ben",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.95976156
+                            },
+                            {
+                                "word": "gessara",
+                                "start": 1.4399999,
+                                "end": 1.8399999,
+                                "confidence": 0.49580136
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.56079006
+                            },
+                            {
+                                "word": "person",
+                                "start": 2.08,
+                                "end": 2.4134376,
+                                "confidence": 0.5838548
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a145fd67-c61a-46b0-acd4-fc95cefde92c",
+        "sha256": "f05004d2176b271239537faa190df6ca83fd1ae26d1f1f84e38eb76038d11269",
+        "created": "2025-08-10T16:49:47.619Z",
+        "duration": 2.537375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah yeah that's what you need a good pill",
+                        "confidence": 0.99573183,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.74621713
+                            },
+                            {
+                                "word": "yeah",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.996861
+                            },
+                            {
+                                "word": "that's",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9981045
+                            },
+                            {
+                                "word": "what",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.6187126
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.9927578
+                            },
+                            {
+                                "word": "need",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.8203084
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.28,
+                                "end": 1.36,
+                                "confidence": 0.99839145
+                            },
+                            {
+                                "word": "good",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9996667
+                            },
+                            {
+                                "word": "pill",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.99573183
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

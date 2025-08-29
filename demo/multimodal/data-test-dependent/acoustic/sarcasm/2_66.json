@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4458bf36-c729-42b6-a90e-ce37c9b081aa",
+        "sha256": "584a4964a6eedfbbb3afc060eac0ad4901f1d083c8259c8bd1f5f2f4d8673a8a",
+        "created": "2025-08-10T16:52:50.554Z",
+        "duration": 2.76175,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "nice job joe you're quite the craftsman",
+                        "confidence": 0.9837331,
+                        "words": [
+                            {
+                                "word": "nice",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.5052565
+                            },
+                            {
+                                "word": "job",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9837331
+                            },
+                            {
+                                "word": "joe",
+                                "start": 0.71999997,
+                                "end": 1.1999999,
+                                "confidence": 0.98354125
+                            },
+                            {
+                                "word": "you're",
+                                "start": 1.1999999,
+                                "end": 1.5999999,
+                                "confidence": 0.9741343
+                            },
+                            {
+                                "word": "quite",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.99781764
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9994235
+                            },
+                            {
+                                "word": "craftsman",
+                                "start": 2.08,
+                                "end": 2.58,
+                                "confidence": 0.9868973
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

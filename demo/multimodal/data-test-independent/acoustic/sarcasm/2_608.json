@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ba19e051-fd35-4768-bfbb-1524be437bd0",
+        "sha256": "a78af39d60da0a6db5b011334960c42b63af3de0c3f874ad25b7a78cd7ccaba3",
+        "created": "2025-08-10T16:53:15.207Z",
+        "duration": 4.3175,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you're right by saying nice i'm virtually licking her",
+                        "confidence": 0.9979123,
+                        "words": [
+                            {
+                                "word": "you're",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9887402
+                            },
+                            {
+                                "word": "right",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9426905
+                            },
+                            {
+                                "word": "by",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9939891
+                            },
+                            {
+                                "word": "saying",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9984932
+                            },
+                            {
+                                "word": "nice",
+                                "start": 1.36,
+                                "end": 1.76,
+                                "confidence": 0.9821595
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.9979123
+                            },
+                            {
+                                "word": "virtually",
+                                "start": 1.92,
+                                "end": 2.3999999,
+                                "confidence": 0.99814427
+                            },
+                            {
+                                "word": "licking",
+                                "start": 2.3999999,
+                                "end": 2.72,
+                                "confidence": 0.99813545
+                            },
+                            {
+                                "word": "her",
+                                "start": 2.72,
+                                "end": 3.22,
+                                "confidence": 0.99804616
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

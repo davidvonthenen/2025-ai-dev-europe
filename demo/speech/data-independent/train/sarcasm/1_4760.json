@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ebf2a369-8727-4234-b849-54886accd5e4",
+        "sha256": "2375bf9b043d9e6a9585ae92a6d9ff9c17a66a50ac4f7fd088b1bb9679bfd7cf",
+        "created": "2025-08-10T17:04:42.133Z",
+        "duration": 2.8146875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "in the bedrooms of ten year old girls where they",
+                        "confidence": 0.98680604,
+                        "words": [
+                            {
+                                "word": "in",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.33633202
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.98680604
+                            },
+                            {
+                                "word": "bedrooms",
+                                "start": 0.64,
+                                "end": 1.04,
+                                "confidence": 0.98080254
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.99067885
+                            },
+                            {
+                                "word": "ten",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9898784
+                            },
+                            {
+                                "word": "year",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9890302
+                            },
+                            {
+                                "word": "old",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.98918533
+                            },
+                            {
+                                "word": "girls",
+                                "start": 1.76,
+                                "end": 2.24,
+                                "confidence": 0.9784696
+                            },
+                            {
+                                "word": "where",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.7615228
+                            },
+                            {
+                                "word": "they",
+                                "start": 2.48,
+                                "end": 2.8146875,
+                                "confidence": 0.9676837
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

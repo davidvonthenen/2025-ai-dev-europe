@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8feac300-d22a-44de-b5fe-b908d34be9b3",
+        "sha256": "d8b91e1cf80d3b7fe8ed58755ea5a8967b456c376033648a4f017348f02db123",
+        "created": "2025-08-10T16:46:09.258Z",
+        "duration": 4.2866874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "why because she can sing and play guitar and do both at the same time",
+                        "confidence": 0.9977851,
+                        "words": [
+                            {
+                                "word": "why",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.66220903
+                            },
+                            {
+                                "word": "because",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.91859496
+                            },
+                            {
+                                "word": "she",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9960938
+                            },
+                            {
+                                "word": "can",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9977851
+                            },
+                            {
+                                "word": "sing",
+                                "start": 0.79999995,
+                                "end": 1.12,
+                                "confidence": 0.999424
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.98084587
+                            },
+                            {
+                                "word": "play",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9996178
+                            },
+                            {
+                                "word": "guitar",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.99653196
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.7483984
+                            },
+                            {
+                                "word": "do",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.99953365
+                            },
+                            {
+                                "word": "both",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.9998247
+                            },
+                            {
+                                "word": "at",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.99877816
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.8,
+                                "end": 2.8799999,
+                                "confidence": 0.9995209
+                            },
+                            {
+                                "word": "same",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.99970776
+                            },
+                            {
+                                "word": "time",
+                                "start": 3.12,
+                                "end": 3.62,
+                                "confidence": 0.8606396
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

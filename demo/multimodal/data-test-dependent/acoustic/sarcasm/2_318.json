@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2f0c63ca-8c61-46b7-bbe4-d9ddc8130179",
+        "sha256": "6cdc36f13b07f476afcfa69efbeaaddd9d247e7667bef627fb02a8b25848404e",
+        "created": "2025-08-10T16:50:14.867Z",
+        "duration": 1.5346875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "is it not pain free",
+                        "confidence": 0.95647436,
+                        "words": [
+                            {
+                                "word": "is",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.5047548
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.8934809
+                            },
+                            {
+                                "word": "not",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.95647436
+                            },
+                            {
+                                "word": "pain",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99289906
+                            },
+                            {
+                                "word": "free",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.99870455
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

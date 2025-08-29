@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "35acf714-a6e2-46b5-9349-cff6471b3a4e",
+        "sha256": "8b31faf76dfcb42b56c1a7cc3943046872680f54f2b213a1e9ec6ea915e9bb8c",
+        "created": "2025-08-10T16:58:19.718Z",
+        "duration": 0.8946875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "mad at us anymore",
+                        "confidence": 0.99465704,
+                        "words": [
+                            {
+                                "word": "mad",
+                                "start": 0.0,
+                                "end": 0.22367187,
+                                "confidence": 0.73617876
+                            },
+                            {
+                                "word": "at",
+                                "start": 0.22367187,
+                                "end": 0.44734374,
+                                "confidence": 0.99824023
+                            },
+                            {
+                                "word": "us",
+                                "start": 0.44734374,
+                                "end": 0.6710156,
+                                "confidence": 0.99465704
+                            },
+                            {
+                                "word": "anymore",
+                                "start": 0.6710156,
+                                "end": 0.8946875,
+                                "confidence": 0.98475504
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

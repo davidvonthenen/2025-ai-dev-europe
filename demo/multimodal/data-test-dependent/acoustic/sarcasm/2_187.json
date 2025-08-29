@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "698cd8d7-141c-43c6-bf4f-9cf4eb169301",
+        "sha256": "b87fadf07537a66efa4b2b0b8fb9e6da5161ee5b2696f1dc5b0f3b65d333cdaf",
+        "created": "2025-08-10T16:53:03.612Z",
+        "duration": 4.50325,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "funny because i was thinking you look more like joey tribbiani man slash woman",
+                        "confidence": 0.98727334,
+                        "words": [
+                            {
+                                "word": "funny",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9996228
+                            },
+                            {
+                                "word": "because",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.80298513
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.9982652
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.56,
+                                "end": 0.71999997,
+                                "confidence": 0.98908174
+                            },
+                            {
+                                "word": "thinking",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9955362
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.8072262
+                            },
+                            {
+                                "word": "look",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9105525
+                            },
+                            {
+                                "word": "more",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.99669504
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99786735
+                            },
+                            {
+                                "word": "joey",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.7617923
+                            },
+                            {
+                                "word": "tribbiani",
+                                "start": 1.76,
+                                "end": 2.26,
+                                "confidence": 0.9728257
+                            },
+                            {
+                                "word": "man",
+                                "start": 3.04,
+                                "end": 3.36,
+                                "confidence": 0.6585117
+                            },
+                            {
+                                "word": "slash",
+                                "start": 3.36,
+                                "end": 3.6799998,
+                                "confidence": 0.98727334
+                            },
+                            {
+                                "word": "woman",
+                                "start": 3.6799998,
+                                "end": 4.18,
+                                "confidence": 0.9840254
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

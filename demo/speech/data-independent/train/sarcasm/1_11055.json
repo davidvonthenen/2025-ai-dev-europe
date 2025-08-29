@@ -1,0 +1,214 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "9a940197-f8b9-411a-b02b-7732338c9681",
+        "sha256": "7c291a59c96d377c9383884dedc02c90f9db22edc7bf42dd64866973eeb22c9c",
+        "created": "2025-08-10T17:07:04.325Z",
+        "duration": 11.049375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "that's a good question apparently someone was being awfully flirty while not wearing their engagement ring causing another someone to show up here thinking the first someone might be available",
+                        "confidence": 0.9994616,
+                        "words": [
+                            {
+                                "word": "that's",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.9871955
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9995634
+                            },
+                            {
+                                "word": "good",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99971336
+                            },
+                            {
+                                "word": "question",
+                                "start": 0.71999997,
+                                "end": 1.22,
+                                "confidence": 0.9993244
+                            },
+                            {
+                                "word": "apparently",
+                                "start": 3.28,
+                                "end": 3.78,
+                                "confidence": 0.953882
+                            },
+                            {
+                                "word": "someone",
+                                "start": 4.08,
+                                "end": 4.56,
+                                "confidence": 0.99904567
+                            },
+                            {
+                                "word": "was",
+                                "start": 4.56,
+                                "end": 4.72,
+                                "confidence": 0.99936205
+                            },
+                            {
+                                "word": "being",
+                                "start": 4.72,
+                                "end": 4.96,
+                                "confidence": 0.9995427
+                            },
+                            {
+                                "word": "awfully",
+                                "start": 4.96,
+                                "end": 5.44,
+                                "confidence": 0.9993019
+                            },
+                            {
+                                "word": "flirty",
+                                "start": 5.44,
+                                "end": 5.8399997,
+                                "confidence": 0.99997544
+                            },
+                            {
+                                "word": "while",
+                                "start": 5.8399997,
+                                "end": 6.0,
+                                "confidence": 0.98747224
+                            },
+                            {
+                                "word": "not",
+                                "start": 6.0,
+                                "end": 6.16,
+                                "confidence": 0.99935085
+                            },
+                            {
+                                "word": "wearing",
+                                "start": 6.16,
+                                "end": 6.48,
+                                "confidence": 0.9997378
+                            },
+                            {
+                                "word": "their",
+                                "start": 6.48,
+                                "end": 6.64,
+                                "confidence": 0.99825126
+                            },
+                            {
+                                "word": "engagement",
+                                "start": 6.64,
+                                "end": 7.14,
+                                "confidence": 0.99991345
+                            },
+                            {
+                                "word": "ring",
+                                "start": 7.2,
+                                "end": 7.44,
+                                "confidence": 0.8813871
+                            },
+                            {
+                                "word": "causing",
+                                "start": 7.44,
+                                "end": 7.7599998,
+                                "confidence": 0.99929523
+                            },
+                            {
+                                "word": "another",
+                                "start": 7.7599998,
+                                "end": 8.08,
+                                "confidence": 0.99984
+                            },
+                            {
+                                "word": "someone",
+                                "start": 8.08,
+                                "end": 8.4,
+                                "confidence": 0.9994616
+                            },
+                            {
+                                "word": "to",
+                                "start": 8.4,
+                                "end": 8.559999,
+                                "confidence": 0.9996032
+                            },
+                            {
+                                "word": "show",
+                                "start": 8.559999,
+                                "end": 8.72,
+                                "confidence": 0.99974746
+                            },
+                            {
+                                "word": "up",
+                                "start": 8.72,
+                                "end": 8.8,
+                                "confidence": 0.99968445
+                            },
+                            {
+                                "word": "here",
+                                "start": 8.8,
+                                "end": 9.04,
+                                "confidence": 0.7503718
+                            },
+                            {
+                                "word": "thinking",
+                                "start": 9.04,
+                                "end": 9.28,
+                                "confidence": 0.9992453
+                            },
+                            {
+                                "word": "the",
+                                "start": 9.28,
+                                "end": 9.44,
+                                "confidence": 0.9959698
+                            },
+                            {
+                                "word": "first",
+                                "start": 9.44,
+                                "end": 9.599999,
+                                "confidence": 0.99965715
+                            },
+                            {
+                                "word": "someone",
+                                "start": 9.599999,
+                                "end": 10.0,
+                                "confidence": 0.9995154
+                            },
+                            {
+                                "word": "might",
+                                "start": 10.0,
+                                "end": 10.16,
+                                "confidence": 0.9998348
+                            },
+                            {
+                                "word": "be",
+                                "start": 10.16,
+                                "end": 10.32,
+                                "confidence": 0.99976367
+                            },
+                            {
+                                "word": "available",
+                                "start": 10.32,
+                                "end": 10.82,
+                                "confidence": 0.9983319
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

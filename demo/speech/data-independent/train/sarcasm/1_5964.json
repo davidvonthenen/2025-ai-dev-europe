@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "79f7120a-2930-41d2-93b9-559c8ac15d5a",
+        "sha256": "61b83a8b38e96663e1acbc47761247094e227e72aa4a9cb034debd76df8c55be",
+        "created": "2025-08-10T17:02:42.304Z",
+        "duration": 2.0466876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "smart whispers of the deaf chick can't you",
+                        "confidence": 0.96652323,
+                        "words": [
+                            {
+                                "word": "smart",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.7707098
+                            },
+                            {
+                                "word": "whispers",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.96652323
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.04,
+                                "end": 1.12,
+                                "confidence": 0.85111845
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.12,
+                                "end": 1.1999999,
+                                "confidence": 0.99183524
+                            },
+                            {
+                                "word": "deaf",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.7938405
+                            },
+                            {
+                                "word": "chick",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.61842597
+                            },
+                            {
+                                "word": "can't",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9903886
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.8399999,
+                                "end": 2.0466876,
+                                "confidence": 0.97564316
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

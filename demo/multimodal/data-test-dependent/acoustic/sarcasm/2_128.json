@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "64ac0c87-293b-4b85-b7da-9b39bbe0ed1b",
+        "sha256": "1c338ae8ea37b2a7c81b92554b5f10c40082955cd7941af3d82ee0e8cc27e6ee",
+        "created": "2025-08-10T16:47:27.480Z",
+        "duration": 2.4946876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you're building a post office",
+                        "confidence": 0.9900879,
+                        "words": [
+                            {
+                                "word": "you're",
+                                "start": 0.0,
+                                "end": 0.32,
+                                "confidence": 0.85825896
+                            },
+                            {
+                                "word": "building",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99956816
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9987149
+                            },
+                            {
+                                "word": "post",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9900879
+                            },
+                            {
+                                "word": "office",
+                                "start": 1.04,
+                                "end": 1.54,
+                                "confidence": 0.93455243
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "98cb0715-0526-4f39-939f-49ddfacc5ffe",
+        "sha256": "49cb95c6c24936e168e295ad006c11b8b1de05abbd4cfeb438c87ccf4d675f47",
+        "created": "2025-08-10T17:08:18.633Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "sheldon if you don't like this stuff let's just go next door and build her a bear",
+                        "confidence": 0.998543,
+                        "words": [
+                            {
+                                "word": "sheldon",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.81906676
+                            },
+                            {
+                                "word": "if",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.99838257
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.64,
+                                "end": 0.71999997,
+                                "confidence": 0.9991799
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.999914
+                            },
+                            {
+                                "word": "like",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9993808
+                            },
+                            {
+                                "word": "this",
+                                "start": 1.12,
+                                "end": 1.1999999,
+                                "confidence": 0.9242363
+                            },
+                            {
+                                "word": "stuff",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99241763
+                            },
+                            {
+                                "word": "let's",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99885887
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.998543
+                            },
+                            {
+                                "word": "go",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.99968314
+                            },
+                            {
+                                "word": "next",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.99897313
+                            },
+                            {
+                                "word": "door",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.99322814
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.98969775
+                            },
+                            {
+                                "word": "build",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.99934596
+                            },
+                            {
+                                "word": "her",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9990792
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.8799999,
+                                "end": 2.96,
+                                "confidence": 0.99074286
+                            },
+                            {
+                                "word": "bear",
+                                "start": 2.96,
+                                "end": 3.46,
+                                "confidence": 0.99565905
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "403a861b-91cb-4dc0-a90a-1d0c1f838776",
+        "sha256": "467c17ee7c5dad60d87e7bb517409d165eef5bceb47a1ce559554d9b9d354fdb",
+        "created": "2025-08-10T16:49:01.229Z",
+        "duration": 4.71225,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you know some might find it amusing i myself find it regular",
+                        "confidence": 0.99458367,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.9461396
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.9621874
+                            },
+                            {
+                                "word": "some",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.990285
+                            },
+                            {
+                                "word": "might",
+                                "start": 0.39999998,
+                                "end": 0.59999996,
+                                "confidence": 0.9967152
+                            },
+                            {
+                                "word": "find",
+                                "start": 0.59999996,
+                                "end": 0.79999995,
+                                "confidence": 0.9990589
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.99458367
+                            },
+                            {
+                                "word": "amusing",
+                                "start": 1.04,
+                                "end": 1.54,
+                                "confidence": 0.93478996
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.76,
+                                "end": 2.08,
+                                "confidence": 0.9988973
+                            },
+                            {
+                                "word": "myself",
+                                "start": 2.08,
+                                "end": 2.56,
+                                "confidence": 0.5344432
+                            },
+                            {
+                                "word": "find",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.96267706
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.9965257
+                            },
+                            {
+                                "word": "regular",
+                                "start": 2.96,
+                                "end": 3.46,
+                                "confidence": 0.99546134
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "90393bc8-e743-49a8-b99c-86813d9bf993",
+        "sha256": "f0f7db11c1e307429a0a775b2ea700184862fbfa79095ee9d02b7fe734356a81",
+        "created": "2025-08-10T17:01:59.020Z",
+        "duration": 4.692,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and they're all either boring or annoying or you know can't stop staring at the ladies",
+                        "confidence": 0.99619484,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.0,
+                                "end": 0.08,
+                                "confidence": 0.4414714
+                            },
+                            {
+                                "word": "they're",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.9933584
+                            },
+                            {
+                                "word": "all",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99835986
+                            },
+                            {
+                                "word": "either",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.99600476
+                            },
+                            {
+                                "word": "boring",
+                                "start": 1.1999999,
+                                "end": 1.68,
+                                "confidence": 0.9790388
+                            },
+                            {
+                                "word": "or",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.90238965
+                            },
+                            {
+                                "word": "annoying",
+                                "start": 2.0,
+                                "end": 2.48,
+                                "confidence": 0.999223
+                            },
+                            {
+                                "word": "or",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.91165495
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.72,
+                                "end": 2.8,
+                                "confidence": 0.9968845
+                            },
+                            {
+                                "word": "know",
+                                "start": 2.8,
+                                "end": 3.12,
+                                "confidence": 0.99619484
+                            },
+                            {
+                                "word": "can't",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.99424547
+                            },
+                            {
+                                "word": "stop",
+                                "start": 3.36,
+                                "end": 3.6,
+                                "confidence": 0.9995524
+                            },
+                            {
+                                "word": "staring",
+                                "start": 3.6,
+                                "end": 3.84,
+                                "confidence": 0.9978676
+                            },
+                            {
+                                "word": "at",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.99921834
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.0,
+                                "end": 4.08,
+                                "confidence": 0.9991856
+                            },
+                            {
+                                "word": "ladies",
+                                "start": 4.08,
+                                "end": 4.58,
+                                "confidence": 0.98823404
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

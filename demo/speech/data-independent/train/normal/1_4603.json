@@ -1,0 +1,202 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b1720109-f1cc-4301-be07-3eff53aab3d3",
+        "sha256": "bc2c97f7df50ff35563d66d2bcd4f667c3cbde44377de9a9c9bfc0307329c56a",
+        "created": "2025-08-10T17:15:04.403Z",
+        "duration": 7.636,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "is it possible that she was going for your cheek and you moved and she accidentally got lip that happens with me and my mom all the time",
+                        "confidence": 0.9978829,
+                        "words": [
+                            {
+                                "word": "is",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.8023109
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.993789
+                            },
+                            {
+                                "word": "possible",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.99934703
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9976192
+                            },
+                            {
+                                "word": "she",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9979962
+                            },
+                            {
+                                "word": "was",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99916184
+                            },
+                            {
+                                "word": "going",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.99501723
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.99556905
+                            },
+                            {
+                                "word": "your",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9963846
+                            },
+                            {
+                                "word": "cheek",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.9985876
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.54222065
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.9986891
+                            },
+                            {
+                                "word": "moved",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.99388134
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.8916927
+                            },
+                            {
+                                "word": "she",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.9986871
+                            },
+                            {
+                                "word": "accidentally",
+                                "start": 3.28,
+                                "end": 3.78,
+                                "confidence": 0.99784136
+                            },
+                            {
+                                "word": "got",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.99843377
+                            },
+                            {
+                                "word": "lip",
+                                "start": 4.08,
+                                "end": 4.58,
+                                "confidence": 0.79677606
+                            },
+                            {
+                                "word": "that",
+                                "start": 5.12,
+                                "end": 5.3599997,
+                                "confidence": 0.86226475
+                            },
+                            {
+                                "word": "happens",
+                                "start": 5.3599997,
+                                "end": 5.68,
+                                "confidence": 0.997736
+                            },
+                            {
+                                "word": "with",
+                                "start": 5.68,
+                                "end": 5.8399997,
+                                "confidence": 0.9988426
+                            },
+                            {
+                                "word": "me",
+                                "start": 5.8399997,
+                                "end": 6.0,
+                                "confidence": 0.99926466
+                            },
+                            {
+                                "word": "and",
+                                "start": 6.0,
+                                "end": 6.08,
+                                "confidence": 0.9979826
+                            },
+                            {
+                                "word": "my",
+                                "start": 6.08,
+                                "end": 6.24,
+                                "confidence": 0.9982383
+                            },
+                            {
+                                "word": "mom",
+                                "start": 6.24,
+                                "end": 6.56,
+                                "confidence": 0.9978829
+                            },
+                            {
+                                "word": "all",
+                                "start": 6.56,
+                                "end": 6.72,
+                                "confidence": 0.99907434
+                            },
+                            {
+                                "word": "the",
+                                "start": 6.72,
+                                "end": 6.7999997,
+                                "confidence": 0.9965011
+                            },
+                            {
+                                "word": "time",
+                                "start": 6.7999997,
+                                "end": 7.2999997,
+                                "confidence": 0.99870884
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "10fedd22-8c6c-44e8-b8f4-79201d10ae52",
+        "sha256": "bb3acfe0ad518f8951f2df5d2750ea7bef60632b6d3197f5faafc4df8544902e",
+        "created": "2025-08-10T17:16:25.935Z",
+        "duration": 4.1085,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "that sounds a little funny to an american ear",
+                        "confidence": 0.9983876,
+                        "words": [
+                            {
+                                "word": "that",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.93367493
+                            },
+                            {
+                                "word": "sounds",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.93090826
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.9940456
+                            },
+                            {
+                                "word": "little",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.9998703
+                            },
+                            {
+                                "word": "funny",
+                                "start": 2.56,
+                                "end": 2.8799999,
+                                "confidence": 0.99978036
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.9986986
+                            },
+                            {
+                                "word": "an",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.9993895
+                            },
+                            {
+                                "word": "american",
+                                "start": 3.1999998,
+                                "end": 3.6799998,
+                                "confidence": 0.9983876
+                            },
+                            {
+                                "word": "ear",
+                                "start": 3.6799998,
+                                "end": 4.1085,
+                                "confidence": 0.96764195
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

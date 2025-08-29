@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d9442a17-8f02-4f58-8650-25136ae444d3",
+        "sha256": "c0a94b94a03e547eb05df68fc878f37031a19b09f99664aab8fbb424fc0ceeb0",
+        "created": "2025-08-10T16:45:51.560Z",
+        "duration": 2.1106875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "if you wanna put a label on",
+                        "confidence": 0.99050504,
+                        "words": [
+                            {
+                                "word": "if",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.46592766
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.990153
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 0.24,
+                                "end": 0.355,
+                                "confidence": 0.744117
+                            },
+                            {
+                                "word": "put",
+                                "start": 0.355,
+                                "end": 0.46999997,
+                                "confidence": 0.9952532
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.46999997,
+                                "end": 0.71999997,
+                                "confidence": 0.998621
+                            },
+                            {
+                                "word": "label",
+                                "start": 0.71999997,
+                                "end": 0.96999997,
+                                "confidence": 0.99969876
+                            },
+                            {
+                                "word": "on",
+                                "start": 0.96999997,
+                                "end": 1.47,
+                                "confidence": 0.99050504
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

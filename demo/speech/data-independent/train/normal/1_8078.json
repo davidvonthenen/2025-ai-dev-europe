@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "fa8cc362-c000-4189-bec9-1f6b12312704",
+        "sha256": "846d300b1ef1fcb61a0cf88d5562d21884ebe18e0c3fb9fe04b7aaf06169d8b7",
+        "created": "2025-08-10T17:20:07.397Z",
+        "duration": 2.345375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "me you're not jewish that's how they get you",
+                        "confidence": 0.9961194,
+                        "words": [
+                            {
+                                "word": "me",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.58724916
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.24,
+                                "end": 0.32,
+                                "confidence": 0.9961194
+                            },
+                            {
+                                "word": "not",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9997036
+                            },
+                            {
+                                "word": "jewish",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.966173
+                            },
+                            {
+                                "word": "that's",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.99672216
+                            },
+                            {
+                                "word": "how",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.9983884
+                            },
+                            {
+                                "word": "they",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9453672
+                            },
+                            {
+                                "word": "get",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99661344
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.5999999,
+                                "end": 2.1,
+                                "confidence": 0.9845199
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

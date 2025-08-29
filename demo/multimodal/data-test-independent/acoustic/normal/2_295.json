@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "63c97f9d-1df3-40d3-b63c-c2e2c1102c6a",
+        "sha256": "aac30749e5f860026050561c296d515d7810cf58b1318834bdd45854a9d46266",
+        "created": "2025-08-10T16:57:47.462Z",
+        "duration": 1.9826875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "nobody sees the king",
+                        "confidence": 0.9975089,
+                        "words": [
+                            {
+                                "word": "nobody",
+                                "start": 0.24,
+                                "end": 0.74,
+                                "confidence": 0.9856021
+                            },
+                            {
+                                "word": "sees",
+                                "start": 0.88,
+                                "end": 1.28,
+                                "confidence": 0.9975089
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9995459
+                            },
+                            {
+                                "word": "king",
+                                "start": 1.52,
+                                "end": 1.9826875,
+                                "confidence": 0.99696314
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

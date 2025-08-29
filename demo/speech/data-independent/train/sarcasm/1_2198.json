@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c6095481-0084-4f2f-8353-6cfed0e50bbe",
+        "sha256": "5a9dab2d7614a8337e6a7c8c25118c31867ec1ebb9f1cfb9a92136f682f140fd",
+        "created": "2025-08-10T17:03:25.468Z",
+        "duration": 6.036,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "space three hours eleven minutes plus however long it takes to conclude this fairly pointless conversation",
+                        "confidence": 0.9980107,
+                        "words": [
+                            {
+                                "word": "space",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.31034288
+                            },
+                            {
+                                "word": "three",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.96163166
+                            },
+                            {
+                                "word": "hours",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.99922395
+                            },
+                            {
+                                "word": "eleven",
+                                "start": 0.79999995,
+                                "end": 1.12,
+                                "confidence": 0.8520931
+                            },
+                            {
+                                "word": "minutes",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.7085198
+                            },
+                            {
+                                "word": "plus",
+                                "start": 1.52,
+                                "end": 1.92,
+                                "confidence": 0.57125235
+                            },
+                            {
+                                "word": "however",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.64739776
+                            },
+                            {
+                                "word": "long",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.9950525
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.9990251
+                            },
+                            {
+                                "word": "takes",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9990239
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.8,
+                                "end": 2.8799999,
+                                "confidence": 0.99872524
+                            },
+                            {
+                                "word": "conclude",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.9980107
+                            },
+                            {
+                                "word": "this",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.9992742
+                            },
+                            {
+                                "word": "fairly",
+                                "start": 3.36,
+                                "end": 3.6799998,
+                                "confidence": 0.9989153
+                            },
+                            {
+                                "word": "pointless",
+                                "start": 3.6799998,
+                                "end": 4.08,
+                                "confidence": 0.9992205
+                            },
+                            {
+                                "word": "conversation",
+                                "start": 4.08,
+                                "end": 4.58,
+                                "confidence": 0.99517715
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

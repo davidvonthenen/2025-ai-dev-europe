@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "026ce9b4-06b6-4f45-b316-989b7fdce59c",
+        "sha256": "8f281e5950db10efec920a0ce6d65c27d94dede7ad4f058074fb3440b74cd542",
+        "created": "2025-08-10T16:43:37.194Z",
+        "duration": 3.0868125,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no i'm worried she might be phil rizzuto",
+                        "confidence": 0.99618965,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.99428105
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.99842453
+                            },
+                            {
+                                "word": "worried",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99909294
+                            },
+                            {
+                                "word": "she",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9431481
+                            },
+                            {
+                                "word": "might",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9997284
+                            },
+                            {
+                                "word": "be",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99618965
+                            },
+                            {
+                                "word": "phil",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9333348
+                            },
+                            {
+                                "word": "rizzuto",
+                                "start": 1.76,
+                                "end": 2.26,
+                                "confidence": 0.7807178
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

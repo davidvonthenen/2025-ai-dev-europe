@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ca2e240e-2af3-4f53-aee8-d3277aafb836",
+        "sha256": "df03ea4355ff68c737e239d9030d18853c052662ba3e9f37033505011f3acef0",
+        "created": "2025-08-10T16:55:37.981Z",
+        "duration": 1.0866874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "let me see the ring great",
+                        "confidence": 0.99440104,
+                        "words": [
+                            {
+                                "word": "let",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.6551226
+                            },
+                            {
+                                "word": "me",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.99907315
+                            },
+                            {
+                                "word": "see",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.99827147
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99440104
+                            },
+                            {
+                                "word": "ring",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.90573585
+                            },
+                            {
+                                "word": "great",
+                                "start": 0.71999997,
+                                "end": 1.0866874,
+                                "confidence": 0.83698726
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

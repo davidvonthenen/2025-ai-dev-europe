@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "cd383d2d-4698-4507-a8db-402b44496288",
+        "sha256": "7828ef6752db981aada0aeb8de41002e7ae039b2d65235e1fc82caa40dd93771",
+        "created": "2025-08-10T16:55:24.135Z",
+        "duration": 7.828,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "hi joey hey well well look what you brought",
+                        "confidence": 0.9832376,
+                        "words": [
+                            {
+                                "word": "hi",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9431464
+                            },
+                            {
+                                "word": "joey",
+                                "start": 0.39999998,
+                                "end": 0.9,
+                                "confidence": 0.9841033
+                            },
+                            {
+                                "word": "hey",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.9832376
+                            },
+                            {
+                                "word": "well",
+                                "start": 4.56,
+                                "end": 4.88,
+                                "confidence": 0.8026628
+                            },
+                            {
+                                "word": "well",
+                                "start": 4.88,
+                                "end": 5.38,
+                                "confidence": 0.87225163
+                            },
+                            {
+                                "word": "look",
+                                "start": 6.16,
+                                "end": 6.48,
+                                "confidence": 0.99293137
+                            },
+                            {
+                                "word": "what",
+                                "start": 6.48,
+                                "end": 6.64,
+                                "confidence": 0.99573743
+                            },
+                            {
+                                "word": "you",
+                                "start": 6.64,
+                                "end": 7.04,
+                                "confidence": 0.99496764
+                            },
+                            {
+                                "word": "brought",
+                                "start": 7.04,
+                                "end": 7.54,
+                                "confidence": 0.9643513
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

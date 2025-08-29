@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "11ea4cf8-16c4-415e-89ff-13e40a84f938",
+        "sha256": "68c92101ec47012a00432b6289ac5fb08f616c97726e4efa73094d7f9375263f",
+        "created": "2025-08-10T17:20:04.631Z",
+        "duration": 4.073375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'm sorry sheldon bought a loom and learned how to weave",
+                        "confidence": 0.9905467,
+                        "words": [
+                            {
+                                "word": "i'm",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9887524
+                            },
+                            {
+                                "word": "sorry",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.9180145
+                            },
+                            {
+                                "word": "sheldon",
+                                "start": 1.04,
+                                "end": 1.52,
+                                "confidence": 0.9862303
+                            },
+                            {
+                                "word": "bought",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9905467
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.9982951
+                            },
+                            {
+                                "word": "loom",
+                                "start": 1.92,
+                                "end": 2.32,
+                                "confidence": 0.9995008
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99277765
+                            },
+                            {
+                                "word": "learned",
+                                "start": 2.48,
+                                "end": 2.8,
+                                "confidence": 0.9821004
+                            },
+                            {
+                                "word": "how",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.99853325
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.9996069
+                            },
+                            {
+                                "word": "weave",
+                                "start": 3.1999998,
+                                "end": 3.6999998,
+                                "confidence": 0.94896626
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

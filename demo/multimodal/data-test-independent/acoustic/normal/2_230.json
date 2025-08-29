@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e1ee69a9-c6f3-4e48-b9b1-9807d9218036",
+        "sha256": "22bf0cfb722dd6677e9a45ab8ae356c5cc97678809be992d468d7b20f7aff63a",
+        "created": "2025-08-10T17:01:40.461Z",
+        "duration": 4.1586876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay janice janice you gotta give me janice that wasn't about being picky",
+                        "confidence": 0.9955836,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.87251496
+                            },
+                            {
+                                "word": "janice",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.95807475
+                            },
+                            {
+                                "word": "janice",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.91071564
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9955836
+                            },
+                            {
+                                "word": "gotta",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.96055967
+                            },
+                            {
+                                "word": "give",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9355547
+                            },
+                            {
+                                "word": "me",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.9994899
+                            },
+                            {
+                                "word": "janice",
+                                "start": 2.48,
+                                "end": 2.8799999,
+                                "confidence": 0.96617764
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.99947697
+                            },
+                            {
+                                "word": "wasn't",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.9993038
+                            },
+                            {
+                                "word": "about",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.9995436
+                            },
+                            {
+                                "word": "being",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.9980427
+                            },
+                            {
+                                "word": "picky",
+                                "start": 3.6799998,
+                                "end": 4.1586876,
+                                "confidence": 0.9988863
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

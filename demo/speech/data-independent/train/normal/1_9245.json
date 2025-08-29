@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e9f6af9a-105e-4365-a762-0c8392dafc88",
+        "sha256": "85e8b79cb7ebac9e251bc0a51cdd2ee5029bb5258d4409aaff2ee740b96339d8",
+        "created": "2025-08-10T17:14:04.566Z",
+        "duration": 4.329375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "can we talk about something else do you know that i yodel",
+                        "confidence": 0.99813986,
+                        "words": [
+                            {
+                                "word": "can",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9879373
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.97261703
+                            },
+                            {
+                                "word": "talk",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9989988
+                            },
+                            {
+                                "word": "about",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9991208
+                            },
+                            {
+                                "word": "something",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9992914
+                            },
+                            {
+                                "word": "else",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.92475516
+                            },
+                            {
+                                "word": "do",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.76243895
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.99813986
+                            },
+                            {
+                                "word": "know",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.9994634
+                            },
+                            {
+                                "word": "that",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.99868506
+                            },
+                            {
+                                "word": "i",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.99756217
+                            },
+                            {
+                                "word": "yodel",
+                                "start": 3.52,
+                                "end": 4.02,
+                                "confidence": 0.9935784
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

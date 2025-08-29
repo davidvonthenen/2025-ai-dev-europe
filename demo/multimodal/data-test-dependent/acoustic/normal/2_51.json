@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b3502ced-2c77-4542-be7d-861ff345cbcd",
+        "sha256": "82a39a13cb209c3cfb359c8c003807445cdb8d21435b646386e76047754f87ab",
+        "created": "2025-08-10T16:55:32.208Z",
+        "duration": 2.793375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "your little breakfast adventure with angela del vecchio",
+                        "confidence": 0.99398994,
+                        "words": [
+                            {
+                                "word": "your",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.86027783
+                            },
+                            {
+                                "word": "little",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99398994
+                            },
+                            {
+                                "word": "breakfast",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.99804807
+                            },
+                            {
+                                "word": "adventure",
+                                "start": 0.88,
+                                "end": 1.28,
+                                "confidence": 0.99718827
+                            },
+                            {
+                                "word": "with",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9961687
+                            },
+                            {
+                                "word": "angela",
+                                "start": 1.52,
+                                "end": 1.92,
+                                "confidence": 0.9836464
+                            },
+                            {
+                                "word": "del",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.52115494
+                            },
+                            {
+                                "word": "vecchio",
+                                "start": 2.1599998,
+                                "end": 2.6599998,
+                                "confidence": 0.8455228
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

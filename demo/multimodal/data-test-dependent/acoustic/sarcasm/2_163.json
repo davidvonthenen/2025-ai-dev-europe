@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ecd3600e-d0a3-40c7-bf79-54a695288df8",
+        "sha256": "9d8479e4839f4551b57184f82f0d9a048d63ae7788bbc7fe6a1786c7ba7a4b39",
+        "created": "2025-08-10T16:45:29.398Z",
+        "duration": 3.028,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what i just can't watch it's too scary",
+                        "confidence": 0.994117,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.76454973
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9908947
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9902969
+                            },
+                            {
+                                "word": "can't",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9995285
+                            },
+                            {
+                                "word": "watch",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.93689835
+                            },
+                            {
+                                "word": "it's",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9969406
+                            },
+                            {
+                                "word": "too",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.994117
+                            },
+                            {
+                                "word": "scary",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.9958782
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

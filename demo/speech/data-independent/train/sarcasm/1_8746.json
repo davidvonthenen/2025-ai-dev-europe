@@ -1,0 +1,220 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "42fc994b-a739-4e5a-a118-426393763ce8",
+        "sha256": "276a1d9b9ed64ab67bd26d8d999f97d02a7a4359a460336f7d6c22e018125333",
+        "created": "2025-08-10T17:08:56.610Z",
+        "duration": 8.041375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i enjoyed it when you told me i was going to be losing my virginity i didn't think you meant showing me raiders of the lost ark for the first time",
+                        "confidence": 0.99756145,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.98275626
+                            },
+                            {
+                                "word": "enjoyed",
+                                "start": 0.64,
+                                "end": 1.12,
+                                "confidence": 0.9989436
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.12,
+                                "end": 1.62,
+                                "confidence": 0.901248
+                            },
+                            {
+                                "word": "when",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.62630963
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.08,
+                                "end": 2.1599998,
+                                "confidence": 0.99948406
+                            },
+                            {
+                                "word": "told",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9997613
+                            },
+                            {
+                                "word": "me",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99955386
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.9922421
+                            },
+                            {
+                                "word": "was",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9995697
+                            },
+                            {
+                                "word": "going",
+                                "start": 2.72,
+                                "end": 2.88,
+                                "confidence": 0.99806637
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.88,
+                                "end": 3.04,
+                                "confidence": 0.9989341
+                            },
+                            {
+                                "word": "be",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.998458
+                            },
+                            {
+                                "word": "losing",
+                                "start": 3.28,
+                                "end": 3.6799998,
+                                "confidence": 0.9994936
+                            },
+                            {
+                                "word": "my",
+                                "start": 3.6799998,
+                                "end": 3.76,
+                                "confidence": 0.9996425
+                            },
+                            {
+                                "word": "virginity",
+                                "start": 3.76,
+                                "end": 4.24,
+                                "confidence": 0.9855845
+                            },
+                            {
+                                "word": "i",
+                                "start": 4.24,
+                                "end": 4.4,
+                                "confidence": 0.99929404
+                            },
+                            {
+                                "word": "didn't",
+                                "start": 4.4,
+                                "end": 4.56,
+                                "confidence": 0.9998168
+                            },
+                            {
+                                "word": "think",
+                                "start": 4.56,
+                                "end": 4.72,
+                                "confidence": 0.9992524
+                            },
+                            {
+                                "word": "you",
+                                "start": 4.72,
+                                "end": 4.7999997,
+                                "confidence": 0.9992291
+                            },
+                            {
+                                "word": "meant",
+                                "start": 4.7999997,
+                                "end": 5.04,
+                                "confidence": 0.9967524
+                            },
+                            {
+                                "word": "showing",
+                                "start": 5.04,
+                                "end": 5.2799997,
+                                "confidence": 0.99756145
+                            },
+                            {
+                                "word": "me",
+                                "start": 5.2799997,
+                                "end": 5.3599997,
+                                "confidence": 0.9770594
+                            },
+                            {
+                                "word": "raiders",
+                                "start": 5.3599997,
+                                "end": 5.6,
+                                "confidence": 0.99563074
+                            },
+                            {
+                                "word": "of",
+                                "start": 5.6,
+                                "end": 5.68,
+                                "confidence": 0.9616714
+                            },
+                            {
+                                "word": "the",
+                                "start": 5.68,
+                                "end": 5.7599998,
+                                "confidence": 0.8954401
+                            },
+                            {
+                                "word": "lost",
+                                "start": 5.7599998,
+                                "end": 6.0,
+                                "confidence": 0.8463727
+                            },
+                            {
+                                "word": "ark",
+                                "start": 6.0,
+                                "end": 6.16,
+                                "confidence": 0.99841404
+                            },
+                            {
+                                "word": "for",
+                                "start": 6.16,
+                                "end": 6.3199997,
+                                "confidence": 0.94904
+                            },
+                            {
+                                "word": "the",
+                                "start": 6.3199997,
+                                "end": 6.3999996,
+                                "confidence": 0.9974942
+                            },
+                            {
+                                "word": "first",
+                                "start": 6.3999996,
+                                "end": 6.72,
+                                "confidence": 0.9939937
+                            },
+                            {
+                                "word": "time",
+                                "start": 6.72,
+                                "end": 7.22,
+                                "confidence": 0.96780515
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

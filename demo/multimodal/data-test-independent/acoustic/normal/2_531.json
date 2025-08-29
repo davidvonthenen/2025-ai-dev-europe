@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4e9e6c2f-c2bd-446f-a578-54ee84251832",
+        "sha256": "97fcb2bfdb652c22f5f8671987ee74e2877b1da5be354ad00f0b11f71b0069ac",
+        "created": "2025-08-10T16:57:54.892Z",
+        "duration": 9.2786875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "well that's because i stayed in my room yeah you don't wanna look at my hamper",
+                        "confidence": 0.9972186,
+                        "words": [
+                            {
+                                "word": "well",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.96737856
+                            },
+                            {
+                                "word": "that's",
+                                "start": 0.32,
+                                "end": 0.79999995,
+                                "confidence": 0.9986311
+                            },
+                            {
+                                "word": "because",
+                                "start": 0.79999995,
+                                "end": 1.3,
+                                "confidence": 0.96442246
+                            },
+                            {
+                                "word": "i",
+                                "start": 3.36,
+                                "end": 3.6,
+                                "confidence": 0.9988594
+                            },
+                            {
+                                "word": "stayed",
+                                "start": 3.6,
+                                "end": 3.84,
+                                "confidence": 0.9972186
+                            },
+                            {
+                                "word": "in",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.99938273
+                            },
+                            {
+                                "word": "my",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.9998349
+                            },
+                            {
+                                "word": "room",
+                                "start": 4.16,
+                                "end": 4.66,
+                                "confidence": 0.99876285
+                            },
+                            {
+                                "word": "yeah",
+                                "start": 6.56,
+                                "end": 6.7999997,
+                                "confidence": 0.89930964
+                            },
+                            {
+                                "word": "you",
+                                "start": 6.7999997,
+                                "end": 6.8799996,
+                                "confidence": 0.99229723
+                            },
+                            {
+                                "word": "don't",
+                                "start": 6.8799996,
+                                "end": 7.12,
+                                "confidence": 0.99949014
+                            },
+                            {
+                                "word": "wanna",
+                                "start": 7.12,
+                                "end": 7.2799997,
+                                "confidence": 0.86559695
+                            },
+                            {
+                                "word": "look",
+                                "start": 7.2799997,
+                                "end": 7.52,
+                                "confidence": 0.99635917
+                            },
+                            {
+                                "word": "at",
+                                "start": 7.52,
+                                "end": 7.6,
+                                "confidence": 0.7843636
+                            },
+                            {
+                                "word": "my",
+                                "start": 7.6,
+                                "end": 7.8399997,
+                                "confidence": 0.99968517
+                            },
+                            {
+                                "word": "hamper",
+                                "start": 7.8399997,
+                                "end": 8.34,
+                                "confidence": 0.9971512
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

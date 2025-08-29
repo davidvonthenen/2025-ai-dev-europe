@@ -1,0 +1,250 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f2e780e5-a044-4b6c-880c-c4c389b997a1",
+        "sha256": "e40286289695f0bc280bdf2550bc0931a69c99c2e0ee6173fe84e11e0ab7fdec",
+        "created": "2025-08-10T17:21:15.373Z",
+        "duration": 10.537375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i read a study online that walking after a meal not only aids in digestion but increases serotonin and you know me there's one thing i like more than a refreshing beverage it's serotonin bye bye",
+                        "confidence": 0.99692094,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.955679
+                            },
+                            {
+                                "word": "read",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9981008
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.79999995,
+                                "end": 0.88,
+                                "confidence": 0.999121
+                            },
+                            {
+                                "word": "study",
+                                "start": 0.88,
+                                "end": 1.28,
+                                "confidence": 0.99883217
+                            },
+                            {
+                                "word": "online",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.9981377
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9901634
+                            },
+                            {
+                                "word": "walking",
+                                "start": 2.08,
+                                "end": 2.48,
+                                "confidence": 0.99820864
+                            },
+                            {
+                                "word": "after",
+                                "start": 2.48,
+                                "end": 2.8,
+                                "confidence": 0.9987073
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.8,
+                                "end": 2.8799999,
+                                "confidence": 0.9944199
+                            },
+                            {
+                                "word": "meal",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.99989986
+                            },
+                            {
+                                "word": "not",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.9704582
+                            },
+                            {
+                                "word": "only",
+                                "start": 3.36,
+                                "end": 3.6799998,
+                                "confidence": 0.99978346
+                            },
+                            {
+                                "word": "aids",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.99414885
+                            },
+                            {
+                                "word": "in",
+                                "start": 3.9199998,
+                                "end": 4.08,
+                                "confidence": 0.98124427
+                            },
+                            {
+                                "word": "digestion",
+                                "start": 4.08,
+                                "end": 4.58,
+                                "confidence": 0.7637333
+                            },
+                            {
+                                "word": "but",
+                                "start": 4.72,
+                                "end": 4.96,
+                                "confidence": 0.9995065
+                            },
+                            {
+                                "word": "increases",
+                                "start": 4.96,
+                                "end": 5.46,
+                                "confidence": 0.99634486
+                            },
+                            {
+                                "word": "serotonin",
+                                "start": 5.52,
+                                "end": 6.02,
+                                "confidence": 0.83373684
+                            },
+                            {
+                                "word": "and",
+                                "start": 6.16,
+                                "end": 6.3999996,
+                                "confidence": 0.993562
+                            },
+                            {
+                                "word": "you",
+                                "start": 6.3999996,
+                                "end": 6.56,
+                                "confidence": 0.8545909
+                            },
+                            {
+                                "word": "know",
+                                "start": 6.56,
+                                "end": 6.72,
+                                "confidence": 0.999726
+                            },
+                            {
+                                "word": "me",
+                                "start": 6.72,
+                                "end": 7.04,
+                                "confidence": 0.7701015
+                            },
+                            {
+                                "word": "there's",
+                                "start": 7.04,
+                                "end": 7.2799997,
+                                "confidence": 0.97672653
+                            },
+                            {
+                                "word": "one",
+                                "start": 7.2799997,
+                                "end": 7.44,
+                                "confidence": 0.9993686
+                            },
+                            {
+                                "word": "thing",
+                                "start": 7.44,
+                                "end": 7.68,
+                                "confidence": 0.9992785
+                            },
+                            {
+                                "word": "i",
+                                "start": 7.68,
+                                "end": 7.7599998,
+                                "confidence": 0.9965497
+                            },
+                            {
+                                "word": "like",
+                                "start": 7.7599998,
+                                "end": 7.9199996,
+                                "confidence": 0.9970607
+                            },
+                            {
+                                "word": "more",
+                                "start": 7.9199996,
+                                "end": 8.08,
+                                "confidence": 0.99969935
+                            },
+                            {
+                                "word": "than",
+                                "start": 8.08,
+                                "end": 8.24,
+                                "confidence": 0.9983765
+                            },
+                            {
+                                "word": "a",
+                                "start": 8.24,
+                                "end": 8.4,
+                                "confidence": 0.9981091
+                            },
+                            {
+                                "word": "refreshing",
+                                "start": 8.4,
+                                "end": 8.8,
+                                "confidence": 0.99946827
+                            },
+                            {
+                                "word": "beverage",
+                                "start": 8.8,
+                                "end": 9.2,
+                                "confidence": 0.7421515
+                            },
+                            {
+                                "word": "it's",
+                                "start": 9.2,
+                                "end": 9.44,
+                                "confidence": 0.99692094
+                            },
+                            {
+                                "word": "serotonin",
+                                "start": 9.44,
+                                "end": 9.94,
+                                "confidence": 0.9929896
+                            },
+                            {
+                                "word": "bye",
+                                "start": 10.0,
+                                "end": 10.16,
+                                "confidence": 0.99128145
+                            },
+                            {
+                                "word": "bye",
+                                "start": 10.16,
+                                "end": 10.537375,
+                                "confidence": 0.9828638
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

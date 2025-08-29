@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d9dcd343-3e71-48ce-a87f-8958b4b4807c",
+        "sha256": "3741f95555ecc4ebe9e382bc3da5e26472cc9327b45bb45034d78ba1abf3ccd6",
+        "created": "2025-08-10T16:50:23.204Z",
+        "duration": 5.966125,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "sounds like she's got the whole package",
+                        "confidence": 0.99891376,
+                        "words": [
+                            {
+                                "word": "sounds",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.99357235
+                            },
+                            {
+                                "word": "like",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.99891376
+                            },
+                            {
+                                "word": "she's",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.99914193
+                            },
+                            {
+                                "word": "got",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9997296
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.1999998,
+                                "end": 3.28,
+                                "confidence": 0.9622817
+                            },
+                            {
+                                "word": "whole",
+                                "start": 4.64,
+                                "end": 4.88,
+                                "confidence": 0.99720746
+                            },
+                            {
+                                "word": "package",
+                                "start": 4.88,
+                                "end": 5.38,
+                                "confidence": 0.99838483
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

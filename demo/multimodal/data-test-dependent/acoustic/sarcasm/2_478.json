@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2dd2450e-9bbc-49c4-91b7-7720777d18ad",
+        "sha256": "0d02d3659f3e58636565d0564c8bf59bd20009e3cff75f6a0d437dba690f30c1",
+        "created": "2025-08-10T16:48:53.013Z",
+        "duration": 7.40575,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no oh no wait a minute i have no one",
+                        "confidence": 0.99765635,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.88,
+                                "end": 1.38,
+                                "confidence": 0.836737
+                            },
+                            {
+                                "word": "oh",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.8961326
+                            },
+                            {
+                                "word": "no",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.968168
+                            },
+                            {
+                                "word": "wait",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99810314
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.99765635
+                            },
+                            {
+                                "word": "minute",
+                                "start": 2.56,
+                                "end": 2.8799999,
+                                "confidence": 0.97092605
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.99926835
+                            },
+                            {
+                                "word": "have",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.9996786
+                            },
+                            {
+                                "word": "no",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.9995516
+                            },
+                            {
+                                "word": "one",
+                                "start": 3.4399998,
+                                "end": 3.9399998,
+                                "confidence": 0.9967581
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

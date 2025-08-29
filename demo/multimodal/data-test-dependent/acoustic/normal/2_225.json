@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4c5ca68b-462e-4552-b5ac-5e288ffe2ba4",
+        "sha256": "59e6cdc9c0d073f4c72dc4e473e79e59a675daecd5be528c8a78b7969d40b82f",
+        "created": "2025-08-10T17:01:44.910Z",
+        "duration": 1.385375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i don't know something girly",
+                        "confidence": 0.9785263,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.5950112
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.99624836
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.81384873
+                            },
+                            {
+                                "word": "something",
+                                "start": 0.48,
+                                "end": 0.96,
+                                "confidence": 0.9805319
+                            },
+                            {
+                                "word": "girly",
+                                "start": 0.96,
+                                "end": 1.385375,
+                                "confidence": 0.9785263
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

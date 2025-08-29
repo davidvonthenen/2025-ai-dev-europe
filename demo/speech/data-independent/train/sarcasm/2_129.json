@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ae5080d7-7216-4cad-b450-2a651781ea33",
+        "sha256": "5bd8235f57924f9a37bf4f6a3c27ba5e7283f2cdc71710d1c2fe1c78f5c00065",
+        "created": "2025-08-10T16:42:58.941Z",
+        "duration": 1.4614375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what are these claws",
+                        "confidence": 0.8325084,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.55585605
+                            },
+                            {
+                                "word": "are",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.99044317
+                            },
+                            {
+                                "word": "these",
+                                "start": 0.39999998,
+                                "end": 0.65,
+                                "confidence": 0.81624556
+                            },
+                            {
+                                "word": "claws",
+                                "start": 0.65,
+                                "end": 1.15,
+                                "confidence": 0.8325084
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,148 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "cc8c9846-28ed-47aa-8cb8-0b3d2a88f338",
+        "sha256": "2038d247313319b2739e397efce7b6608e58043a7d2db09bd7bd2f48bd7f30ea",
+        "created": "2025-08-10T17:09:01.711Z",
+        "duration": 5.993375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah when i didn't pay my bill the department of water and power thought i would enjoy the ambiance",
+                        "confidence": 0.99794513,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.24,
+                                "end": 0.74,
+                                "confidence": 0.58140516
+                            },
+                            {
+                                "word": "when",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.92297673
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.9985355
+                            },
+                            {
+                                "word": "didn't",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.999768
+                            },
+                            {
+                                "word": "pay",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99962485
+                            },
+                            {
+                                "word": "my",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9991721
+                            },
+                            {
+                                "word": "bill",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.95300496
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9866909
+                            },
+                            {
+                                "word": "department",
+                                "start": 2.1599998,
+                                "end": 2.48,
+                                "confidence": 0.95792776
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99794513
+                            },
+                            {
+                                "word": "water",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9982487
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.8799999,
+                                "end": 3.12,
+                                "confidence": 0.99748033
+                            },
+                            {
+                                "word": "power",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.9995369
+                            },
+                            {
+                                "word": "thought",
+                                "start": 3.36,
+                                "end": 3.6,
+                                "confidence": 0.9945332
+                            },
+                            {
+                                "word": "i",
+                                "start": 3.6,
+                                "end": 3.6799998,
+                                "confidence": 0.9977634
+                            },
+                            {
+                                "word": "would",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.99891853
+                            },
+                            {
+                                "word": "enjoy",
+                                "start": 3.84,
+                                "end": 4.24,
+                                "confidence": 0.99957913
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.24,
+                                "end": 4.48,
+                                "confidence": 0.998836
+                            },
+                            {
+                                "word": "ambiance",
+                                "start": 4.48,
+                                "end": 4.98,
+                                "confidence": 0.9890601
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

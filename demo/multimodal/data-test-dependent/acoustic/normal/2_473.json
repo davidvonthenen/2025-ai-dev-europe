@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4da6069b-cb76-4464-b155-9275a5c7a755",
+        "sha256": "256bcbc1f3f979ad2177093ab1b5dba44db7748da5bb22bdbaab194bcaf4b893",
+        "created": "2025-08-10T16:57:00.325Z",
+        "duration": 1.62,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "on the supply manager",
+                        "confidence": 0.99539477,
+                        "words": [
+                            {
+                                "word": "on",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.79095525
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9985677
+                            },
+                            {
+                                "word": "supply",
+                                "start": 0.39999998,
+                                "end": 0.65,
+                                "confidence": 0.99539477
+                            },
+                            {
+                                "word": "manager",
+                                "start": 0.65,
+                                "end": 1.15,
+                                "confidence": 0.76006913
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "13f1c6d9-aa98-4131-a990-81729e106d44",
+        "sha256": "6f37a9cf9105da0a02156a7d77835312cf68d905b0d2269b2446a363e79b5449",
+        "created": "2025-08-10T16:56:43.872Z",
+        "duration": 6.505375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "my duties alright",
+                        "confidence": 0.7998297,
+                        "words": [
+                            {
+                                "word": "my",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.84608287
+                            },
+                            {
+                                "word": "duties",
+                                "start": 0.32,
+                                "end": 0.82,
+                                "confidence": 0.7998297
+                            },
+                            {
+                                "word": "alright",
+                                "start": 6.16,
+                                "end": 6.505375,
+                                "confidence": 0.7848408
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

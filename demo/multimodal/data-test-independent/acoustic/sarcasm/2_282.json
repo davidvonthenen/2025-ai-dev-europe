@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "35de2e2d-5363-41d1-a510-c8053abb009a",
+        "sha256": "7b4481700471ac30495a3d16a1f48dfa5a3a6ac8ee24d6b8b482196e12790a05",
+        "created": "2025-08-10T16:49:41.110Z",
+        "duration": 2.537375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "so will we just stay married forever",
+                        "confidence": 0.99763143,
+                        "words": [
+                            {
+                                "word": "so",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.59003985
+                            },
+                            {
+                                "word": "will",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.8619835
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9991535
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.998667
+                            },
+                            {
+                                "word": "stay",
+                                "start": 0.71999997,
+                                "end": 1.12,
+                                "confidence": 0.998226
+                            },
+                            {
+                                "word": "married",
+                                "start": 1.12,
+                                "end": 1.62,
+                                "confidence": 0.99763143
+                            },
+                            {
+                                "word": "forever",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.99525416
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

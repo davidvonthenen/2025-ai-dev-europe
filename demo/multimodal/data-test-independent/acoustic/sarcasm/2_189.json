@@ -1,0 +1,160 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "845e394b-bd78-4726-9df5-36b2875dbf75",
+        "sha256": "09b7ee4336f85b75b5fa3c40094f4d57d60102722697180e5a5e60687ac0567f",
+        "created": "2025-08-10T16:44:58.175Z",
+        "duration": 5.097375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay i was just talking to the guys just look at them i mean is it okay if they come visit",
+                        "confidence": 0.9898533,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.99609727
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.85539
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.8422742
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99906
+                            },
+                            {
+                                "word": "talking",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.99689937
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9951638
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9983941
+                            },
+                            {
+                                "word": "guys",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.94525313
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.8399999,
+                                "end": 2.24,
+                                "confidence": 0.80946815
+                            },
+                            {
+                                "word": "look",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.89568925
+                            },
+                            {
+                                "word": "at",
+                                "start": 2.56,
+                                "end": 2.6399999,
+                                "confidence": 0.9804206
+                            },
+                            {
+                                "word": "them",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.9590076
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.96,
+                                "end": 3.04,
+                                "confidence": 0.9875273
+                            },
+                            {
+                                "word": "mean",
+                                "start": 3.04,
+                                "end": 3.4399998,
+                                "confidence": 0.9571705
+                            },
+                            {
+                                "word": "is",
+                                "start": 3.4399998,
+                                "end": 3.6799998,
+                                "confidence": 0.9898533
+                            },
+                            {
+                                "word": "it",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.9990976
+                            },
+                            {
+                                "word": "okay",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.9978269
+                            },
+                            {
+                                "word": "if",
+                                "start": 4.08,
+                                "end": 4.24,
+                                "confidence": 0.99932325
+                            },
+                            {
+                                "word": "they",
+                                "start": 4.24,
+                                "end": 4.3199997,
+                                "confidence": 0.9988973
+                            },
+                            {
+                                "word": "come",
+                                "start": 4.3199997,
+                                "end": 4.56,
+                                "confidence": 0.99888045
+                            },
+                            {
+                                "word": "visit",
+                                "start": 4.56,
+                                "end": 5.06,
+                                "confidence": 0.9754044
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

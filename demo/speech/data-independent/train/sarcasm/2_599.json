@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "58a1eb41-1468-4318-a888-1aea1cea3801",
+        "sha256": "ed92ef0643bae1d50c0476447871d18187cfed0cde3d65058b5517465ba0d2ec",
+        "created": "2025-08-10T16:42:31.482Z",
+        "duration": 4.1781874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i don't you no i'm upset because crockett and tubbs are wearing darker colors",
+                        "confidence": 0.99038094,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.0,
+                                "end": 0.08,
+                                "confidence": 0.5137182
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.9394946
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.62926435
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.96392655
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9972173
+                            },
+                            {
+                                "word": "upset",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.99946636
+                            },
+                            {
+                                "word": "because",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.9902986
+                            },
+                            {
+                                "word": "crockett",
+                                "start": 1.76,
+                                "end": 2.24,
+                                "confidence": 0.9769101
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.24,
+                                "end": 2.32,
+                                "confidence": 0.99038094
+                            },
+                            {
+                                "word": "tubbs",
+                                "start": 2.32,
+                                "end": 2.6399999,
+                                "confidence": 0.9930012
+                            },
+                            {
+                                "word": "are",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.99613214
+                            },
+                            {
+                                "word": "wearing",
+                                "start": 2.8,
+                                "end": 3.1999998,
+                                "confidence": 0.9994223
+                            },
+                            {
+                                "word": "darker",
+                                "start": 3.1999998,
+                                "end": 3.6799998,
+                                "confidence": 0.9928208
+                            },
+                            {
+                                "word": "colors",
+                                "start": 3.6799998,
+                                "end": 4.1781874,
+                                "confidence": 0.8098575
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

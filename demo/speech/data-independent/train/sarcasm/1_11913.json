@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "207a9fd9-b885-4a8c-afe5-fbc830c96f34",
+        "sha256": "94186744d9a93c3fc76d38decd080c642a0a8455776ef9285c77eceebba9e012",
+        "created": "2025-08-10T17:09:16.757Z",
+        "duration": 5.652,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "why my people wander the desert for forty years took that long to walk it off",
+                        "confidence": 0.9950246,
+                        "words": [
+                            {
+                                "word": "why",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.8237056
+                            },
+                            {
+                                "word": "my",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.8833432
+                            },
+                            {
+                                "word": "people",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.99950325
+                            },
+                            {
+                                "word": "wander",
+                                "start": 0.79999995,
+                                "end": 1.1999999,
+                                "confidence": 0.54185444
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.575021
+                            },
+                            {
+                                "word": "desert",
+                                "start": 1.28,
+                                "end": 1.76,
+                                "confidence": 0.9950246
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.999493
+                            },
+                            {
+                                "word": "forty",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.9993198
+                            },
+                            {
+                                "word": "years",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.7897084
+                            },
+                            {
+                                "word": "took",
+                                "start": 3.1999998,
+                                "end": 3.52,
+                                "confidence": 0.8823915
+                            },
+                            {
+                                "word": "that",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.9984756
+                            },
+                            {
+                                "word": "long",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.9997061
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.9199998,
+                                "end": 4.0,
+                                "confidence": 0.9941262
+                            },
+                            {
+                                "word": "walk",
+                                "start": 4.0,
+                                "end": 4.24,
+                                "confidence": 0.9989221
+                            },
+                            {
+                                "word": "it",
+                                "start": 4.24,
+                                "end": 4.4,
+                                "confidence": 0.9979019
+                            },
+                            {
+                                "word": "off",
+                                "start": 4.4,
+                                "end": 4.9,
+                                "confidence": 0.9903971
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

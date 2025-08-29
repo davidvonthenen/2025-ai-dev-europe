@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d5445b72-df1a-4129-a2c2-61c8068a8854",
+        "sha256": "1a1d2694351ff5c960aa6eef05427a4d45c477993ac34681d09ea978650ecb11",
+        "created": "2025-08-10T16:59:50.822Z",
+        "duration": 1.7865,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you can't make this stuff up",
+                        "confidence": 0.99848723,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.7209062
+                            },
+                            {
+                                "word": "can't",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.99848723
+                            },
+                            {
+                                "word": "make",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.999308
+                            },
+                            {
+                                "word": "this",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9970421
+                            },
+                            {
+                                "word": "stuff",
+                                "start": 0.71999997,
+                                "end": 0.96999997,
+                                "confidence": 0.99849355
+                            },
+                            {
+                                "word": "up",
+                                "start": 0.96999997,
+                                "end": 1.47,
+                                "confidence": 0.99013066
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

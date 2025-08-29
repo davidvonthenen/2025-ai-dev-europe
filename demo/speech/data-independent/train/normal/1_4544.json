@@ -1,0 +1,142 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "3148866b-0feb-407f-ad33-c7d305d4e61b",
+        "sha256": "3e7d6e880b46d821f496da35f1a1aec57d07b475ea36452741729408d3a21928",
+        "created": "2025-08-10T17:18:42.085Z",
+        "duration": 12.990687,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "are yes in fact our menses are synchronized penny bernadette tells me you're planning a girls' night yeah",
+                        "confidence": 0.99615294,
+                        "words": [
+                            {
+                                "word": "are",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.8231446
+                            },
+                            {
+                                "word": "yes",
+                                "start": 0.56,
+                                "end": 1.06,
+                                "confidence": 0.9944794
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.99615294
+                            },
+                            {
+                                "word": "fact",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.98156285
+                            },
+                            {
+                                "word": "our",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.98167235
+                            },
+                            {
+                                "word": "menses",
+                                "start": 1.8399999,
+                                "end": 2.24,
+                                "confidence": 0.9881141
+                            },
+                            {
+                                "word": "are",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9995235
+                            },
+                            {
+                                "word": "synchronized",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.9962946
+                            },
+                            {
+                                "word": "penny",
+                                "start": 9.36,
+                                "end": 9.86,
+                                "confidence": 0.849918
+                            },
+                            {
+                                "word": "bernadette",
+                                "start": 10.16,
+                                "end": 10.639999,
+                                "confidence": 0.99846107
+                            },
+                            {
+                                "word": "tells",
+                                "start": 10.639999,
+                                "end": 10.88,
+                                "confidence": 0.9986552
+                            },
+                            {
+                                "word": "me",
+                                "start": 10.88,
+                                "end": 11.04,
+                                "confidence": 0.99933344
+                            },
+                            {
+                                "word": "you're",
+                                "start": 11.04,
+                                "end": 11.2,
+                                "confidence": 0.99765253
+                            },
+                            {
+                                "word": "planning",
+                                "start": 11.2,
+                                "end": 11.44,
+                                "confidence": 0.99968946
+                            },
+                            {
+                                "word": "a",
+                                "start": 11.44,
+                                "end": 11.5199995,
+                                "confidence": 0.9994137
+                            },
+                            {
+                                "word": "girls'",
+                                "start": 11.5199995,
+                                "end": 11.92,
+                                "confidence": 0.5804957
+                            },
+                            {
+                                "word": "night",
+                                "start": 11.92,
+                                "end": 12.4,
+                                "confidence": 0.98866534
+                            },
+                            {
+                                "word": "yeah",
+                                "start": 12.4,
+                                "end": 12.9,
+                                "confidence": 0.95457315
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

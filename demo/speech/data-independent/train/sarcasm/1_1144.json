@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "3e46591b-bd76-41ba-bb62-21f22818df0e",
+        "sha256": "b632d1fb2e84b9a15a41ec1c3e656bf16ef6de59e09d24757e7b6111e47361aa",
+        "created": "2025-08-10T17:05:59.053Z",
+        "duration": 5.353375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "notify the editors of the oxford english dictionary the word plenty has been redefined to mean two",
+                        "confidence": 0.9992119,
+                        "words": [
+                            {
+                                "word": "notify",
+                                "start": 0.08,
+                                "end": 0.48,
+                                "confidence": 0.75493896
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9997509
+                            },
+                            {
+                                "word": "editors",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.99945575
+                            },
+                            {
+                                "word": "of",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.99811697
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.9788462
+                            },
+                            {
+                                "word": "oxford",
+                                "start": 1.28,
+                                "end": 1.68,
+                                "confidence": 0.9974043
+                            },
+                            {
+                                "word": "english",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.9995159
+                            },
+                            {
+                                "word": "dictionary",
+                                "start": 2.0,
+                                "end": 2.48,
+                                "confidence": 0.8243904
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.9992119
+                            },
+                            {
+                                "word": "word",
+                                "start": 2.56,
+                                "end": 2.8799999,
+                                "confidence": 0.9986527
+                            },
+                            {
+                                "word": "plenty",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.98289996
+                            },
+                            {
+                                "word": "has",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.9993081
+                            },
+                            {
+                                "word": "been",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.9999156
+                            },
+                            {
+                                "word": "redefined",
+                                "start": 3.52,
+                                "end": 4.0,
+                                "confidence": 0.9992627
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.9998049
+                            },
+                            {
+                                "word": "mean",
+                                "start": 4.16,
+                                "end": 4.4,
+                                "confidence": 0.9994605
+                            },
+                            {
+                                "word": "two",
+                                "start": 4.4,
+                                "end": 4.9,
+                                "confidence": 0.950428
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

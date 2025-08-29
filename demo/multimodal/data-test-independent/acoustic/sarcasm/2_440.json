@@ -1,0 +1,172 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d475573b-92a6-4592-a59d-0c21f366fb12",
+        "sha256": "bf9e43948c5dcb5d0df6545df8c7f1232f80d02b4b05bda590743e11d9c6a0c0",
+        "created": "2025-08-10T16:51:04.569Z",
+        "duration": 6.7788124,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh it's not big not at all you know kind of the same lines as say oh i don't know having a certain",
+                        "confidence": 0.9751881,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.83609873
+                            },
+                            {
+                                "word": "it's",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9940679
+                            },
+                            {
+                                "word": "not",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.9988293
+                            },
+                            {
+                                "word": "big",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.9606575
+                            },
+                            {
+                                "word": "not",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.79353917
+                            },
+                            {
+                                "word": "at",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9975889
+                            },
+                            {
+                                "word": "all",
+                                "start": 2.8,
+                                "end": 3.1999998,
+                                "confidence": 0.9975754
+                            },
+                            {
+                                "word": "you",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.9640657
+                            },
+                            {
+                                "word": "know",
+                                "start": 3.4399998,
+                                "end": 3.6799998,
+                                "confidence": 0.95006263
+                            },
+                            {
+                                "word": "kind",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.65585846
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.99133146
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.0,
+                                "end": 4.08,
+                                "confidence": 0.9751881
+                            },
+                            {
+                                "word": "same",
+                                "start": 4.08,
+                                "end": 4.3199997,
+                                "confidence": 0.9995384
+                            },
+                            {
+                                "word": "lines",
+                                "start": 4.3199997,
+                                "end": 4.56,
+                                "confidence": 0.98848456
+                            },
+                            {
+                                "word": "as",
+                                "start": 4.56,
+                                "end": 5.06,
+                                "confidence": 0.75435704
+                            },
+                            {
+                                "word": "say",
+                                "start": 5.2799997,
+                                "end": 5.3999996,
+                                "confidence": 0.95991826
+                            },
+                            {
+                                "word": "oh",
+                                "start": 5.3999996,
+                                "end": 5.52,
+                                "confidence": 0.97799873
+                            },
+                            {
+                                "word": "i",
+                                "start": 5.52,
+                                "end": 5.6,
+                                "confidence": 0.99824995
+                            },
+                            {
+                                "word": "don't",
+                                "start": 5.6,
+                                "end": 5.8399997,
+                                "confidence": 0.99920917
+                            },
+                            {
+                                "word": "know",
+                                "start": 5.8399997,
+                                "end": 6.0,
+                                "confidence": 0.7589678
+                            },
+                            {
+                                "word": "having",
+                                "start": 6.0,
+                                "end": 6.24,
+                                "confidence": 0.9873104
+                            },
+                            {
+                                "word": "a",
+                                "start": 6.24,
+                                "end": 6.3999996,
+                                "confidence": 0.92277175
+                            },
+                            {
+                                "word": "certain",
+                                "start": 6.3999996,
+                                "end": 6.7788124,
+                                "confidence": 0.30225065
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

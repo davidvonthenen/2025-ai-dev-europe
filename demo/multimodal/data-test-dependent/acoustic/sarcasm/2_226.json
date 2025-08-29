@@ -1,0 +1,148 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "21892878-39e6-4abb-83b2-b91f8e2d7de8",
+        "sha256": "6e1db616ed588d9b95fb9668f554bb9fc4739cdf90a88848042dd50322ecdb1f",
+        "created": "2025-08-10T16:52:44.702Z",
+        "duration": 4.689,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh if these people find out they're playing spelling games over there there'll be nobody left at our park",
+                        "confidence": 0.9959508,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.6818458
+                            },
+                            {
+                                "word": "if",
+                                "start": 0.56,
+                                "end": 0.64,
+                                "confidence": 0.7753086
+                            },
+                            {
+                                "word": "these",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.997366
+                            },
+                            {
+                                "word": "people",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9997309
+                            },
+                            {
+                                "word": "find",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9950584
+                            },
+                            {
+                                "word": "out",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.99466246
+                            },
+                            {
+                                "word": "they're",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9281541
+                            },
+                            {
+                                "word": "playing",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9967354
+                            },
+                            {
+                                "word": "spelling",
+                                "start": 1.8399999,
+                                "end": 2.24,
+                                "confidence": 0.9981914
+                            },
+                            {
+                                "word": "games",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.99877864
+                            },
+                            {
+                                "word": "over",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.9959508
+                            },
+                            {
+                                "word": "there",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9729842
+                            },
+                            {
+                                "word": "there'll",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.93615925
+                            },
+                            {
+                                "word": "be",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.99672276
+                            },
+                            {
+                                "word": "nobody",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.99692816
+                            },
+                            {
+                                "word": "left",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.9991455
+                            },
+                            {
+                                "word": "at",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.857915
+                            },
+                            {
+                                "word": "our",
+                                "start": 3.76,
+                                "end": 4.0,
+                                "confidence": 0.99699616
+                            },
+                            {
+                                "word": "park",
+                                "start": 4.0,
+                                "end": 4.5,
+                                "confidence": 0.8328849
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

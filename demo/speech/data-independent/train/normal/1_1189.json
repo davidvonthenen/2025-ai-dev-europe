@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "106eb086-902a-47d1-b492-4ef458e392e6",
+        "sha256": "1c1f4333e8a63daaa7906b7a436078d0e53498d1991140422edbe6f749a439d8",
+        "created": "2025-08-10T17:16:51.146Z",
+        "duration": 3.113375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "sorry i am not going back to the renaissance fair",
+                        "confidence": 0.99738044,
+                        "words": [
+                            {
+                                "word": "sorry",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.59884065
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99738044
+                            },
+                            {
+                                "word": "am",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9655308
+                            },
+                            {
+                                "word": "not",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9840635
+                            },
+                            {
+                                "word": "going",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99953175
+                            },
+                            {
+                                "word": "back",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9978102
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.9990977
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.9974252
+                            },
+                            {
+                                "word": "renaissance",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.8629915
+                            },
+                            {
+                                "word": "fair",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.677304
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

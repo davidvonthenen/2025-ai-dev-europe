@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ebed7640-c09e-4832-836e-794158449e97",
+        "sha256": "deb68961614b73eed09c479c23a123b271b51b5da72c0c306c2fdb1e57ae0969",
+        "created": "2025-08-10T17:03:45.094Z",
+        "duration": 7.017375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "that's gotta be fun for you watching hofstadter suck the saliva out of your sister's mouth",
+                        "confidence": 0.9911522,
+                        "words": [
+                            {
+                                "word": "that's",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.87533677
+                            },
+                            {
+                                "word": "gotta",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.76979864
+                            },
+                            {
+                                "word": "be",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9911522
+                            },
+                            {
+                                "word": "fun",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.999297
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9975349
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.8935404
+                            },
+                            {
+                                "word": "watching",
+                                "start": 4.08,
+                                "end": 4.4,
+                                "confidence": 0.8103821
+                            },
+                            {
+                                "word": "hofstadter",
+                                "start": 4.4,
+                                "end": 4.9,
+                                "confidence": 0.9049534
+                            },
+                            {
+                                "word": "suck",
+                                "start": 5.12,
+                                "end": 5.3599997,
+                                "confidence": 0.9859453
+                            },
+                            {
+                                "word": "the",
+                                "start": 5.3599997,
+                                "end": 5.6,
+                                "confidence": 0.9979511
+                            },
+                            {
+                                "word": "saliva",
+                                "start": 5.6,
+                                "end": 6.0,
+                                "confidence": 0.996644
+                            },
+                            {
+                                "word": "out",
+                                "start": 6.0,
+                                "end": 6.16,
+                                "confidence": 0.9931114
+                            },
+                            {
+                                "word": "of",
+                                "start": 6.16,
+                                "end": 6.24,
+                                "confidence": 0.99854517
+                            },
+                            {
+                                "word": "your",
+                                "start": 6.24,
+                                "end": 6.48,
+                                "confidence": 0.99835926
+                            },
+                            {
+                                "word": "sister's",
+                                "start": 6.48,
+                                "end": 6.7999997,
+                                "confidence": 0.95893294
+                            },
+                            {
+                                "word": "mouth",
+                                "start": 6.7999997,
+                                "end": 7.017375,
+                                "confidence": 0.8595651
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

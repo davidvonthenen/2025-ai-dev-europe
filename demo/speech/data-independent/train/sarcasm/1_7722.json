@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "54e1721e-4c68-4319-9836-ea69931f8062",
+        "sha256": "7096f3921bd6eaf8cd5694c06dec57a2f0364fbaa13bfdc8eaead5c9745d018a",
+        "created": "2025-08-10T17:05:23.259Z",
+        "duration": 7.977375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "exactly what it was half an hour ago it's like i'm not even trying to get better",
+                        "confidence": 0.9976757,
+                        "words": [
+                            {
+                                "word": "exactly",
+                                "start": 0.64,
+                                "end": 1.04,
+                                "confidence": 0.8016858
+                            },
+                            {
+                                "word": "what",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9970034
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.9984358
+                            },
+                            {
+                                "word": "was",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9998565
+                            },
+                            {
+                                "word": "half",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.9981311
+                            },
+                            {
+                                "word": "an",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.9992436
+                            },
+                            {
+                                "word": "hour",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.999923
+                            },
+                            {
+                                "word": "ago",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.97717583
+                            },
+                            {
+                                "word": "it's",
+                                "start": 3.6,
+                                "end": 3.6799998,
+                                "confidence": 0.8273132
+                            },
+                            {
+                                "word": "like",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.90593004
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 3.84,
+                                "end": 3.92,
+                                "confidence": 0.73592067
+                            },
+                            {
+                                "word": "not",
+                                "start": 3.92,
+                                "end": 4.0,
+                                "confidence": 0.4290696
+                            },
+                            {
+                                "word": "even",
+                                "start": 4.0,
+                                "end": 4.24,
+                                "confidence": 0.9970386
+                            },
+                            {
+                                "word": "trying",
+                                "start": 4.24,
+                                "end": 4.48,
+                                "confidence": 0.9976757
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.48,
+                                "end": 4.56,
+                                "confidence": 0.99913377
+                            },
+                            {
+                                "word": "get",
+                                "start": 4.56,
+                                "end": 4.72,
+                                "confidence": 0.99985325
+                            },
+                            {
+                                "word": "better",
+                                "start": 4.72,
+                                "end": 5.22,
+                                "confidence": 0.9985125
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

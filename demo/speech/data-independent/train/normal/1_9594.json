@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7ea57419-3faa-48aa-be69-5036612fab41",
+        "sha256": "3a086f962d5df29f637902c1db45ef485c457ec740992c4ffa9099b3bf62a9e7",
+        "created": "2025-08-10T17:12:37.074Z",
+        "duration": 4.2866874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i can't believe it wastes all that time on our hulk costumes",
+                        "confidence": 0.9907555,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.64,
+                                "end": 0.79999995,
+                                "confidence": 0.9798146
+                            },
+                            {
+                                "word": "can't",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.99931943
+                            },
+                            {
+                                "word": "believe",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.9990709
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.50000066
+                            },
+                            {
+                                "word": "wastes",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.5712686
+                            },
+                            {
+                                "word": "all",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.97717184
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9519805
+                            },
+                            {
+                                "word": "time",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.9997955
+                            },
+                            {
+                                "word": "on",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.99876213
+                            },
+                            {
+                                "word": "our",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.9988563
+                            },
+                            {
+                                "word": "hulk",
+                                "start": 2.8,
+                                "end": 3.12,
+                                "confidence": 0.9162064
+                            },
+                            {
+                                "word": "costumes",
+                                "start": 3.12,
+                                "end": 3.62,
+                                "confidence": 0.9907555
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

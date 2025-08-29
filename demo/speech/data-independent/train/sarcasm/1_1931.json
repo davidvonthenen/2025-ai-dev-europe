@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8853cbc4-a986-4b83-9843-90144a7e0c2f",
+        "sha256": "4ae8c1f253935bf17b11d1e30c75a8e1bddc70cb17fe347a48745254bb03d9f9",
+        "created": "2025-08-10T17:11:20.771Z",
+        "duration": 4.265375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "why don't you just lie down on the floor and swim there",
+                        "confidence": 0.9952317,
+                        "words": [
+                            {
+                                "word": "why",
+                                "start": 0.0,
+                                "end": 0.5,
+                                "confidence": 0.6331839
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.64,
+                                "end": 0.79999995,
+                                "confidence": 0.96996385
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.79999995,
+                                "end": 0.88,
+                                "confidence": 0.99044365
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.99479043
+                            },
+                            {
+                                "word": "lie",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9952317
+                            },
+                            {
+                                "word": "down",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99761295
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.99712175
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.9996699
+                            },
+                            {
+                                "word": "floor",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.9998074
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9919721
+                            },
+                            {
+                                "word": "swim",
+                                "start": 2.1599998,
+                                "end": 2.48,
+                                "confidence": 0.99969757
+                            },
+                            {
+                                "word": "there",
+                                "start": 2.48,
+                                "end": 2.98,
+                                "confidence": 0.9760265
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

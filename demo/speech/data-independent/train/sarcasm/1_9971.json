@@ -1,0 +1,160 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f498277b-356f-45a0-b34b-87dba3fc621a",
+        "sha256": "389eb407124d1b3aaceb4e5bf2d948fae1719610700f32719171b92cf8e14d0c",
+        "created": "2025-08-10T17:02:04.823Z",
+        "duration": 5.1186876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i was gonna say we pick up a cake or a pie but an insult to her faith is always thoughtful",
+                        "confidence": 0.9962715,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.9919743
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9962715
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.963615
+                            },
+                            {
+                                "word": "say",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.99582183
+                            },
+                            {
+                                "word": "we",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.96062434
+                            },
+                            {
+                                "word": "pick",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.8151394
+                            },
+                            {
+                                "word": "up",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.99973017
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.99317133
+                            },
+                            {
+                                "word": "cake",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.99973387
+                            },
+                            {
+                                "word": "or",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.9953027
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.9750386
+                            },
+                            {
+                                "word": "pie",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.9417776
+                            },
+                            {
+                                "word": "but",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.99950004
+                            },
+                            {
+                                "word": "an",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.99911183
+                            },
+                            {
+                                "word": "insult",
+                                "start": 3.36,
+                                "end": 3.6799998,
+                                "confidence": 0.99903715
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.6799998,
+                                "end": 3.76,
+                                "confidence": 0.9781163
+                            },
+                            {
+                                "word": "her",
+                                "start": 3.76,
+                                "end": 3.9199998,
+                                "confidence": 0.99777055
+                            },
+                            {
+                                "word": "faith",
+                                "start": 3.9199998,
+                                "end": 4.16,
+                                "confidence": 0.9971929
+                            },
+                            {
+                                "word": "is",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.99839216
+                            },
+                            {
+                                "word": "always",
+                                "start": 4.3199997,
+                                "end": 4.56,
+                                "confidence": 0.99961144
+                            },
+                            {
+                                "word": "thoughtful",
+                                "start": 4.56,
+                                "end": 5.06,
+                                "confidence": 0.9979149
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

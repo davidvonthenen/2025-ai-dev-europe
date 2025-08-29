@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "3bfa111a-bc92-45a0-871c-123d4cd907d1",
+        "sha256": "e393d44b653a404c048209e17fdfbe11bea488b8a91d5ad278007dcced75b269",
+        "created": "2025-08-10T16:58:30.355Z",
+        "duration": 2.4306874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'd love to show you but i just tucked her in",
+                        "confidence": 0.9909626,
+                        "words": [
+                            {
+                                "word": "i'd",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.7697799
+                            },
+                            {
+                                "word": "love",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9972619
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9992472
+                            },
+                            {
+                                "word": "show",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.99898237
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.884607
+                            },
+                            {
+                                "word": "but",
+                                "start": 0.96,
+                                "end": 1.36,
+                                "confidence": 0.9988361
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.98593557
+                            },
+                            {
+                                "word": "just",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9961125
+                            },
+                            {
+                                "word": "tucked",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.9841547
+                            },
+                            {
+                                "word": "her",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.98224777
+                            },
+                            {
+                                "word": "in",
+                                "start": 2.1599998,
+                                "end": 2.4306874,
+                                "confidence": 0.9909626
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

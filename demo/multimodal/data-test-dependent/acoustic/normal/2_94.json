@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "180ef1aa-9b3d-45d2-a074-321109a2715f",
+        "sha256": "e0cb1ab691c9c5d648e9e52e99d9285c65f1a3936eba481805c3e7f5ac52537c",
+        "created": "2025-08-10T16:56:26.121Z",
+        "duration": 2.2386875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "can't do it can you",
+                        "confidence": 0.96684927,
+                        "words": [
+                            {
+                                "word": "can't",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.8315401
+                            },
+                            {
+                                "word": "do",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9989157
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.8978392
+                            },
+                            {
+                                "word": "can",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.9942327
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.88,
+                                "end": 1.38,
+                                "confidence": 0.96684927
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

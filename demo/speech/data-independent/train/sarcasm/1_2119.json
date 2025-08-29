@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "57884c53-a9ff-4cb0-ba9f-7292d0175a5e",
+        "sha256": "86b8b6995bcfa461be1f09fd1d41ed54983cbdba315ec2849b8ed15b50974472",
+        "created": "2025-08-10T17:08:42.568Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "kinda makes you feel more alive doesn't it",
+                        "confidence": 0.9968803,
+                        "words": [
+                            {
+                                "word": "kinda",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.8866615
+                            },
+                            {
+                                "word": "makes",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9939323
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9968803
+                            },
+                            {
+                                "word": "feel",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9993855
+                            },
+                            {
+                                "word": "more",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.9975805
+                            },
+                            {
+                                "word": "alive",
+                                "start": 1.5999999,
+                                "end": 2.0,
+                                "confidence": 0.9142749
+                            },
+                            {
+                                "word": "doesn't",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.99935615
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.32,
+                                "end": 2.82,
+                                "confidence": 0.9967396
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

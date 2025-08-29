@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c7dc17cb-d4d5-46b1-8121-e938441e9d28",
+        "sha256": "1faa3cb7162cff8c2eaa5d0c630a0c7d52dad688fb4b81a41ade290bbe561d84",
+        "created": "2025-08-10T16:49:06.651Z",
+        "duration": 1.7633125,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you still enjoying your nap",
+                        "confidence": 0.99944067,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.99843174
+                            },
+                            {
+                                "word": "still",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.99973243
+                            },
+                            {
+                                "word": "enjoying",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9999031
+                            },
+                            {
+                                "word": "your",
+                                "start": 0.88,
+                                "end": 1.13,
+                                "confidence": 0.99894625
+                            },
+                            {
+                                "word": "nap",
+                                "start": 1.13,
+                                "end": 1.63,
+                                "confidence": 0.99944067
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,148 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "bc7bc033-2438-4beb-83c8-15e6fdb549b7",
+        "sha256": "e2b188151dd75430dc87c57a57f7b701e7200ca1c52e40050eeff72ba71ec72f",
+        "created": "2025-08-10T16:49:27.349Z",
+        "duration": 3.8995626,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "it was an accident not like i was across the street with a telescope and a box of doughnuts",
+                        "confidence": 0.99368733,
+                        "words": [
+                            {
+                                "word": "it",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.5838426
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99368733
+                            },
+                            {
+                                "word": "an",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9970999
+                            },
+                            {
+                                "word": "accident",
+                                "start": 0.64,
+                                "end": 1.14,
+                                "confidence": 0.77754724
+                            },
+                            {
+                                "word": "not",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.93966275
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9786033
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.9973773
+                            },
+                            {
+                                "word": "was",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99862456
+                            },
+                            {
+                                "word": "across",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9909745
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.08,
+                                "end": 2.1599998,
+                                "confidence": 0.9983518
+                            },
+                            {
+                                "word": "street",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.9998072
+                            },
+                            {
+                                "word": "with",
+                                "start": 2.3999999,
+                                "end": 2.48,
+                                "confidence": 0.99892884
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.98810273
+                            },
+                            {
+                                "word": "telescope",
+                                "start": 2.6399999,
+                                "end": 3.04,
+                                "confidence": 0.9985997
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.97639775
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.1999998,
+                                "end": 3.28,
+                                "confidence": 0.99443674
+                            },
+                            {
+                                "word": "box",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.99913883
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.9830223
+                            },
+                            {
+                                "word": "doughnuts",
+                                "start": 3.6,
+                                "end": 3.8995626,
+                                "confidence": 0.72441053
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

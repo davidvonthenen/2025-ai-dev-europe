@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e5c97d22-c92c-46f4-bd42-7f846d2f7587",
+        "sha256": "454989a8b55da297089dc9e2dfda059fe3e51da279dc3c2e119508c77b01cd53",
+        "created": "2025-08-10T16:43:10.651Z",
+        "duration": 3.13325,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "annie because it wears a little sombrero",
+                        "confidence": 0.9830504,
+                        "words": [
+                            {
+                                "word": "annie",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.65328705
+                            },
+                            {
+                                "word": "because",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.97763515
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9830504
+                            },
+                            {
+                                "word": "wears",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9990157
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9949384
+                            },
+                            {
+                                "word": "little",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9984314
+                            },
+                            {
+                                "word": "sombrero",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.9096998
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

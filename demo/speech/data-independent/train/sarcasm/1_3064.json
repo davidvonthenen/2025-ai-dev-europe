@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "93046410-ba26-4a86-b3d3-0fca5fbd2012",
+        "sha256": "f77a02796b6a3623898acf31319e1f16f73376c8376585d584eb33bb4b8e3335",
+        "created": "2025-08-10T17:09:52.205Z",
+        "duration": 4.585375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "when i have enough to destroy all the human hosts on the battlestar known as galactica",
+                        "confidence": 0.9974612,
+                        "words": [
+                            {
+                                "word": "when",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.59590846
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9974612
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9994943
+                            },
+                            {
+                                "word": "enough",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.9995555
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9991498
+                            },
+                            {
+                                "word": "destroy",
+                                "start": 1.04,
+                                "end": 1.4399999,
+                                "confidence": 0.99977905
+                            },
+                            {
+                                "word": "all",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.9984604
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.988957
+                            },
+                            {
+                                "word": "human",
+                                "start": 1.76,
+                                "end": 2.08,
+                                "confidence": 0.99209106
+                            },
+                            {
+                                "word": "hosts",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.38197705
+                            },
+                            {
+                                "word": "on",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.99576145
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.9991339
+                            },
+                            {
+                                "word": "battlestar",
+                                "start": 2.6399999,
+                                "end": 3.04,
+                                "confidence": 0.8220053
+                            },
+                            {
+                                "word": "known",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.99621624
+                            },
+                            {
+                                "word": "as",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.9991148
+                            },
+                            {
+                                "word": "galactica",
+                                "start": 3.4399998,
+                                "end": 3.9399998,
+                                "confidence": 0.9682089
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

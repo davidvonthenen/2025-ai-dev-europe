@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "15fdc333-4c24-4843-a18e-f3b2614e272a",
+        "sha256": "26bdc6c7cd580585684957d5e63905d7713883f5866e4982c7da55cadedd0d30",
+        "created": "2025-08-10T17:01:01.249Z",
+        "duration": 2.58,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "are you gonna do when he finds out he wasn't even asked",
+                        "confidence": 0.99532986,
+                        "words": [
+                            {
+                                "word": "are",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.9859218
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.24,
+                                "end": 0.32,
+                                "confidence": 0.99798715
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9673245
+                            },
+                            {
+                                "word": "do",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99532986
+                            },
+                            {
+                                "word": "when",
+                                "start": 0.48,
+                                "end": 0.68,
+                                "confidence": 0.98955464
+                            },
+                            {
+                                "word": "he",
+                                "start": 0.68,
+                                "end": 0.88,
+                                "confidence": 0.9925431
+                            },
+                            {
+                                "word": "finds",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9981019
+                            },
+                            {
+                                "word": "out",
+                                "start": 1.12,
+                                "end": 1.1999999,
+                                "confidence": 0.801312
+                            },
+                            {
+                                "word": "he",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.99319
+                            },
+                            {
+                                "word": "wasn't",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.99801785
+                            },
+                            {
+                                "word": "even",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.9995135
+                            },
+                            {
+                                "word": "asked",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.99795187
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

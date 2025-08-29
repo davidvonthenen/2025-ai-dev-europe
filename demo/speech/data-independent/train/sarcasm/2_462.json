@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5e215e6e-3f4f-4857-bfdd-2a71bf0e34fb",
+        "sha256": "1574012e516b6e591f6338cf3e77544fe2cc82e570007a5307324360c118a2d8",
+        "created": "2025-08-10T16:43:20.835Z",
+        "duration": 4.898,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no rose at a pie eating contest",
+                        "confidence": 0.9856634,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.7290827
+                            },
+                            {
+                                "word": "rose",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.7223238
+                            },
+                            {
+                                "word": "at",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.87191284
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.36,
+                                "end": 3.4399998,
+                                "confidence": 0.9968028
+                            },
+                            {
+                                "word": "pie",
+                                "start": 3.4399998,
+                                "end": 3.6799998,
+                                "confidence": 0.99196565
+                            },
+                            {
+                                "word": "eating",
+                                "start": 3.6799998,
+                                "end": 4.0,
+                                "confidence": 0.9982412
+                            },
+                            {
+                                "word": "contest",
+                                "start": 4.0,
+                                "end": 4.5,
+                                "confidence": 0.9856634
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

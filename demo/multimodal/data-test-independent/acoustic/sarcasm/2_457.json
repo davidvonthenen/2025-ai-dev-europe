@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "bb7003b9-9417-4175-82b8-707bf5b9c955",
+        "sha256": "e0185b0e22576f35a5fa05f92001a6ed193d089c415a36223d3f02b74f3553b8",
+        "created": "2025-08-10T16:50:46.901Z",
+        "duration": 3.8530624,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yes we all know how cruel a parent can be about the flatness of a child phil",
+                        "confidence": 0.9953166,
+                        "words": [
+                            {
+                                "word": "yes",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.5396372
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.60213196
+                            },
+                            {
+                                "word": "all",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9970317
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.99841285
+                            },
+                            {
+                                "word": "how",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.9953166
+                            },
+                            {
+                                "word": "cruel",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.99836224
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.99266666
+                            },
+                            {
+                                "word": "parent",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9987575
+                            },
+                            {
+                                "word": "can",
+                                "start": 1.68,
+                                "end": 1.76,
+                                "confidence": 0.9957001
+                            },
+                            {
+                                "word": "be",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.99860954
+                            },
+                            {
+                                "word": "about",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.99371284
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.99714833
+                            },
+                            {
+                                "word": "flatness",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.9984904
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9952219
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.97854453
+                            },
+                            {
+                                "word": "child",
+                                "start": 3.36,
+                                "end": 3.6,
+                                "confidence": 0.7139466
+                            },
+                            {
+                                "word": "phil",
+                                "start": 3.6,
+                                "end": 3.8530624,
+                                "confidence": 0.8871857
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

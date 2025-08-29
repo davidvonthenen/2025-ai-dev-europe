@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d71f1eb5-7222-406b-8baa-f442298cd3c8",
+        "sha256": "f9e54b6c82a69d6002db3016bd239155ada5f39272d4656b0cee588f00f3b5f4",
+        "created": "2025-08-10T16:53:27.526Z",
+        "duration": 3.71375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "that's good just keep rubbing your head that'll turn back time",
+                        "confidence": 0.9984567,
+                        "words": [
+                            {
+                                "word": "that's",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.9901711
+                            },
+                            {
+                                "word": "good",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.98912597
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.9994972
+                            },
+                            {
+                                "word": "keep",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.9993304
+                            },
+                            {
+                                "word": "rubbing",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9983157
+                            },
+                            {
+                                "word": "your",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.99917835
+                            },
+                            {
+                                "word": "head",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.9984567
+                            },
+                            {
+                                "word": "that'll",
+                                "start": 2.3999999,
+                                "end": 2.8,
+                                "confidence": 0.83285224
+                            },
+                            {
+                                "word": "turn",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.9992397
+                            },
+                            {
+                                "word": "back",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.9987779
+                            },
+                            {
+                                "word": "time",
+                                "start": 3.1999998,
+                                "end": 3.6999998,
+                                "confidence": 0.99815357
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

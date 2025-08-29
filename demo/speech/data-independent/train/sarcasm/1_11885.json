@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "921a3a2f-9b0d-4606-a3fd-de8f538df0ce",
+        "sha256": "c0feeace6c21c065d961653282c0b8e41d31d71f9a8b47fd62fd5f759db8bd85",
+        "created": "2025-08-10T17:05:34.858Z",
+        "duration": 3.284,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah turns out half a dozen menorahs really sets a mood",
+                        "confidence": 0.99490345,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.6956036
+                            },
+                            {
+                                "word": "turns",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.59026086
+                            },
+                            {
+                                "word": "out",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99937797
+                            },
+                            {
+                                "word": "half",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9091082
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.99725634
+                            },
+                            {
+                                "word": "dozen",
+                                "start": 1.04,
+                                "end": 1.4399999,
+                                "confidence": 0.9999409
+                            },
+                            {
+                                "word": "menorahs",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.9285447
+                            },
+                            {
+                                "word": "really",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9956462
+                            },
+                            {
+                                "word": "sets",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.96433085
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99490345
+                            },
+                            {
+                                "word": "mood",
+                                "start": 2.6399999,
+                                "end": 3.1399999,
+                                "confidence": 0.9963136
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

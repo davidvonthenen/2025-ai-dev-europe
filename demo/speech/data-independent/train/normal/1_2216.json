@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "74ac5902-5029-4677-a06f-473ad4a4b39b",
+        "sha256": "f36ed2d7eb431edf371091aa7acd1c3f8a3328084ca6d9792db491fe2204826d",
+        "created": "2025-08-10T17:13:40.831Z",
+        "duration": 3.0066874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what about me why don't i get a shot",
+                        "confidence": 0.99126446,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.3998161
+                            },
+                            {
+                                "word": "about",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.8556254
+                            },
+                            {
+                                "word": "me",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.988917
+                            },
+                            {
+                                "word": "why",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9762881
+                            },
+                            {
+                                "word": "don't",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.99940467
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.99843043
+                            },
+                            {
+                                "word": "get",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.99908364
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.99126446
+                            },
+                            {
+                                "word": "shot",
+                                "start": 2.56,
+                                "end": 3.0066874,
+                                "confidence": 0.9937073
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

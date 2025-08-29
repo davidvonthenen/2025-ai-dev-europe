@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "17603f81-46c0-4ba9-a4f9-849e2fa1b865",
+        "sha256": "be5b5621d98ed2c1419687d652d64062578a8c1ae1d6e1cddd6fab62290d7b94",
+        "created": "2025-08-10T17:01:08.383Z",
+        "duration": 3.497375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "mom's friend phoebe is actually my birth mom",
+                        "confidence": 0.9926277,
+                        "words": [
+                            {
+                                "word": "mom's",
+                                "start": 0.0,
+                                "end": 0.32,
+                                "confidence": 0.754941
+                            },
+                            {
+                                "word": "friend",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99705553
+                            },
+                            {
+                                "word": "phoebe",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.8977585
+                            },
+                            {
+                                "word": "is",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.9759947
+                            },
+                            {
+                                "word": "actually",
+                                "start": 1.68,
+                                "end": 2.1599998,
+                                "confidence": 0.9926277
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.99914944
+                            },
+                            {
+                                "word": "birth",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.99781454
+                            },
+                            {
+                                "word": "mom",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.9839051
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

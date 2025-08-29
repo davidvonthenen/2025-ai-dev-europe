@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e2840439-f09f-4210-9d71-ebaaceac2966",
+        "sha256": "895a6b8e5e50f0b007edc023d9357c9f4467c62c3cf29ef2d035791cc7b1fe30",
+        "created": "2025-08-10T17:10:01.241Z",
+        "duration": 2.153375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what did he use a forklift",
+                        "confidence": 0.99110717,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.38883668
+                            },
+                            {
+                                "word": "did",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.99110717
+                            },
+                            {
+                                "word": "he",
+                                "start": 0.56,
+                                "end": 0.71999997,
+                                "confidence": 0.9865476
+                            },
+                            {
+                                "word": "use",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9969934
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9089718
+                            },
+                            {
+                                "word": "forklift",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.99896544
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

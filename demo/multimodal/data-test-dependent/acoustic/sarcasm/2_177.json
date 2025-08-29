@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "acdfdc77-9f1b-4ca0-aa2a-7e1746e44864",
+        "sha256": "39c69700253a81028ea98b66d7aa68704e88425c79a8c9df1d3c9915089a4ab3",
+        "created": "2025-08-10T16:45:25.711Z",
+        "duration": 2.9426875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i can show you an id if you want",
+                        "confidence": 0.9959425,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.9718826
+                            },
+                            {
+                                "word": "can",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.99892765
+                            },
+                            {
+                                "word": "show",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9957932
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9991742
+                            },
+                            {
+                                "word": "an",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9964972
+                            },
+                            {
+                                "word": "id",
+                                "start": 1.28,
+                                "end": 1.68,
+                                "confidence": 0.9925615
+                            },
+                            {
+                                "word": "if",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.784528
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.8399999,
+                                "end": 2.09,
+                                "confidence": 0.9992343
+                            },
+                            {
+                                "word": "want",
+                                "start": 2.09,
+                                "end": 2.59,
+                                "confidence": 0.9959425
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

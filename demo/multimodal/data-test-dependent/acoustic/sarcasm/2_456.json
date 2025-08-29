@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2871ff06-1f23-47c4-a2bf-c8f16f4f51e9",
+        "sha256": "26a48332e455b31db0c8f9b88d9580cb247988dbe197a943b34c1dc0b1f4b9d5",
+        "created": "2025-08-10T16:50:12.963Z",
+        "duration": 1.879375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and you're gonna make them all disappear",
+                        "confidence": 0.9955358,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.0,
+                                "end": 0.24,
+                                "confidence": 0.35017478
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9955358
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.7597534
+                            },
+                            {
+                                "word": "make",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.9965899
+                            },
+                            {
+                                "word": "them",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.9993705
+                            },
+                            {
+                                "word": "all",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.999461
+                            },
+                            {
+                                "word": "disappear",
+                                "start": 1.12,
+                                "end": 1.62,
+                                "confidence": 0.9605012
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

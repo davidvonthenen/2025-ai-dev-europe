@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "effee280-e48b-48ca-9e04-290f54b3aa8c",
+        "sha256": "3d92448fc6c510fe9e5a21db7bf505ecb80e7b4d5eefa75712c70e543197ea50",
+        "created": "2025-08-10T17:20:50.351Z",
+        "duration": 2.9,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "professor abbott's family want any of this stuff",
+                        "confidence": 0.9939229,
+                        "words": [
+                            {
+                                "word": "professor",
+                                "start": 0.24,
+                                "end": 0.71999997,
+                                "confidence": 0.49591932
+                            },
+                            {
+                                "word": "abbott's",
+                                "start": 0.71999997,
+                                "end": 1.1999999,
+                                "confidence": 0.9220222
+                            },
+                            {
+                                "word": "family",
+                                "start": 1.1999999,
+                                "end": 1.68,
+                                "confidence": 0.99759066
+                            },
+                            {
+                                "word": "want",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.9939229
+                            },
+                            {
+                                "word": "any",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9979426
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.1599998,
+                                "end": 2.24,
+                                "confidence": 0.99894124
+                            },
+                            {
+                                "word": "this",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.98461574
+                            },
+                            {
+                                "word": "stuff",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.9905902
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,148 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "01939728-d9bf-4198-9065-64437d6d818c",
+        "sha256": "f923523838f78fd9c0b0630c6a49e8ac2d7cf03c6a40720d642458958c94b554",
+        "created": "2025-08-10T17:18:57.423Z",
+        "duration": 6.6546874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "obviously we're no longer at justice league they have no choice but to switch to our muppet baby costumes",
+                        "confidence": 0.9957653,
+                        "words": [
+                            {
+                                "word": "obviously",
+                                "start": 0.88,
+                                "end": 1.36,
+                                "confidence": 0.8715377
+                            },
+                            {
+                                "word": "we're",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9957653
+                            },
+                            {
+                                "word": "no",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99764615
+                            },
+                            {
+                                "word": "longer",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.99968433
+                            },
+                            {
+                                "word": "at",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.54375756
+                            },
+                            {
+                                "word": "justice",
+                                "start": 2.32,
+                                "end": 2.8,
+                                "confidence": 0.97747076
+                            },
+                            {
+                                "word": "league",
+                                "start": 2.8,
+                                "end": 3.1999998,
+                                "confidence": 0.9927565
+                            },
+                            {
+                                "word": "they",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.49936828
+                            },
+                            {
+                                "word": "have",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.9993463
+                            },
+                            {
+                                "word": "no",
+                                "start": 3.6,
+                                "end": 3.84,
+                                "confidence": 0.9987418
+                            },
+                            {
+                                "word": "choice",
+                                "start": 3.84,
+                                "end": 4.16,
+                                "confidence": 0.9996383
+                            },
+                            {
+                                "word": "but",
+                                "start": 4.16,
+                                "end": 4.48,
+                                "confidence": 0.98879707
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.48,
+                                "end": 4.64,
+                                "confidence": 0.99732673
+                            },
+                            {
+                                "word": "switch",
+                                "start": 4.64,
+                                "end": 4.88,
+                                "confidence": 0.9994215
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.88,
+                                "end": 5.04,
+                                "confidence": 0.9987953
+                            },
+                            {
+                                "word": "our",
+                                "start": 5.04,
+                                "end": 5.2,
+                                "confidence": 0.9994369
+                            },
+                            {
+                                "word": "muppet",
+                                "start": 5.2,
+                                "end": 5.6,
+                                "confidence": 0.9709031
+                            },
+                            {
+                                "word": "baby",
+                                "start": 5.6,
+                                "end": 5.92,
+                                "confidence": 0.38656646
+                            },
+                            {
+                                "word": "costumes",
+                                "start": 5.92,
+                                "end": 6.42,
+                                "confidence": 0.9949653
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

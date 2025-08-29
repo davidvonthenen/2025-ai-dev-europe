@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a6f08df4-9921-4800-9b97-23276bb1061b",
+        "sha256": "6d5cfe7b9f8b3425c577fc28801df1da10018136b7b983ffe3a9ce46141cbe50",
+        "created": "2025-08-10T16:59:45.735Z",
+        "duration": 3.412,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and it came out squatter nut bosch",
+                        "confidence": 0.7449827,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.9189297
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.5488457
+                            },
+                            {
+                                "word": "came",
+                                "start": 0.39999998,
+                                "end": 0.9,
+                                "confidence": 0.9994103
+                            },
+                            {
+                                "word": "out",
+                                "start": 1.36,
+                                "end": 1.76,
+                                "confidence": 0.898013
+                            },
+                            {
+                                "word": "squatter",
+                                "start": 1.76,
+                                "end": 2.26,
+                                "confidence": 0.6498771
+                            },
+                            {
+                                "word": "nut",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.40054807
+                            },
+                            {
+                                "word": "bosch",
+                                "start": 2.6399999,
+                                "end": 3.1399999,
+                                "confidence": 0.7449827
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

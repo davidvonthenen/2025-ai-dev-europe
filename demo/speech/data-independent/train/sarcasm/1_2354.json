@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8a4f5037-cfeb-4e6c-905d-b8db40d8fa50",
+        "sha256": "01b6b3243393994784ba6e0e5627e70153108dda53118606e553a90e5576526c",
+        "created": "2025-08-10T17:10:44.347Z",
+        "duration": 3.348,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "so do cocaine smugglers write cocaine on the bar",
+                        "confidence": 0.9830058,
+                        "words": [
+                            {
+                                "word": "so",
+                                "start": 0.32,
+                                "end": 0.79999995,
+                                "confidence": 0.7065545
+                            },
+                            {
+                                "word": "do",
+                                "start": 0.79999995,
+                                "end": 1.12,
+                                "confidence": 0.97095025
+                            },
+                            {
+                                "word": "cocaine",
+                                "start": 1.12,
+                                "end": 1.5999999,
+                                "confidence": 0.9830058
+                            },
+                            {
+                                "word": "smugglers",
+                                "start": 1.5999999,
+                                "end": 2.0,
+                                "confidence": 0.96903616
+                            },
+                            {
+                                "word": "write",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.9908116
+                            },
+                            {
+                                "word": "cocaine",
+                                "start": 2.32,
+                                "end": 2.72,
+                                "confidence": 0.9917303
+                            },
+                            {
+                                "word": "on",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.99656737
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.98892885
+                            },
+                            {
+                                "word": "bar",
+                                "start": 3.04,
+                                "end": 3.348,
+                                "confidence": 0.6996776
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

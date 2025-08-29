@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "20e3400c-75af-4698-8b59-af636a19db6a",
+        "sha256": "e2991e297b16c6be303dd40a6a7148835359079373f65dc8b95613d877a3b360",
+        "created": "2025-08-10T17:05:16.284Z",
+        "duration": 3.476,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh you think coffee means coffee that is so sweet",
+                        "confidence": 0.99745667,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.7048302
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99184376
+                            },
+                            {
+                                "word": "think",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9828069
+                            },
+                            {
+                                "word": "coffee",
+                                "start": 1.1999999,
+                                "end": 1.5999999,
+                                "confidence": 0.99667144
+                            },
+                            {
+                                "word": "means",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.9978994
+                            },
+                            {
+                                "word": "coffee",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.7472497
+                            },
+                            {
+                                "word": "that",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.9984124
+                            },
+                            {
+                                "word": "is",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.999037
+                            },
+                            {
+                                "word": "so",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.9991289
+                            },
+                            {
+                                "word": "sweet",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.99745667
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

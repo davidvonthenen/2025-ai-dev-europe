@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "80981aae-88f6-4fcc-963e-dd73cd921b85",
+        "sha256": "c566176193ca877d625acced651eb3aa24f008d171371763bac81379116ecb15",
+        "created": "2025-08-10T16:51:55.182Z",
+        "duration": 4.87475,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you see now that i can see crying over but bambi is a cartoon",
+                        "confidence": 0.9926643,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.64,
+                                "end": 0.79999995,
+                                "confidence": 0.35271955
+                            },
+                            {
+                                "word": "see",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.63802826
+                            },
+                            {
+                                "word": "now",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.99213904
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.8056069
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.8549723
+                            },
+                            {
+                                "word": "can",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.9989833
+                            },
+                            {
+                                "word": "see",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9983132
+                            },
+                            {
+                                "word": "crying",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.9988174
+                            },
+                            {
+                                "word": "over",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.8412471
+                            },
+                            {
+                                "word": "but",
+                                "start": 2.56,
+                                "end": 2.8799999,
+                                "confidence": 0.99907386
+                            },
+                            {
+                                "word": "bambi",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.995303
+                            },
+                            {
+                                "word": "is",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.99085313
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.9199998,
+                                "end": 4.08,
+                                "confidence": 0.99895966
+                            },
+                            {
+                                "word": "cartoon",
+                                "start": 4.08,
+                                "end": 4.58,
+                                "confidence": 0.9926643
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8aa60bf4-d675-450f-ac4d-067a899d4d4e",
+        "sha256": "231524c7f8322366bc160949e9dff6e62a9aa60e2b8dff4679eb267d0367bc78",
+        "created": "2025-08-10T16:56:57.558Z",
+        "duration": 2.004,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "do you know a six letter word for red",
+                        "confidence": 0.998163,
+                        "words": [
+                            {
+                                "word": "do",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.9975495
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.24,
+                                "end": 0.32,
+                                "confidence": 0.995656
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9965305
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9933335
+                            },
+                            {
+                                "word": "six",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9996111
+                            },
+                            {
+                                "word": "letter",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9982205
+                            },
+                            {
+                                "word": "word",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9990502
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99866295
+                            },
+                            {
+                                "word": "red",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.998163
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

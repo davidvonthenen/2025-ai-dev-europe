@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "08cabeb2-c592-4c25-a233-00e375e66759",
+        "sha256": "9b284301624e7070076704f928ddc907fe027f6b5b5d09d8aa867f75caccce5b",
+        "created": "2025-08-10T16:55:10.457Z",
+        "duration": 1.812,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "gonna have to tell me how you did that",
+                        "confidence": 0.9984633,
+                        "words": [
+                            {
+                                "word": "gonna",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.9877692
+                            },
+                            {
+                                "word": "have",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9972101
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.32,
+                                "end": 0.336,
+                                "confidence": 0.99716836
+                            },
+                            {
+                                "word": "tell",
+                                "start": 0.336,
+                                "end": 0.352,
+                                "confidence": 0.99954575
+                            },
+                            {
+                                "word": "me",
+                                "start": 0.352,
+                                "end": 0.36799997,
+                                "confidence": 0.9995522
+                            },
+                            {
+                                "word": "how",
+                                "start": 0.36799997,
+                                "end": 0.38399997,
+                                "confidence": 0.9984633
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.38399997,
+                                "end": 0.39999998,
+                                "confidence": 0.9988902
+                            },
+                            {
+                                "word": "did",
+                                "start": 0.39999998,
+                                "end": 0.65,
+                                "confidence": 0.99898344
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.65,
+                                "end": 1.15,
+                                "confidence": 0.9910506
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

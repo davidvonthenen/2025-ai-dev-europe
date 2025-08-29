@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "9b4b6e18-e3e9-4fa0-9bb1-ed3483d273a7",
+        "sha256": "0c63e63efb4f9644404e60e488c6ca9043e2727ae768135dee0c04abfd327ead",
+        "created": "2025-08-10T16:42:53.360Z",
+        "duration": 4.5496874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh my no it was a little girl selling girl scout toilets",
+                        "confidence": 0.9974576,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.8297135
+                            },
+                            {
+                                "word": "my",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.6532594
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9957013
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99356467
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.88,
+                                "end": 0.96,
+                                "confidence": 0.9998167
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.999138
+                            },
+                            {
+                                "word": "little",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.9997707
+                            },
+                            {
+                                "word": "girl",
+                                "start": 1.36,
+                                "end": 1.5999999,
+                                "confidence": 0.99911016
+                            },
+                            {
+                                "word": "selling",
+                                "start": 1.5999999,
+                                "end": 2.0,
+                                "confidence": 0.9975368
+                            },
+                            {
+                                "word": "girl",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.5487054
+                            },
+                            {
+                                "word": "scout",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.99689263
+                            },
+                            {
+                                "word": "toilets",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.9974576
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

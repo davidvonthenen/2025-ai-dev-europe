@@ -1,0 +1,178 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ca21b175-be15-48b5-a27b-c88331327a12",
+        "sha256": "c5b4184c3542705c15aff8567f7a67b197b499e4959d5d4d3613501c8e42d3fe",
+        "created": "2025-08-10T17:02:53.373Z",
+        "duration": 8.254687,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "well there's always the possibility that a trash can spontaneously formed around the letter but occam's razor would suggest that someone threw it out",
+                        "confidence": 0.99766624,
+                        "words": [
+                            {
+                                "word": "well",
+                                "start": 0.24,
+                                "end": 0.71999997,
+                                "confidence": 0.7277844
+                            },
+                            {
+                                "word": "there's",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.8503088
+                            },
+                            {
+                                "word": "always",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.99914634
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.9689131
+                            },
+                            {
+                                "word": "possibility",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.99802136
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.6965469
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.7944698
+                            },
+                            {
+                                "word": "trash",
+                                "start": 2.32,
+                                "end": 2.6399999,
+                                "confidence": 0.9914249
+                            },
+                            {
+                                "word": "can",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.73477894
+                            },
+                            {
+                                "word": "spontaneously",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.99963963
+                            },
+                            {
+                                "word": "formed",
+                                "start": 3.6799998,
+                                "end": 4.0,
+                                "confidence": 0.9986878
+                            },
+                            {
+                                "word": "around",
+                                "start": 4.0,
+                                "end": 4.24,
+                                "confidence": 0.9994216
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.24,
+                                "end": 4.4,
+                                "confidence": 0.9993254
+                            },
+                            {
+                                "word": "letter",
+                                "start": 4.4,
+                                "end": 4.9,
+                                "confidence": 0.8763859
+                            },
+                            {
+                                "word": "but",
+                                "start": 5.2799997,
+                                "end": 5.52,
+                                "confidence": 0.9892468
+                            },
+                            {
+                                "word": "occam's",
+                                "start": 5.52,
+                                "end": 5.92,
+                                "confidence": 0.91219217
+                            },
+                            {
+                                "word": "razor",
+                                "start": 5.92,
+                                "end": 6.24,
+                                "confidence": 0.9844422
+                            },
+                            {
+                                "word": "would",
+                                "start": 6.24,
+                                "end": 6.48,
+                                "confidence": 0.99766624
+                            },
+                            {
+                                "word": "suggest",
+                                "start": 6.48,
+                                "end": 6.8799996,
+                                "confidence": 0.99912816
+                            },
+                            {
+                                "word": "that",
+                                "start": 6.8799996,
+                                "end": 7.04,
+                                "confidence": 0.9986236
+                            },
+                            {
+                                "word": "someone",
+                                "start": 7.04,
+                                "end": 7.44,
+                                "confidence": 0.9995449
+                            },
+                            {
+                                "word": "threw",
+                                "start": 7.44,
+                                "end": 7.68,
+                                "confidence": 0.99787223
+                            },
+                            {
+                                "word": "it",
+                                "start": 7.68,
+                                "end": 7.8399997,
+                                "confidence": 0.9995338
+                            },
+                            {
+                                "word": "out",
+                                "start": 7.8399997,
+                                "end": 8.254687,
+                                "confidence": 0.9943162
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d282a48f-c063-41e9-bd57-cf5335d6b0b2",
+        "sha256": "fe77ffb8f990ea390c478d73fce9820b4445afca6d55cd066a5e26eaff160974",
+        "created": "2025-08-10T16:44:21.489Z",
+        "duration": 4.0620623,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "our hand papa grows",
+                        "confidence": 0.6860924,
+                        "words": [
+                            {
+                                "word": "our",
+                                "start": 0.0,
+                                "end": 0.5,
+                                "confidence": 0.37382233
+                            },
+                            {
+                                "word": "hand",
+                                "start": 1.76,
+                                "end": 2.08,
+                                "confidence": 0.6860924
+                            },
+                            {
+                                "word": "papa",
+                                "start": 2.1599998,
+                                "end": 2.56,
+                                "confidence": 0.26550007
+                            },
+                            {
+                                "word": "grows",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.70547694
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

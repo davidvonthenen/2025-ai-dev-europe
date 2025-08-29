@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "274bd227-e9c9-4f80-83d4-6675d05abcae",
+        "sha256": "015f7de005412fb9da208ce6319731f39678225ae5313c9694993fa8c93b2349",
+        "created": "2025-08-10T16:42:26.957Z",
+        "duration": 3.71375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "rose i'm developing pictures from the magellan space",
+                        "confidence": 0.9980396,
+                        "words": [
+                            {
+                                "word": "rose",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.6378345
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.99683124
+                            },
+                            {
+                                "word": "developing",
+                                "start": 0.64,
+                                "end": 1.14,
+                                "confidence": 0.99957544
+                            },
+                            {
+                                "word": "pictures",
+                                "start": 1.1999999,
+                                "end": 1.5999999,
+                                "confidence": 0.99976164
+                            },
+                            {
+                                "word": "from",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.998401
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9906929
+                            },
+                            {
+                                "word": "magellan",
+                                "start": 2.0,
+                                "end": 2.5,
+                                "confidence": 0.9980396
+                            },
+                            {
+                                "word": "space",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.53014714
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

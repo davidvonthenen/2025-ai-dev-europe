@@ -1,0 +1,268 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "d69314bb-5296-40d0-9c64-3bf85fc7a3cf",
+        "sha256": "b0de0b84d2df972c14f7761842a60ef9ad0e3630076545d72a267ea295b0c0bd",
+        "created": "2025-08-10T17:14:43.997Z",
+        "duration": 12.308,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "to all the good times we had like when we went camping and spent that night telling each other all our secrets i told him i'm addicted to pedicures and he told me he lost his virginity to his",
+                        "confidence": 0.9977896,
+                        "words": [
+                            {
+                                "word": "to",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.95269144
+                            },
+                            {
+                                "word": "all",
+                                "start": 0.39999998,
+                                "end": 0.55999994,
+                                "confidence": 0.998288
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.55999994,
+                                "end": 0.71999997,
+                                "confidence": 0.99860364
+                            },
+                            {
+                                "word": "good",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99964726
+                            },
+                            {
+                                "word": "times",
+                                "start": 0.96,
+                                "end": 1.36,
+                                "confidence": 0.9996637
+                            },
+                            {
+                                "word": "we",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9993311
+                            },
+                            {
+                                "word": "had",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.84003955
+                            },
+                            {
+                                "word": "like",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.9969655
+                            },
+                            {
+                                "word": "when",
+                                "start": 2.32,
+                                "end": 2.48,
+                                "confidence": 0.9993905
+                            },
+                            {
+                                "word": "we",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.9993994
+                            },
+                            {
+                                "word": "went",
+                                "start": 2.6399999,
+                                "end": 3.1399999,
+                                "confidence": 0.9992151
+                            },
+                            {
+                                "word": "camping",
+                                "start": 3.1999998,
+                                "end": 3.6,
+                                "confidence": 0.9998165
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.6,
+                                "end": 3.84,
+                                "confidence": 0.9814378
+                            },
+                            {
+                                "word": "spent",
+                                "start": 3.84,
+                                "end": 4.16,
+                                "confidence": 0.7963793
+                            },
+                            {
+                                "word": "that",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.9965759
+                            },
+                            {
+                                "word": "night",
+                                "start": 4.3199997,
+                                "end": 4.56,
+                                "confidence": 0.99953496
+                            },
+                            {
+                                "word": "telling",
+                                "start": 4.56,
+                                "end": 4.7999997,
+                                "confidence": 0.99552685
+                            },
+                            {
+                                "word": "each",
+                                "start": 4.7999997,
+                                "end": 4.96,
+                                "confidence": 0.9995426
+                            },
+                            {
+                                "word": "other",
+                                "start": 4.96,
+                                "end": 5.2799997,
+                                "confidence": 0.9990785
+                            },
+                            {
+                                "word": "all",
+                                "start": 5.2799997,
+                                "end": 5.52,
+                                "confidence": 0.9977896
+                            },
+                            {
+                                "word": "our",
+                                "start": 5.52,
+                                "end": 5.7599998,
+                                "confidence": 0.9968971
+                            },
+                            {
+                                "word": "secrets",
+                                "start": 5.7599998,
+                                "end": 6.2599998,
+                                "confidence": 0.90329945
+                            },
+                            {
+                                "word": "i",
+                                "start": 6.64,
+                                "end": 6.8799996,
+                                "confidence": 0.75933015
+                            },
+                            {
+                                "word": "told",
+                                "start": 6.8799996,
+                                "end": 7.2,
+                                "confidence": 0.8827421
+                            },
+                            {
+                                "word": "him",
+                                "start": 7.2,
+                                "end": 7.6,
+                                "confidence": 0.78860605
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 7.6,
+                                "end": 7.7599998,
+                                "confidence": 0.99737984
+                            },
+                            {
+                                "word": "addicted",
+                                "start": 7.7599998,
+                                "end": 8.26,
+                                "confidence": 0.9994124
+                            },
+                            {
+                                "word": "to",
+                                "start": 8.32,
+                                "end": 8.48,
+                                "confidence": 0.9995041
+                            },
+                            {
+                                "word": "pedicures",
+                                "start": 8.48,
+                                "end": 8.98,
+                                "confidence": 0.9402538
+                            },
+                            {
+                                "word": "and",
+                                "start": 9.2,
+                                "end": 9.7,
+                                "confidence": 0.9986268
+                            },
+                            {
+                                "word": "he",
+                                "start": 10.0,
+                                "end": 10.08,
+                                "confidence": 0.99720806
+                            },
+                            {
+                                "word": "told",
+                                "start": 10.08,
+                                "end": 10.32,
+                                "confidence": 0.9993161
+                            },
+                            {
+                                "word": "me",
+                                "start": 10.32,
+                                "end": 10.48,
+                                "confidence": 0.99917537
+                            },
+                            {
+                                "word": "he",
+                                "start": 10.48,
+                                "end": 10.639999,
+                                "confidence": 0.9897221
+                            },
+                            {
+                                "word": "lost",
+                                "start": 10.639999,
+                                "end": 10.88,
+                                "confidence": 0.99984586
+                            },
+                            {
+                                "word": "his",
+                                "start": 10.88,
+                                "end": 11.04,
+                                "confidence": 0.9977841
+                            },
+                            {
+                                "word": "virginity",
+                                "start": 11.04,
+                                "end": 11.54,
+                                "confidence": 0.9997844
+                            },
+                            {
+                                "word": "to",
+                                "start": 11.679999,
+                                "end": 11.84,
+                                "confidence": 0.98745906
+                            },
+                            {
+                                "word": "his",
+                                "start": 11.84,
+                                "end": 12.308,
+                                "confidence": 0.98039126
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

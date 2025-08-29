@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ed6c8481-2514-41ea-995d-da79fb8f0d5a",
+        "sha256": "9a398982e221fe67ed08edb0c2e69759d8f030896be082281621b7e18f585be1",
+        "created": "2025-08-10T17:10:13.088Z",
+        "duration": 3.988,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "maybe when i publish it i'll include an inhaler",
+                        "confidence": 0.9947103,
+                        "words": [
+                            {
+                                "word": "maybe",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9857302
+                            },
+                            {
+                                "word": "when",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.9943193
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.9986268
+                            },
+                            {
+                                "word": "publish",
+                                "start": 1.4399999,
+                                "end": 1.76,
+                                "confidence": 0.9910449
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.9233167
+                            },
+                            {
+                                "word": "i'll",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9973738
+                            },
+                            {
+                                "word": "include",
+                                "start": 2.08,
+                                "end": 2.3999999,
+                                "confidence": 0.9962471
+                            },
+                            {
+                                "word": "an",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9947103
+                            },
+                            {
+                                "word": "inhaler",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.9961073
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

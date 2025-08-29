@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c9545859-79fe-43bf-8c0f-d1df3ae48d20",
+        "sha256": "895afaa6cfda182b0e8d6aad11ad7f04c997803d78a113b4de46e2bdc13fc156",
+        "created": "2025-08-10T16:56:35.552Z",
+        "duration": 0.7026875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what are you up to",
+                        "confidence": 0.93691826,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.6404914
+                            },
+                            {
+                                "word": "are",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.5544031
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9979102
+                            },
+                            {
+                                "word": "up",
+                                "start": 0.39999998,
+                                "end": 0.55134374,
+                                "confidence": 0.9929623
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.55134374,
+                                "end": 0.7026875,
+                                "confidence": 0.93691826
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

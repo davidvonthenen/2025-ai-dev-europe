@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "889e6523-67c0-47c8-ba79-ea27865dad02",
+        "sha256": "201ea3a2ecc7dbfde6355a604ada281b249393487c55f927cb331c586ccc9db5",
+        "created": "2025-08-10T16:44:12.677Z",
+        "duration": 3.13325,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "the liberace marquis at caesar's palace",
+                        "confidence": 0.97172046,
+                        "words": [
+                            {
+                                "word": "the",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.83639175
+                            },
+                            {
+                                "word": "liberace",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.9819175
+                            },
+                            {
+                                "word": "marquis",
+                                "start": 1.28,
+                                "end": 1.5999999,
+                                "confidence": 0.7824937
+                            },
+                            {
+                                "word": "at",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.9916257
+                            },
+                            {
+                                "word": "caesar's",
+                                "start": 1.92,
+                                "end": 2.32,
+                                "confidence": 0.97172046
+                            },
+                            {
+                                "word": "palace",
+                                "start": 2.32,
+                                "end": 2.82,
+                                "confidence": 0.9713743
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

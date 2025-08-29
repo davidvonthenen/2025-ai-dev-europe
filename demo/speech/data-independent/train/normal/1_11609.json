@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "319b7ea2-a919-4425-9afa-5b7f86fb2e9c",
+        "sha256": "e7eb6106a9c22d86453f2c88b9f8d279732bd1322960f4ba3329aef1b5684bd3",
+        "created": "2025-08-10T17:23:04.512Z",
+        "duration": 4.841375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i've created some other user accounts so i can post positive comments about their paper",
+                        "confidence": 0.9993666,
+                        "words": [
+                            {
+                                "word": "i've",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.8986697
+                            },
+                            {
+                                "word": "created",
+                                "start": 0.39999998,
+                                "end": 0.88,
+                                "confidence": 0.9990502
+                            },
+                            {
+                                "word": "some",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9996948
+                            },
+                            {
+                                "word": "other",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9993666
+                            },
+                            {
+                                "word": "user",
+                                "start": 1.4399999,
+                                "end": 1.8399999,
+                                "confidence": 0.99756277
+                            },
+                            {
+                                "word": "accounts",
+                                "start": 1.8399999,
+                                "end": 2.24,
+                                "confidence": 0.9416871
+                            },
+                            {
+                                "word": "so",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.68473285
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.99978536
+                            },
+                            {
+                                "word": "can",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.999757
+                            },
+                            {
+                                "word": "post",
+                                "start": 2.8,
+                                "end": 3.12,
+                                "confidence": 0.9989794
+                            },
+                            {
+                                "word": "positive",
+                                "start": 3.12,
+                                "end": 3.52,
+                                "confidence": 0.99961925
+                            },
+                            {
+                                "word": "comments",
+                                "start": 3.52,
+                                "end": 3.9199998,
+                                "confidence": 0.9997961
+                            },
+                            {
+                                "word": "about",
+                                "start": 3.9199998,
+                                "end": 4.16,
+                                "confidence": 0.99949527
+                            },
+                            {
+                                "word": "their",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.7991919
+                            },
+                            {
+                                "word": "paper",
+                                "start": 4.3199997,
+                                "end": 4.8199997,
+                                "confidence": 0.962313
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

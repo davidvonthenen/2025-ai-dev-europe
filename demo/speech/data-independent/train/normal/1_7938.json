@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "cd50e04b-53d1-4cbc-8191-42086de15037",
+        "sha256": "38604784831762f59c8e9575553391e46fbf9e43d4c1a19372c24b18add447c3",
+        "created": "2025-08-10T17:15:44.809Z",
+        "duration": 5.609375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "come on let's just start walking it's gotta be a gas station or something nearby",
+                        "confidence": 0.99651235,
+                        "words": [
+                            {
+                                "word": "come",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.7871341
+                            },
+                            {
+                                "word": "on",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.8227026
+                            },
+                            {
+                                "word": "let's",
+                                "start": 0.64,
+                                "end": 0.96,
+                                "confidence": 0.9960088
+                            },
+                            {
+                                "word": "just",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9425487
+                            },
+                            {
+                                "word": "start",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.9983242
+                            },
+                            {
+                                "word": "walking",
+                                "start": 1.52,
+                                "end": 2.0,
+                                "confidence": 0.9972741
+                            },
+                            {
+                                "word": "it's",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.84504014
+                            },
+                            {
+                                "word": "gotta",
+                                "start": 2.1599998,
+                                "end": 2.48,
+                                "confidence": 0.90816563
+                            },
+                            {
+                                "word": "be",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99651235
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.9977202
+                            },
+                            {
+                                "word": "gas",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.99996436
+                            },
+                            {
+                                "word": "station",
+                                "start": 2.96,
+                                "end": 3.28,
+                                "confidence": 0.99977094
+                            },
+                            {
+                                "word": "or",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.9925856
+                            },
+                            {
+                                "word": "something",
+                                "start": 3.52,
+                                "end": 4.0,
+                                "confidence": 0.99877924
+                            },
+                            {
+                                "word": "nearby",
+                                "start": 4.0,
+                                "end": 4.5,
+                                "confidence": 0.9966438
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

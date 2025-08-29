@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "89fae7bc-a38f-4a36-a726-c4044354dd26",
+        "sha256": "24837787953bb717f396dca6ad078c41f6c61dd31bb8e4520de5023d06a9cf77",
+        "created": "2025-08-10T17:02:32.045Z",
+        "duration": 2.793375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "well if that's all it takes it's a good thing you don't have a dog",
+                        "confidence": 0.9973605,
+                        "words": [
+                            {
+                                "word": "well",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.7317378
+                            },
+                            {
+                                "word": "if",
+                                "start": 0.56,
+                                "end": 0.64,
+                                "confidence": 0.8973108
+                            },
+                            {
+                                "word": "that's",
+                                "start": 0.64,
+                                "end": 0.79999995,
+                                "confidence": 0.9992831
+                            },
+                            {
+                                "word": "all",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.99947447
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.04,
+                                "end": 1.12,
+                                "confidence": 0.9988116
+                            },
+                            {
+                                "word": "takes",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9823344
+                            },
+                            {
+                                "word": "it's",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99715656
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.99653316
+                            },
+                            {
+                                "word": "good",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.99986434
+                            },
+                            {
+                                "word": "thing",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.9988287
+                            },
+                            {
+                                "word": "you",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.9919925
+                            },
+                            {
+                                "word": "don't",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.99963784
+                            },
+                            {
+                                "word": "have",
+                                "start": 2.1599998,
+                                "end": 2.24,
+                                "confidence": 0.9993156
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9973605
+                            },
+                            {
+                                "word": "dog",
+                                "start": 2.3999999,
+                                "end": 2.793375,
+                                "confidence": 0.9970106
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

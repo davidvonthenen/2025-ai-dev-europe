@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e222072c-595a-49d9-90c0-ad2754a28b76",
+        "sha256": "d28ccdcc2ff909353ab1b26bce47bb6dcbe2fae683d44df6b14d0dc379fe466b",
+        "created": "2025-08-10T16:52:48.526Z",
+        "duration": 2.3205626,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and the bunny got away",
+                        "confidence": 0.9745689,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 0.32,
+                                "end": 0.56,
+                                "confidence": 0.57305634
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.56,
+                                "end": 0.71999997,
+                                "confidence": 0.9888765
+                            },
+                            {
+                                "word": "bunny",
+                                "start": 0.71999997,
+                                "end": 1.1999999,
+                                "confidence": 0.9637132
+                            },
+                            {
+                                "word": "got",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99670607
+                            },
+                            {
+                                "word": "away",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.9745689
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

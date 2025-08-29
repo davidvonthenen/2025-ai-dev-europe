@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f2d0c6a7-90f2-4269-829e-1eb69319c684",
+        "sha256": "b7b4909418083f17d6ea295d1963f693ebf5fbe4d92949205d65ba6db0c8e536",
+        "created": "2025-08-10T17:19:50.047Z",
+        "duration": 6.505375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "technically yes but if you'll notice reversible",
+                        "confidence": 0.8997073,
+                        "words": [
+                            {
+                                "word": "technically",
+                                "start": 0.56,
+                                "end": 1.06,
+                                "confidence": 0.8997073
+                            },
+                            {
+                                "word": "yes",
+                                "start": 1.1999999,
+                                "end": 1.5999999,
+                                "confidence": 0.88702357
+                            },
+                            {
+                                "word": "but",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.9983816
+                            },
+                            {
+                                "word": "if",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.95586956
+                            },
+                            {
+                                "word": "you'll",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.9974551
+                            },
+                            {
+                                "word": "notice",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.7710757
+                            },
+                            {
+                                "word": "reversible",
+                                "start": 4.64,
+                                "end": 5.14,
+                                "confidence": 0.65477467
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

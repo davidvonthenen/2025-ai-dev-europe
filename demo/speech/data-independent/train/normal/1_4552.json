@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2f8e1c51-3386-4165-acc5-b326410380bc",
+        "sha256": "4a3a69ed9aa33701a58fffcc664e7e04c478d5306c8a95cd826a1a2bb79180b4",
+        "created": "2025-08-10T17:19:37.523Z",
+        "duration": 5.289375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "so anyway to make a long story short turns out i have an unusually firm cervix",
+                        "confidence": 0.9989819,
+                        "words": [
+                            {
+                                "word": "so",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.9952042
+                            },
+                            {
+                                "word": "anyway",
+                                "start": 0.39999998,
+                                "end": 0.88,
+                                "confidence": 0.78555393
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99950933
+                            },
+                            {
+                                "word": "make",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9998228
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.9991166
+                            },
+                            {
+                                "word": "long",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99983644
+                            },
+                            {
+                                "word": "story",
+                                "start": 1.52,
+                                "end": 1.92,
+                                "confidence": 0.9989819
+                            },
+                            {
+                                "word": "short",
+                                "start": 1.92,
+                                "end": 2.3999999,
+                                "confidence": 0.9893859
+                            },
+                            {
+                                "word": "turns",
+                                "start": 2.3999999,
+                                "end": 2.72,
+                                "confidence": 0.9813774
+                            },
+                            {
+                                "word": "out",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.99951637
+                            },
+                            {
+                                "word": "i",
+                                "start": 2.8799999,
+                                "end": 2.96,
+                                "confidence": 0.97532314
+                            },
+                            {
+                                "word": "have",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.99943584
+                            },
+                            {
+                                "word": "an",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.99802643
+                            },
+                            {
+                                "word": "unusually",
+                                "start": 3.28,
+                                "end": 3.76,
+                                "confidence": 0.99880314
+                            },
+                            {
+                                "word": "firm",
+                                "start": 3.76,
+                                "end": 4.16,
+                                "confidence": 0.9997296
+                            },
+                            {
+                                "word": "cervix",
+                                "start": 4.16,
+                                "end": 4.66,
+                                "confidence": 0.9985333
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

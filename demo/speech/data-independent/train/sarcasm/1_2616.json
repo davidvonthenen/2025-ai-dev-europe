@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "00b495a8-41cd-41eb-a6ac-f8ab684d665f",
+        "sha256": "6e7bb51f8ddd94cb62d304582429dcdb7c666d7580bc58799441998546f217b0",
+        "created": "2025-08-10T17:02:44.564Z",
+        "duration": 4.457375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "sure maybe a tableau of me trying to pummel you to death",
+                        "confidence": 0.9988273,
+                        "words": [
+                            {
+                                "word": "sure",
+                                "start": 0.56,
+                                "end": 1.06,
+                                "confidence": 0.9567464
+                            },
+                            {
+                                "word": "maybe",
+                                "start": 1.12,
+                                "end": 1.4399999,
+                                "confidence": 0.99712414
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.99854714
+                            },
+                            {
+                                "word": "tableau",
+                                "start": 1.5999999,
+                                "end": 2.0,
+                                "confidence": 0.9956027
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.0,
+                                "end": 2.08,
+                                "confidence": 0.99928206
+                            },
+                            {
+                                "word": "me",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.9995004
+                            },
+                            {
+                                "word": "trying",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.9975643
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.56,
+                                "end": 2.6399999,
+                                "confidence": 0.9990357
+                            },
+                            {
+                                "word": "pummel",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.9988273
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.9997222
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.9993544
+                            },
+                            {
+                                "word": "death",
+                                "start": 3.28,
+                                "end": 3.78,
+                                "confidence": 0.9889574
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

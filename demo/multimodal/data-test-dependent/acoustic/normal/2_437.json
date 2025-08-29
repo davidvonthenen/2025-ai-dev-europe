@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "86588a91-1997-4215-a07c-f1525ef18e5e",
+        "sha256": "c20b2121e53ba81310b952d5b09a2f8a321532ec52d6fa989f9e63e2b6d5368f",
+        "created": "2025-08-10T17:02:02.248Z",
+        "duration": 3.4546876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay first of all chasing the churro guy is not jogging",
+                        "confidence": 0.99151045,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.39999998,
+                                "end": 0.79999995,
+                                "confidence": 0.9775063
+                            },
+                            {
+                                "word": "first",
+                                "start": 0.79999995,
+                                "end": 1.04,
+                                "confidence": 0.94770557
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.04,
+                                "end": 1.12,
+                                "confidence": 0.9988048
+                            },
+                            {
+                                "word": "all",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.97978157
+                            },
+                            {
+                                "word": "chasing",
+                                "start": 1.28,
+                                "end": 1.5999999,
+                                "confidence": 0.9938526
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.5999999,
+                                "end": 1.76,
+                                "confidence": 0.9789873
+                            },
+                            {
+                                "word": "churro",
+                                "start": 1.76,
+                                "end": 2.1599998,
+                                "confidence": 0.99151045
+                            },
+                            {
+                                "word": "guy",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.99842995
+                            },
+                            {
+                                "word": "is",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.9986338
+                            },
+                            {
+                                "word": "not",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.99903476
+                            },
+                            {
+                                "word": "jogging",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.9711933
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

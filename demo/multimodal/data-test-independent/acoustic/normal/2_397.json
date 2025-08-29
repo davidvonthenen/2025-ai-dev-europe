@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "052ca903-2be6-4de2-927c-30acf32ec597",
+        "sha256": "4053893db5a882dbfb31146b571a9576839e584cc12afd4f8ceb626d9b869b0e",
+        "created": "2025-08-10T17:00:22.207Z",
+        "duration": 1.044,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you still love me",
+                        "confidence": 0.99869245,
+                        "words": [
+                            {
+                                "word": "you",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.7579648
+                            },
+                            {
+                                "word": "still",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.99869245
+                            },
+                            {
+                                "word": "love",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9991172
+                            },
+                            {
+                                "word": "me",
+                                "start": 0.71999997,
+                                "end": 1.044,
+                                "confidence": 0.99581456
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "059cd93f-4e85-4e0d-9f83-7dab329f15f5",
+        "sha256": "201847b8b2efb0daf29242eae2c7443039cb6adc6600a32279fa02a355fa2264",
+        "created": "2025-08-10T16:43:39.764Z",
+        "duration": 5.0605,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i'm sorry sophia but in dorothy's defense it sure does sound a lot like her",
+                        "confidence": 0.99804074,
+                        "words": [
+                            {
+                                "word": "i'm",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.99552536
+                            },
+                            {
+                                "word": "sorry",
+                                "start": 0.64,
+                                "end": 1.12,
+                                "confidence": 0.9745989
+                            },
+                            {
+                                "word": "sophia",
+                                "start": 1.12,
+                                "end": 1.4399999,
+                                "confidence": 0.69685584
+                            },
+                            {
+                                "word": "but",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.9995677
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99513286
+                            },
+                            {
+                                "word": "dorothy's",
+                                "start": 1.8399999,
+                                "end": 2.32,
+                                "confidence": 0.9982998
+                            },
+                            {
+                                "word": "defense",
+                                "start": 2.32,
+                                "end": 2.82,
+                                "confidence": 0.9411043
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.8206865
+                            },
+                            {
+                                "word": "sure",
+                                "start": 3.1999998,
+                                "end": 3.52,
+                                "confidence": 0.9991786
+                            },
+                            {
+                                "word": "does",
+                                "start": 3.52,
+                                "end": 3.84,
+                                "confidence": 0.99958056
+                            },
+                            {
+                                "word": "sound",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.9989994
+                            },
+                            {
+                                "word": "a",
+                                "start": 4.08,
+                                "end": 4.16,
+                                "confidence": 0.99918574
+                            },
+                            {
+                                "word": "lot",
+                                "start": 4.16,
+                                "end": 4.48,
+                                "confidence": 0.99980325
+                            },
+                            {
+                                "word": "like",
+                                "start": 4.48,
+                                "end": 4.64,
+                                "confidence": 0.99804074
+                            },
+                            {
+                                "word": "her",
+                                "start": 4.64,
+                                "end": 5.0605,
+                                "confidence": 0.9916672
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

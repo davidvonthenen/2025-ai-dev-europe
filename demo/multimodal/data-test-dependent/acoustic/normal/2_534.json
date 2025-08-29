@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "40631880-1355-4bf4-83da-411154220ed6",
+        "sha256": "6fb72d73e92bc2a9cec320b07da52ade55786cc24a85775020b79c99886e98fe",
+        "created": "2025-08-10T16:59:23.663Z",
+        "duration": 1.0226876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh come on",
+                        "confidence": 0.9763943,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.95513904
+                            },
+                            {
+                                "word": "come",
+                                "start": 0.16,
+                                "end": 0.41,
+                                "confidence": 0.9785615
+                            },
+                            {
+                                "word": "on",
+                                "start": 0.41,
+                                "end": 0.90999997,
+                                "confidence": 0.9763943
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

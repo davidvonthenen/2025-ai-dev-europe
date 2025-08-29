@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2f876f4b-ac31-4ec4-8123-e6bb8f86d016",
+        "sha256": "f7fb52d4a254e711cd10a76d7a5aaa3e99830b28c78f50c71b59d8e69eb58dbd",
+        "created": "2025-08-10T17:12:00.740Z",
+        "duration": 5.396,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no i'm behind on my wiki readings i'm kind of in a john grisham kick right now",
+                        "confidence": 0.99325985,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9200078
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9953936
+                            },
+                            {
+                                "word": "behind",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9991375
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.92018914
+                            },
+                            {
+                                "word": "my",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9950364
+                            },
+                            {
+                                "word": "wiki",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.5225143
+                            },
+                            {
+                                "word": "readings",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.8060441
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.951151
+                            },
+                            {
+                                "word": "kind",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.89986694
+                            },
+                            {
+                                "word": "of",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.99607277
+                            },
+                            {
+                                "word": "in",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.61186177
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.1999998,
+                                "end": 3.28,
+                                "confidence": 0.99325985
+                            },
+                            {
+                                "word": "john",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.8683907
+                            },
+                            {
+                                "word": "grisham",
+                                "start": 3.52,
+                                "end": 3.9199998,
+                                "confidence": 0.9986647
+                            },
+                            {
+                                "word": "kick",
+                                "start": 3.9199998,
+                                "end": 4.16,
+                                "confidence": 0.9939452
+                            },
+                            {
+                                "word": "right",
+                                "start": 4.16,
+                                "end": 4.24,
+                                "confidence": 0.99580514
+                            },
+                            {
+                                "word": "now",
+                                "start": 4.24,
+                                "end": 4.74,
+                                "confidence": 0.9951346
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

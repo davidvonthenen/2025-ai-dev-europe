@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b0acf7f8-c9df-456e-bf91-f5affb7b9079",
+        "sha256": "6576caae7f3018abfe9da5a4c838ac2a4f609d914c720080c5d4a9eb8b058def",
+        "created": "2025-08-10T16:45:31.932Z",
+        "duration": 4.2478123,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah either that or gloria estefan was right eventually the rhythm is going to get you",
+                        "confidence": 0.9962451,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.6734959
+                            },
+                            {
+                                "word": "either",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.95915705
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9971513
+                            },
+                            {
+                                "word": "or",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9805534
+                            },
+                            {
+                                "word": "gloria",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9870511
+                            },
+                            {
+                                "word": "estefan",
+                                "start": 0.96,
+                                "end": 1.46,
+                                "confidence": 0.9884823
+                            },
+                            {
+                                "word": "was",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.99701935
+                            },
+                            {
+                                "word": "right",
+                                "start": 1.76,
+                                "end": 2.24,
+                                "confidence": 0.9201225
+                            },
+                            {
+                                "word": "eventually",
+                                "start": 2.24,
+                                "end": 2.72,
+                                "confidence": 0.97030216
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.99881905
+                            },
+                            {
+                                "word": "rhythm",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.9993156
+                            },
+                            {
+                                "word": "is",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.999046
+                            },
+                            {
+                                "word": "going",
+                                "start": 3.36,
+                                "end": 3.6,
+                                "confidence": 0.998594
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.6,
+                                "end": 3.76,
+                                "confidence": 0.99738187
+                            },
+                            {
+                                "word": "get",
+                                "start": 3.76,
+                                "end": 3.9199998,
+                                "confidence": 0.9962451
+                            },
+                            {
+                                "word": "you",
+                                "start": 3.9199998,
+                                "end": 4.2478123,
+                                "confidence": 0.96277714
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

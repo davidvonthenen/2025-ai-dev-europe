@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ccabae46-8de1-4d0b-bd5e-eda5495f7a35",
+        "sha256": "9e9ee3fc983f87acf31d845ef6c2bdd09d5868cf3b18773d8b73dff25e71de9d",
+        "created": "2025-08-10T17:10:23.398Z",
+        "duration": 7.977375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "like bert and ernie you guys even teach me stuff about words and numbers",
+                        "confidence": 0.9992987,
+                        "words": [
+                            {
+                                "word": "like",
+                                "start": 1.04,
+                                "end": 1.4399999,
+                                "confidence": 0.8737292
+                            },
+                            {
+                                "word": "bert",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.92367584
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99459547
+                            },
+                            {
+                                "word": "ernie",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.9949331
+                            },
+                            {
+                                "word": "you",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.9833906
+                            },
+                            {
+                                "word": "guys",
+                                "start": 4.3199997,
+                                "end": 4.56,
+                                "confidence": 0.9992987
+                            },
+                            {
+                                "word": "even",
+                                "start": 4.56,
+                                "end": 4.7999997,
+                                "confidence": 0.9994832
+                            },
+                            {
+                                "word": "teach",
+                                "start": 4.7999997,
+                                "end": 5.04,
+                                "confidence": 0.9995999
+                            },
+                            {
+                                "word": "me",
+                                "start": 5.04,
+                                "end": 5.2,
+                                "confidence": 0.9998166
+                            },
+                            {
+                                "word": "stuff",
+                                "start": 5.2,
+                                "end": 5.44,
+                                "confidence": 0.99975604
+                            },
+                            {
+                                "word": "about",
+                                "start": 5.44,
+                                "end": 5.68,
+                                "confidence": 0.99944955
+                            },
+                            {
+                                "word": "words",
+                                "start": 5.68,
+                                "end": 6.0,
+                                "confidence": 0.9998988
+                            },
+                            {
+                                "word": "and",
+                                "start": 6.0,
+                                "end": 6.16,
+                                "confidence": 0.9988047
+                            },
+                            {
+                                "word": "numbers",
+                                "start": 6.16,
+                                "end": 6.66,
+                                "confidence": 0.9991628
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

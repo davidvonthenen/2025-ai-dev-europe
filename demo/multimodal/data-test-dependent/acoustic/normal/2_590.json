@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "78d21bf5-27a8-4531-af47-42a0c11f4a8f",
+        "sha256": "82498a2f7005ebe8ac81fc4b5c0ccbfe4f1b44ac201ded2992c32e91ac81a52a",
+        "created": "2025-08-10T16:59:49.452Z",
+        "duration": 1.705375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah i i don't think so joe",
+                        "confidence": 0.9390338,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.89048177
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.9390338
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.64299905
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9993506
+                            },
+                            {
+                                "word": "think",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9991967
+                            },
+                            {
+                                "word": "so",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.9718914
+                            },
+                            {
+                                "word": "joe",
+                                "start": 1.28,
+                                "end": 1.705375,
+                                "confidence": 0.7814895
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

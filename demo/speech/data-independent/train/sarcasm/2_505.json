@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "eef23aef-f38d-4dab-8bbe-f64ad6f96916",
+        "sha256": "e11148754c4f90c749f704804d866606c30cde90076d0bf8f752cf621e21bf79",
+        "created": "2025-08-10T16:43:04.196Z",
+        "duration": 4.3406873,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "to feed the cat room",
+                        "confidence": 0.8743896,
+                        "words": [
+                            {
+                                "word": "to",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.8685807
+                            },
+                            {
+                                "word": "feed",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.95248276
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.24,
+                                "end": 0.32,
+                                "confidence": 0.99446577
+                            },
+                            {
+                                "word": "cat",
+                                "start": 0.32,
+                                "end": 0.82,
+                                "confidence": 0.8743896
+                            },
+                            {
+                                "word": "room",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.67520314
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

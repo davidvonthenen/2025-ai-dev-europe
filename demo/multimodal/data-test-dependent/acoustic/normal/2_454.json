@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7215d0c8-8afc-43eb-b5ad-11eb7047a64b",
+        "sha256": "1abe2dcb3df06e515416d21485a0d557e40dd5af9b42e4db959dcd017754147b",
+        "created": "2025-08-10T16:59:34.648Z",
+        "duration": 7.785375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "ross there's something that i've i've got to tell you there's there's someone else",
+                        "confidence": 0.9976802,
+                        "words": [
+                            {
+                                "word": "ross",
+                                "start": 0.08,
+                                "end": 0.48,
+                                "confidence": 0.9383992
+                            },
+                            {
+                                "word": "there's",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.9976802
+                            },
+                            {
+                                "word": "something",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99941766
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.99463093
+                            },
+                            {
+                                "word": "i've",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.9978256
+                            },
+                            {
+                                "word": "i've",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.9969604
+                            },
+                            {
+                                "word": "got",
+                                "start": 2.1599998,
+                                "end": 2.32,
+                                "confidence": 0.9988876
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.32,
+                                "end": 2.3999999,
+                                "confidence": 0.9961389
+                            },
+                            {
+                                "word": "tell",
+                                "start": 2.3999999,
+                                "end": 2.6399999,
+                                "confidence": 0.99983406
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.6399999,
+                                "end": 3.1399999,
+                                "confidence": 0.9980397
+                            },
+                            {
+                                "word": "there's",
+                                "start": 5.7599998,
+                                "end": 6.08,
+                                "confidence": 0.8367807
+                            },
+                            {
+                                "word": "there's",
+                                "start": 6.08,
+                                "end": 6.48,
+                                "confidence": 0.99799293
+                            },
+                            {
+                                "word": "someone",
+                                "start": 6.48,
+                                "end": 6.7999997,
+                                "confidence": 0.99936646
+                            },
+                            {
+                                "word": "else",
+                                "start": 6.7999997,
+                                "end": 7.2999997,
+                                "confidence": 0.9957139
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

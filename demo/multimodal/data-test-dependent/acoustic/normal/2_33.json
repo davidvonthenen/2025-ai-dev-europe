@@ -1,0 +1,160 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "6178903c-6e38-40c0-95ef-078633355f1e",
+        "sha256": "49a5c6722683bc013cd628ee9bae238a9baf0955a8ff32397966745faaac884d",
+        "created": "2025-08-10T16:57:33.913Z",
+        "duration": 4.905375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "what the the this no oh no no no no this is not that's not what that's not what it is",
+                        "confidence": 0.98767924,
+                        "words": [
+                            {
+                                "word": "what",
+                                "start": 0.16,
+                                "end": 0.65999997,
+                                "confidence": 0.98767924
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.6258122
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.8885566
+                            },
+                            {
+                                "word": "this",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.981587
+                            },
+                            {
+                                "word": "no",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.9927772
+                            },
+                            {
+                                "word": "oh",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.968353
+                            },
+                            {
+                                "word": "no",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.9950619
+                            },
+                            {
+                                "word": "no",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.99610305
+                            },
+                            {
+                                "word": "no",
+                                "start": 2.56,
+                                "end": 2.6399999,
+                                "confidence": 0.99422354
+                            },
+                            {
+                                "word": "no",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.95086825
+                            },
+                            {
+                                "word": "this",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.53557456
+                            },
+                            {
+                                "word": "is",
+                                "start": 3.04,
+                                "end": 3.12,
+                                "confidence": 0.9653185
+                            },
+                            {
+                                "word": "not",
+                                "start": 3.12,
+                                "end": 3.1599998,
+                                "confidence": 0.99418676
+                            },
+                            {
+                                "word": "that's",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.99565196
+                            },
+                            {
+                                "word": "not",
+                                "start": 3.36,
+                                "end": 3.52,
+                                "confidence": 0.9982881
+                            },
+                            {
+                                "word": "what",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.80791235
+                            },
+                            {
+                                "word": "that's",
+                                "start": 3.6799998,
+                                "end": 3.9199998,
+                                "confidence": 0.9144331
+                            },
+                            {
+                                "word": "not",
+                                "start": 3.9199998,
+                                "end": 4.0,
+                                "confidence": 0.9987602
+                            },
+                            {
+                                "word": "what",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.9978721
+                            },
+                            {
+                                "word": "it",
+                                "start": 4.16,
+                                "end": 4.24,
+                                "confidence": 0.99811697
+                            },
+                            {
+                                "word": "is",
+                                "start": 4.24,
+                                "end": 4.74,
+                                "confidence": 0.99623686
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "6ab6059d-cf73-47b0-8016-46e07acfb9df",
+        "sha256": "cc473845cdfc8f87c1cef71ac6cc9804e628997023f2a7ff29036435f3d2f2d7",
+        "created": "2025-08-10T17:17:06.886Z",
+        "duration": 1.897375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i think i was gonna do it home",
+                        "confidence": 0.9180666,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.7328918
+                            },
+                            {
+                                "word": "think",
+                                "start": 0.32,
+                                "end": 0.336,
+                                "confidence": 0.53039354
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.336,
+                                "end": 0.352,
+                                "confidence": 0.9180666
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.352,
+                                "end": 0.36799997,
+                                "confidence": 0.99676126
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 0.36799997,
+                                "end": 0.38399997,
+                                "confidence": 0.98424894
+                            },
+                            {
+                                "word": "do",
+                                "start": 0.38399997,
+                                "end": 0.39999998,
+                                "confidence": 0.99910116
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.39999998,
+                                "end": 0.9,
+                                "confidence": 0.5589755
+                            },
+                            {
+                                "word": "home",
+                                "start": 1.36,
+                                "end": 1.86,
+                                "confidence": 0.8790771
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

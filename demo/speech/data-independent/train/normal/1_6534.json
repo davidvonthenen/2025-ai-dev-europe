@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "2a474a36-0fa6-4f77-a236-76bd7406187e",
+        "sha256": "a23c0f1e9c8232aed0bd5aebfe05b1d5a472bf7f3f0a82398cfb3328f47143eb",
+        "created": "2025-08-10T17:21:25.958Z",
+        "duration": 2.6866875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "but maybe she wants a man with a pocket watch",
+                        "confidence": 0.99802315,
+                        "words": [
+                            {
+                                "word": "but",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.3330305
+                            },
+                            {
+                                "word": "maybe",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.98901004
+                            },
+                            {
+                                "word": "she",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.99610573
+                            },
+                            {
+                                "word": "wants",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.9983217
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99802315
+                            },
+                            {
+                                "word": "man",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.99891627
+                            },
+                            {
+                                "word": "with",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9982256
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9843546
+                            },
+                            {
+                                "word": "pocket",
+                                "start": 1.68,
+                                "end": 1.92,
+                                "confidence": 0.99981886
+                            },
+                            {
+                                "word": "watch",
+                                "start": 1.92,
+                                "end": 2.42,
+                                "confidence": 0.96000016
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

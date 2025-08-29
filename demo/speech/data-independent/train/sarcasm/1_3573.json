@@ -1,0 +1,148 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e7aeca39-194f-4f70-a9ff-16b4c22bb2e7",
+        "sha256": "10e07477e37f85f2daed66449428976928fd47870ae6f347b16c05c8b71b5bf1",
+        "created": "2025-08-10T17:09:37.846Z",
+        "duration": 6.377375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "well i always figured it was to study us discover our weaknesses and report back to your alien overlords",
+                        "confidence": 0.99669456,
+                        "words": [
+                            {
+                                "word": "well",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.697201
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.32,
+                                "end": 0.39999998,
+                                "confidence": 0.99669456
+                            },
+                            {
+                                "word": "always",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.99583554
+                            },
+                            {
+                                "word": "figured",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9963237
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9976801
+                            },
+                            {
+                                "word": "was",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99876827
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.99644715
+                            },
+                            {
+                                "word": "study",
+                                "start": 1.68,
+                                "end": 2.0,
+                                "confidence": 0.999328
+                            },
+                            {
+                                "word": "us",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.8260143
+                            },
+                            {
+                                "word": "discover",
+                                "start": 2.32,
+                                "end": 2.72,
+                                "confidence": 0.9967229
+                            },
+                            {
+                                "word": "our",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9983032
+                            },
+                            {
+                                "word": "weaknesses",
+                                "start": 2.8799999,
+                                "end": 3.28,
+                                "confidence": 0.8444952
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.998569
+                            },
+                            {
+                                "word": "report",
+                                "start": 3.52,
+                                "end": 3.84,
+                                "confidence": 0.99962056
+                            },
+                            {
+                                "word": "back",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.9996253
+                            },
+                            {
+                                "word": "to",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.99762946
+                            },
+                            {
+                                "word": "your",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.9964148
+                            },
+                            {
+                                "word": "alien",
+                                "start": 4.3199997,
+                                "end": 4.64,
+                                "confidence": 0.99486417
+                            },
+                            {
+                                "word": "overlords",
+                                "start": 4.64,
+                                "end": 5.14,
+                                "confidence": 0.9681303
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

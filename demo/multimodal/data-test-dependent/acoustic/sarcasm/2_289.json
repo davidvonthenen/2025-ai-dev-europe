@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "8f6c805f-41b5-4133-b76e-b27986c245c1",
+        "sha256": "0557285f7fb0f8c20be09c9745f0694087e14d0c6bb3fd03e84777421deda951",
+        "created": "2025-08-10T16:47:12.966Z",
+        "duration": 9.086687,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no that's not true no best time ever yeah you rock my world",
+                        "confidence": 0.9915705,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.64,
+                                "end": 0.88,
+                                "confidence": 0.828542
+                            },
+                            {
+                                "word": "that's",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9723097
+                            },
+                            {
+                                "word": "not",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.99856746
+                            },
+                            {
+                                "word": "true",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.99779165
+                            },
+                            {
+                                "word": "no",
+                                "start": 2.56,
+                                "end": 2.8799999,
+                                "confidence": 0.9915705
+                            },
+                            {
+                                "word": "best",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.9954999
+                            },
+                            {
+                                "word": "time",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.9986066
+                            },
+                            {
+                                "word": "ever",
+                                "start": 3.4399998,
+                                "end": 3.9399998,
+                                "confidence": 0.9670955
+                            },
+                            {
+                                "word": "yeah",
+                                "start": 6.24,
+                                "end": 6.74,
+                                "confidence": 0.64325124
+                            },
+                            {
+                                "word": "you",
+                                "start": 7.2799997,
+                                "end": 7.52,
+                                "confidence": 0.63271064
+                            },
+                            {
+                                "word": "rock",
+                                "start": 7.52,
+                                "end": 7.7599998,
+                                "confidence": 0.6882587
+                            },
+                            {
+                                "word": "my",
+                                "start": 7.7599998,
+                                "end": 7.9199996,
+                                "confidence": 0.9977927
+                            },
+                            {
+                                "word": "world",
+                                "start": 7.9199996,
+                                "end": 8.42,
+                                "confidence": 0.99655074
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

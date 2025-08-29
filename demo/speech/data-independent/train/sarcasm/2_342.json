@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "607b485c-57f7-48b1-9d79-d9ea99458530",
+        "sha256": "2b6757e1b66760991687dc4479c2db1525e2ab3ace8cb4b4dad558a5eac537cd",
+        "created": "2025-08-10T16:43:59.037Z",
+        "duration": 6.61625,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and what blanche dog years",
+                        "confidence": 0.9428282,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.5807524
+                            },
+                            {
+                                "word": "what",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.9428282
+                            },
+                            {
+                                "word": "blanche",
+                                "start": 2.1599998,
+                                "end": 2.6599998,
+                                "confidence": 0.9524266
+                            },
+                            {
+                                "word": "dog",
+                                "start": 2.8,
+                                "end": 3.1999998,
+                                "confidence": 0.9934855
+                            },
+                            {
+                                "word": "years",
+                                "start": 3.1999998,
+                                "end": 3.6999998,
+                                "confidence": 0.7789731
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "474a8a24-c70c-40ed-997a-ec0bd7b52fa6",
+        "sha256": "819e7d7be1ef1694f221232c182dc5acfc662ca894a355278d609deb002a8d70",
+        "created": "2025-08-10T17:18:11.793Z",
+        "duration": 5.609375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "he does it all the time he's a cornucopia of social awkwardness",
+                        "confidence": 0.9968555,
+                        "words": [
+                            {
+                                "word": "he",
+                                "start": 0.39999998,
+                                "end": 0.56,
+                                "confidence": 0.9829617
+                            },
+                            {
+                                "word": "does",
+                                "start": 0.56,
+                                "end": 0.88,
+                                "confidence": 0.9982351
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99453
+                            },
+                            {
+                                "word": "all",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9998485
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.9968555
+                            },
+                            {
+                                "word": "time",
+                                "start": 1.36,
+                                "end": 1.76,
+                                "confidence": 0.99568665
+                            },
+                            {
+                                "word": "he's",
+                                "start": 1.76,
+                                "end": 2.08,
+                                "confidence": 0.9961687
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.99165714
+                            },
+                            {
+                                "word": "cornucopia",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.9993432
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.04,
+                                "end": 3.1999998,
+                                "confidence": 0.9965481
+                            },
+                            {
+                                "word": "social",
+                                "start": 3.1999998,
+                                "end": 3.6799998,
+                                "confidence": 0.99941385
+                            },
+                            {
+                                "word": "awkwardness",
+                                "start": 3.6799998,
+                                "end": 4.18,
+                                "confidence": 0.99789125
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

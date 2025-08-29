@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "797e1b2e-79e1-48e1-bd3f-882e8d8fe835",
+        "sha256": "c16c61c06067c37fb118e009bbf91193ead4fa204d8b9190f3a28062955e54fe",
+        "created": "2025-08-10T16:55:31.367Z",
+        "duration": 7.684375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh i left him on my bulldozer i don't have tools",
+                        "confidence": 0.99889296,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.08,
+                                "end": 0.27999997,
+                                "confidence": 0.9726703
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.27999997,
+                                "end": 0.48,
+                                "confidence": 0.9989864
+                            },
+                            {
+                                "word": "left",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.99985397
+                            },
+                            {
+                                "word": "him",
+                                "start": 0.79999995,
+                                "end": 0.96,
+                                "confidence": 0.6087104
+                            },
+                            {
+                                "word": "on",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.87843686
+                            },
+                            {
+                                "word": "my",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9997577
+                            },
+                            {
+                                "word": "bulldozer",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.99889296
+                            },
+                            {
+                                "word": "i",
+                                "start": 5.7599998,
+                                "end": 5.92,
+                                "confidence": 0.91868085
+                            },
+                            {
+                                "word": "don't",
+                                "start": 5.92,
+                                "end": 6.16,
+                                "confidence": 0.99990106
+                            },
+                            {
+                                "word": "have",
+                                "start": 6.16,
+                                "end": 6.48,
+                                "confidence": 0.9997925
+                            },
+                            {
+                                "word": "tools",
+                                "start": 6.48,
+                                "end": 6.98,
+                                "confidence": 0.99804586
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

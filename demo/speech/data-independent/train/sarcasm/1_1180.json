@@ -1,0 +1,154 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ac012e1a-1d03-487c-bbcb-4e0effb9be83",
+        "sha256": "e34a0096610a723bcdb5df9a5a68958cb4b6c8470b2e217c70b088e49ec6a53e",
+        "created": "2025-08-10T17:04:13.399Z",
+        "duration": 5.588,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh please my way she could make a contribution to science would be if they resume sending chimps into space",
+                        "confidence": 0.9978415,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.94908017
+                            },
+                            {
+                                "word": "please",
+                                "start": 0.24,
+                                "end": 0.74,
+                                "confidence": 0.97068477
+                            },
+                            {
+                                "word": "my",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.61384636
+                            },
+                            {
+                                "word": "way",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.9071014
+                            },
+                            {
+                                "word": "she",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.97392696
+                            },
+                            {
+                                "word": "could",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.55758137
+                            },
+                            {
+                                "word": "make",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.9994704
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9988612
+                            },
+                            {
+                                "word": "contribution",
+                                "start": 2.0,
+                                "end": 2.48,
+                                "confidence": 0.99939656
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.48,
+                                "end": 2.56,
+                                "confidence": 0.999495
+                            },
+                            {
+                                "word": "science",
+                                "start": 2.56,
+                                "end": 2.8799999,
+                                "confidence": 0.9956216
+                            },
+                            {
+                                "word": "would",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.9170139
+                            },
+                            {
+                                "word": "be",
+                                "start": 3.04,
+                                "end": 3.12,
+                                "confidence": 0.9995104
+                            },
+                            {
+                                "word": "if",
+                                "start": 3.12,
+                                "end": 3.1999998,
+                                "confidence": 0.9978415
+                            },
+                            {
+                                "word": "they",
+                                "start": 3.1999998,
+                                "end": 3.28,
+                                "confidence": 0.99939656
+                            },
+                            {
+                                "word": "resume",
+                                "start": 3.28,
+                                "end": 3.6799998,
+                                "confidence": 0.960055
+                            },
+                            {
+                                "word": "sending",
+                                "start": 3.6799998,
+                                "end": 4.0,
+                                "confidence": 0.99980503
+                            },
+                            {
+                                "word": "chimps",
+                                "start": 4.0,
+                                "end": 4.24,
+                                "confidence": 0.99992347
+                            },
+                            {
+                                "word": "into",
+                                "start": 4.24,
+                                "end": 4.56,
+                                "confidence": 0.9956209
+                            },
+                            {
+                                "word": "space",
+                                "start": 4.56,
+                                "end": 5.06,
+                                "confidence": 0.99786276
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

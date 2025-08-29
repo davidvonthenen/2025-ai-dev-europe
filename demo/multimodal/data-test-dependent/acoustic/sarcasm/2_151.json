@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a3d65b40-552d-4951-9cea-b9e3b1df6db3",
+        "sha256": "7d54d79e8d6125b6161b4f3ea91567788ee76be9865bed2024e2a4760835b540",
+        "created": "2025-08-10T16:52:25.530Z",
+        "duration": 2.8786874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah i mean it'd be rude to them for us to leave now",
+                        "confidence": 0.9974928,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.9944835
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9974928
+                            },
+                            {
+                                "word": "mean",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9859849
+                            },
+                            {
+                                "word": "it'd",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.98614967
+                            },
+                            {
+                                "word": "be",
+                                "start": 0.79999995,
+                                "end": 0.88,
+                                "confidence": 0.99797195
+                            },
+                            {
+                                "word": "rude",
+                                "start": 0.88,
+                                "end": 1.12,
+                                "confidence": 0.9998172
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.12,
+                                "end": 1.1999999,
+                                "confidence": 0.9626659
+                            },
+                            {
+                                "word": "them",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.99949193
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.98354846
+                            },
+                            {
+                                "word": "us",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.9998908
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.99795675
+                            },
+                            {
+                                "word": "leave",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.9996039
+                            },
+                            {
+                                "word": "now",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.9973077
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

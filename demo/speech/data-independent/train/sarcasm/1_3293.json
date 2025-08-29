@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5ccc27e2-ef42-4e15-9eef-a9ebecd744e4",
+        "sha256": "c03d601cddb6fe565cc231878ef6a5272bae1e8ef731d869fc9c39a68e0399f0",
+        "created": "2025-08-10T17:02:59.933Z",
+        "duration": 5.6306877,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "his work is nearly as amazing as third graders growing lima beans and wet paper towels",
+                        "confidence": 0.99643433,
+                        "words": [
+                            {
+                                "word": "his",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.36238843
+                            },
+                            {
+                                "word": "work",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.9992567
+                            },
+                            {
+                                "word": "is",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99538004
+                            },
+                            {
+                                "word": "nearly",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99784136
+                            },
+                            {
+                                "word": "as",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9951664
+                            },
+                            {
+                                "word": "amazing",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.99923277
+                            },
+                            {
+                                "word": "as",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.9919397
+                            },
+                            {
+                                "word": "third",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.99643433
+                            },
+                            {
+                                "word": "graders",
+                                "start": 2.24,
+                                "end": 2.72,
+                                "confidence": 0.9977909
+                            },
+                            {
+                                "word": "growing",
+                                "start": 2.72,
+                                "end": 3.04,
+                                "confidence": 0.9618216
+                            },
+                            {
+                                "word": "lima",
+                                "start": 3.04,
+                                "end": 3.4399998,
+                                "confidence": 0.91680586
+                            },
+                            {
+                                "word": "beans",
+                                "start": 3.4399998,
+                                "end": 3.6799998,
+                                "confidence": 0.99871767
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.53513896
+                            },
+                            {
+                                "word": "wet",
+                                "start": 3.84,
+                                "end": 4.08,
+                                "confidence": 0.99895346
+                            },
+                            {
+                                "word": "paper",
+                                "start": 4.08,
+                                "end": 4.4,
+                                "confidence": 0.9985678
+                            },
+                            {
+                                "word": "towels",
+                                "start": 4.4,
+                                "end": 4.9,
+                                "confidence": 0.989244
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

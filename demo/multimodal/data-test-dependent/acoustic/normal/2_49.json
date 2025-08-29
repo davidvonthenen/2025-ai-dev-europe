@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "58335f33-cc77-4585-94f2-f45d904e0e03",
+        "sha256": "795b5c99ab5914978e5859e04b436704d483506c5182278221f3e0cb09f57fde",
+        "created": "2025-08-10T16:59:48.142Z",
+        "duration": 1.298875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "we got a box",
+                        "confidence": 0.9883886,
+                        "words": [
+                            {
+                                "word": "we",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.89486617
+                            },
+                            {
+                                "word": "got",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9883886
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.99905807
+                            },
+                            {
+                                "word": "box",
+                                "start": 0.88,
+                                "end": 1.298875,
+                                "confidence": 0.8704138
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

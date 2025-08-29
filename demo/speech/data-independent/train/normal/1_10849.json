@@ -1,0 +1,100 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c79e36f8-83b4-4a4b-9123-e88d5b0aff7d",
+        "sha256": "3439b21e65f90ac8124597dad90fc99b5e4060e2a4bb30ac703fd4aa8aa37a56",
+        "created": "2025-08-10T17:12:40.006Z",
+        "duration": 3.668,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "that's how much buying a comic book store means to me",
+                        "confidence": 0.9965893,
+                        "words": [
+                            {
+                                "word": "that's",
+                                "start": 1.12,
+                                "end": 1.36,
+                                "confidence": 0.769611
+                            },
+                            {
+                                "word": "how",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9965893
+                            },
+                            {
+                                "word": "much",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.99925095
+                            },
+                            {
+                                "word": "buying",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.99904317
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.0,
+                                "end": 2.1599998,
+                                "confidence": 0.9977507
+                            },
+                            {
+                                "word": "comic",
+                                "start": 2.1599998,
+                                "end": 2.48,
+                                "confidence": 0.99588484
+                            },
+                            {
+                                "word": "book",
+                                "start": 2.48,
+                                "end": 2.72,
+                                "confidence": 0.5576555
+                            },
+                            {
+                                "word": "store",
+                                "start": 2.72,
+                                "end": 2.96,
+                                "confidence": 0.99587363
+                            },
+                            {
+                                "word": "means",
+                                "start": 2.96,
+                                "end": 3.1999998,
+                                "confidence": 0.99899524
+                            },
+                            {
+                                "word": "to",
+                                "start": 3.1999998,
+                                "end": 3.36,
+                                "confidence": 0.999033
+                            },
+                            {
+                                "word": "me",
+                                "start": 3.36,
+                                "end": 3.668,
+                                "confidence": 0.98972416
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,226 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "68c48097-70a6-4706-81c4-5aa034003ec5",
+        "sha256": "e1a2d9bebe7126c67fab93bca7978e0ee64ee0a5b2b0ccafd52f72bba90e6390",
+        "created": "2025-08-10T17:20:46.894Z",
+        "duration": 10.836,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh you're hardly out of the woods you still run the risk of infection a blood clot the possibility that an inattentive surgeon let a barn spider lay eggs in your nose",
+                        "confidence": 0.9958159,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.96267426
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9958159
+                            },
+                            {
+                                "word": "hardly",
+                                "start": 0.71999997,
+                                "end": 1.12,
+                                "confidence": 0.9988846
+                            },
+                            {
+                                "word": "out",
+                                "start": 1.12,
+                                "end": 1.28,
+                                "confidence": 0.9995035
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.28,
+                                "end": 1.36,
+                                "confidence": 0.9505604
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9988232
+                            },
+                            {
+                                "word": "woods",
+                                "start": 1.52,
+                                "end": 2.02,
+                                "confidence": 0.9963159
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.08,
+                                "end": 2.56,
+                                "confidence": 0.47277924
+                            },
+                            {
+                                "word": "still",
+                                "start": 2.56,
+                                "end": 2.8,
+                                "confidence": 0.8189888
+                            },
+                            {
+                                "word": "run",
+                                "start": 2.8,
+                                "end": 2.96,
+                                "confidence": 0.99723804
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.99806863
+                            },
+                            {
+                                "word": "risk",
+                                "start": 3.12,
+                                "end": 3.28,
+                                "confidence": 0.9997292
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.9991683
+                            },
+                            {
+                                "word": "infection",
+                                "start": 3.52,
+                                "end": 4.02,
+                                "confidence": 0.97600996
+                            },
+                            {
+                                "word": "a",
+                                "start": 4.3199997,
+                                "end": 4.48,
+                                "confidence": 0.9899316
+                            },
+                            {
+                                "word": "blood",
+                                "start": 4.48,
+                                "end": 4.7999997,
+                                "confidence": 0.9994741
+                            },
+                            {
+                                "word": "clot",
+                                "start": 4.7999997,
+                                "end": 5.2999997,
+                                "confidence": 0.95072675
+                            },
+                            {
+                                "word": "the",
+                                "start": 5.44,
+                                "end": 5.68,
+                                "confidence": 0.787403
+                            },
+                            {
+                                "word": "possibility",
+                                "start": 5.68,
+                                "end": 6.16,
+                                "confidence": 0.99409336
+                            },
+                            {
+                                "word": "that",
+                                "start": 6.16,
+                                "end": 6.3999996,
+                                "confidence": 0.9927424
+                            },
+                            {
+                                "word": "an",
+                                "start": 6.3999996,
+                                "end": 6.56,
+                                "confidence": 0.9959396
+                            },
+                            {
+                                "word": "inattentive",
+                                "start": 6.56,
+                                "end": 7.06,
+                                "confidence": 0.9942621
+                            },
+                            {
+                                "word": "surgeon",
+                                "start": 7.12,
+                                "end": 7.52,
+                                "confidence": 0.9995122
+                            },
+                            {
+                                "word": "let",
+                                "start": 7.52,
+                                "end": 7.68,
+                                "confidence": 0.958321
+                            },
+                            {
+                                "word": "a",
+                                "start": 7.68,
+                                "end": 7.8399997,
+                                "confidence": 0.9993044
+                            },
+                            {
+                                "word": "barn",
+                                "start": 7.8399997,
+                                "end": 8.24,
+                                "confidence": 0.9916265
+                            },
+                            {
+                                "word": "spider",
+                                "start": 8.24,
+                                "end": 8.559999,
+                                "confidence": 0.9876115
+                            },
+                            {
+                                "word": "lay",
+                                "start": 8.559999,
+                                "end": 8.72,
+                                "confidence": 0.9968491
+                            },
+                            {
+                                "word": "eggs",
+                                "start": 8.72,
+                                "end": 8.96,
+                                "confidence": 0.9999316
+                            },
+                            {
+                                "word": "in",
+                                "start": 8.96,
+                                "end": 9.12,
+                                "confidence": 0.9745395
+                            },
+                            {
+                                "word": "your",
+                                "start": 9.12,
+                                "end": 9.28,
+                                "confidence": 0.9995621
+                            },
+                            {
+                                "word": "nose",
+                                "start": 9.28,
+                                "end": 9.78,
+                                "confidence": 0.87040305
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

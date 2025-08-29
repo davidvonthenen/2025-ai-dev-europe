@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "ceca4034-780a-4aed-b755-c8b00560db91",
+        "sha256": "0602729361bcb5005cc216c6cbc47efc83de9d729776fba4e82d29a7e54f9f93",
+        "created": "2025-08-10T17:04:38.046Z",
+        "duration": 4.4146876,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "it was very entertaining despite the glaring story problem",
+                        "confidence": 0.9991731,
+                        "words": [
+                            {
+                                "word": "it",
+                                "start": 0.39999998,
+                                "end": 0.56,
+                                "confidence": 0.98598087
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.56,
+                                "end": 0.79999995,
+                                "confidence": 0.9991731
+                            },
+                            {
+                                "word": "very",
+                                "start": 0.79999995,
+                                "end": 1.1999999,
+                                "confidence": 0.9993513
+                            },
+                            {
+                                "word": "entertaining",
+                                "start": 1.1999999,
+                                "end": 1.6999999,
+                                "confidence": 0.99975055
+                            },
+                            {
+                                "word": "despite",
+                                "start": 2.0,
+                                "end": 2.48,
+                                "confidence": 0.7087299
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.48,
+                                "end": 2.8799999,
+                                "confidence": 0.999387
+                            },
+                            {
+                                "word": "glaring",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.99464947
+                            },
+                            {
+                                "word": "story",
+                                "start": 3.4399998,
+                                "end": 3.76,
+                                "confidence": 0.9996686
+                            },
+                            {
+                                "word": "problem",
+                                "start": 3.76,
+                                "end": 4.26,
+                                "confidence": 0.99501693
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

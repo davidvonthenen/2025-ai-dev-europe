@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f88be3ed-ee62-4568-a16b-a981cdec6b82",
+        "sha256": "2d2075dd0efef9e7e486899d484e8588442cfdc849c59436e00e06a0ce954e5e",
+        "created": "2025-08-10T16:48:02.612Z",
+        "duration": 1.7906874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "even if people are on it",
+                        "confidence": 0.9983724,
+                        "words": [
+                            {
+                                "word": "even",
+                                "start": 0.24,
+                                "end": 0.28,
+                                "confidence": 0.52602017
+                            },
+                            {
+                                "word": "if",
+                                "start": 0.28,
+                                "end": 0.32,
+                                "confidence": 0.9983724
+                            },
+                            {
+                                "word": "people",
+                                "start": 0.32,
+                                "end": 0.35999998,
+                                "confidence": 0.9995547
+                            },
+                            {
+                                "word": "are",
+                                "start": 0.35999998,
+                                "end": 0.39999998,
+                                "confidence": 0.99863654
+                            },
+                            {
+                                "word": "on",
+                                "start": 0.39999998,
+                                "end": 0.65,
+                                "confidence": 0.99775827
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.65,
+                                "end": 1.15,
+                                "confidence": 0.9879052
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c24fb924-7f5c-49a3-a4b6-bf40fa342190",
+        "sha256": "b50c0e9743a375f05996cf5dabb1621a23081872b39df51766f738262db54f08",
+        "created": "2025-08-10T16:54:55.011Z",
+        "duration": 5.5026875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "anyway i should go one of the lifeguards was just about to dismantle a nuclear device",
+                        "confidence": 0.99871147,
+                        "words": [
+                            {
+                                "word": "anyway",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.99249256
+                            },
+                            {
+                                "word": "i",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9995838
+                            },
+                            {
+                                "word": "should",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9998301
+                            },
+                            {
+                                "word": "go",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.9796964
+                            },
+                            {
+                                "word": "one",
+                                "start": 1.28,
+                                "end": 1.4399999,
+                                "confidence": 0.99871147
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.4399999,
+                                "end": 1.52,
+                                "confidence": 0.9998319
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.999124
+                            },
+                            {
+                                "word": "lifeguards",
+                                "start": 1.5999999,
+                                "end": 2.08,
+                                "confidence": 0.99613726
+                            },
+                            {
+                                "word": "was",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.992623
+                            },
+                            {
+                                "word": "just",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.9973347
+                            },
+                            {
+                                "word": "about",
+                                "start": 2.56,
+                                "end": 2.8799999,
+                                "confidence": 0.999532
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.99825245
+                            },
+                            {
+                                "word": "dismantle",
+                                "start": 3.04,
+                                "end": 3.4399998,
+                                "confidence": 0.9998528
+                            },
+                            {
+                                "word": "a",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.99514645
+                            },
+                            {
+                                "word": "nuclear",
+                                "start": 3.6,
+                                "end": 4.0,
+                                "confidence": 0.9998995
+                            },
+                            {
+                                "word": "device",
+                                "start": 4.0,
+                                "end": 4.5,
+                                "confidence": 0.99827856
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

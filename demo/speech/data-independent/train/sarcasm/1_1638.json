@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "736aade1-c827-4691-b5ec-0eddb0a1a5c6",
+        "sha256": "cc4ddfdd175e189302a7f4010830f4f259ed213ce500cc8d08c5a0d1e0e45ec2",
+        "created": "2025-08-10T17:06:59.768Z",
+        "duration": 3.7746875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "the blunt instrument that will be the focus of my murder trial",
+                        "confidence": 0.9972031,
+                        "words": [
+                            {
+                                "word": "the",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.9696602
+                            },
+                            {
+                                "word": "blunt",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.99752086
+                            },
+                            {
+                                "word": "instrument",
+                                "start": 0.64,
+                                "end": 1.04,
+                                "confidence": 0.99886286
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9972031
+                            },
+                            {
+                                "word": "will",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99534756
+                            },
+                            {
+                                "word": "be",
+                                "start": 1.4399999,
+                                "end": 1.52,
+                                "confidence": 0.9991799
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.99697196
+                            },
+                            {
+                                "word": "focus",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.99944633
+                            },
+                            {
+                                "word": "of",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9953768
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.99878436
+                            },
+                            {
+                                "word": "murder",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.99563843
+                            },
+                            {
+                                "word": "trial",
+                                "start": 2.56,
+                                "end": 3.06,
+                                "confidence": 0.8691816
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

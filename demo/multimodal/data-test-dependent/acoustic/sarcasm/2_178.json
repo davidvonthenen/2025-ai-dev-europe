@@ -1,0 +1,190 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "197d3a55-b435-4e26-81de-9489da021b10",
+        "sha256": "97442b2d26bd301dc04c5298dd2eaf282497919629b5cef26467759f52c6e466",
+        "created": "2025-08-10T16:52:53.355Z",
+        "duration": 9.9135,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah this is so good that i'm gonna go enjoy it on the balcony so that i can enjoy the view whilst i enjoy my dessert",
+                        "confidence": 0.9967428,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.08,
+                                "end": 0.24,
+                                "confidence": 0.91695225
+                            },
+                            {
+                                "word": "this",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.98025197
+                            },
+                            {
+                                "word": "is",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.9970029
+                            },
+                            {
+                                "word": "so",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9967428
+                            },
+                            {
+                                "word": "good",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.99940276
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.9220972
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.9990128
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9027202
+                            },
+                            {
+                                "word": "go",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.99170446
+                            },
+                            {
+                                "word": "enjoy",
+                                "start": 2.24,
+                                "end": 2.48,
+                                "confidence": 0.98977154
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.48,
+                                "end": 2.6399999,
+                                "confidence": 0.99884915
+                            },
+                            {
+                                "word": "on",
+                                "start": 2.6399999,
+                                "end": 2.72,
+                                "confidence": 0.9994319
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9991309
+                            },
+                            {
+                                "word": "balcony",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.99982774
+                            },
+                            {
+                                "word": "so",
+                                "start": 5.52,
+                                "end": 5.7599998,
+                                "confidence": 0.62907904
+                            },
+                            {
+                                "word": "that",
+                                "start": 5.7599998,
+                                "end": 5.88,
+                                "confidence": 0.9886751
+                            },
+                            {
+                                "word": "i",
+                                "start": 5.88,
+                                "end": 6.0,
+                                "confidence": 0.9991295
+                            },
+                            {
+                                "word": "can",
+                                "start": 6.0,
+                                "end": 6.24,
+                                "confidence": 0.9958253
+                            },
+                            {
+                                "word": "enjoy",
+                                "start": 6.24,
+                                "end": 6.56,
+                                "confidence": 0.9995734
+                            },
+                            {
+                                "word": "the",
+                                "start": 6.56,
+                                "end": 6.72,
+                                "confidence": 0.99941015
+                            },
+                            {
+                                "word": "view",
+                                "start": 6.72,
+                                "end": 7.04,
+                                "confidence": 0.99952066
+                            },
+                            {
+                                "word": "whilst",
+                                "start": 7.04,
+                                "end": 7.54,
+                                "confidence": 0.9890781
+                            },
+                            {
+                                "word": "i",
+                                "start": 7.8399997,
+                                "end": 8.0,
+                                "confidence": 0.9937988
+                            },
+                            {
+                                "word": "enjoy",
+                                "start": 8.0,
+                                "end": 8.4,
+                                "confidence": 0.99557024
+                            },
+                            {
+                                "word": "my",
+                                "start": 8.4,
+                                "end": 8.559999,
+                                "confidence": 0.9990484
+                            },
+                            {
+                                "word": "dessert",
+                                "start": 8.559999,
+                                "end": 9.059999,
+                                "confidence": 0.99441737
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

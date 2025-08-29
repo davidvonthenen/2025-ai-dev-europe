@@ -1,0 +1,172 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "227023c3-b3eb-4ef5-8b92-1b7e4d5740e1",
+        "sha256": "841159f415751cdb868a379c4dcf3d7b319152dbc2369d7814c848d12601cac1",
+        "created": "2025-08-10T17:00:10.339Z",
+        "duration": 7.465375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no sweetie you've got to win over the guy who controls cheese you gotta go back there and kiss some serious robot ass",
+                        "confidence": 0.997719,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.93644613
+                            },
+                            {
+                                "word": "sweetie",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.92806345
+                            },
+                            {
+                                "word": "you've",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.97896653
+                            },
+                            {
+                                "word": "got",
+                                "start": 0.96,
+                                "end": 1.12,
+                                "confidence": 0.9987465
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.12,
+                                "end": 1.1999999,
+                                "confidence": 0.9982988
+                            },
+                            {
+                                "word": "win",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.9983215
+                            },
+                            {
+                                "word": "over",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.9996737
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.9985954
+                            },
+                            {
+                                "word": "guy",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.99948597
+                            },
+                            {
+                                "word": "who",
+                                "start": 2.1599998,
+                                "end": 2.3999999,
+                                "confidence": 0.9988023
+                            },
+                            {
+                                "word": "controls",
+                                "start": 2.3999999,
+                                "end": 2.8999999,
+                                "confidence": 0.99963367
+                            },
+                            {
+                                "word": "cheese",
+                                "start": 2.96,
+                                "end": 3.28,
+                                "confidence": 0.83639437
+                            },
+                            {
+                                "word": "you",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.99743205
+                            },
+                            {
+                                "word": "gotta",
+                                "start": 3.4399998,
+                                "end": 3.6799998,
+                                "confidence": 0.59091216
+                            },
+                            {
+                                "word": "go",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.997719
+                            },
+                            {
+                                "word": "back",
+                                "start": 3.84,
+                                "end": 3.9199998,
+                                "confidence": 0.99933165
+                            },
+                            {
+                                "word": "there",
+                                "start": 3.9199998,
+                                "end": 4.08,
+                                "confidence": 0.9964037
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.08,
+                                "end": 4.24,
+                                "confidence": 0.9920474
+                            },
+                            {
+                                "word": "kiss",
+                                "start": 4.24,
+                                "end": 4.48,
+                                "confidence": 0.99968994
+                            },
+                            {
+                                "word": "some",
+                                "start": 4.48,
+                                "end": 4.98,
+                                "confidence": 0.9981091
+                            },
+                            {
+                                "word": "serious",
+                                "start": 5.04,
+                                "end": 5.54,
+                                "confidence": 0.9890399
+                            },
+                            {
+                                "word": "robot",
+                                "start": 5.68,
+                                "end": 6.16,
+                                "confidence": 0.9790526
+                            },
+                            {
+                                "word": "ass",
+                                "start": 6.16,
+                                "end": 6.66,
+                                "confidence": 0.99118155
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

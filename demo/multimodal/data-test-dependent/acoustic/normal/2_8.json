@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4ae12119-e75f-4f09-b5de-d1a27f7d6486",
+        "sha256": "1e12d8af746d08ae7d69fba831b2aa260db130335ff83c2937fb5a5b8839b4c9",
+        "created": "2025-08-10T16:56:25.509Z",
+        "duration": 1.449375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "we lost a car seat on the",
+                        "confidence": 0.98040223,
+                        "words": [
+                            {
+                                "word": "we",
+                                "start": 0.0,
+                                "end": 0.16,
+                                "confidence": 0.73690563
+                            },
+                            {
+                                "word": "lost",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.99873835
+                            },
+                            {
+                                "word": "a",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.68303746
+                            },
+                            {
+                                "word": "car",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.999243
+                            },
+                            {
+                                "word": "seat",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99714476
+                            },
+                            {
+                                "word": "on",
+                                "start": 0.96,
+                                "end": 1.2046875,
+                                "confidence": 0.98040223
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.2046875,
+                                "end": 1.449375,
+                                "confidence": 0.43983325
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

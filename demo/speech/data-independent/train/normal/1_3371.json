@@ -1,0 +1,190 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7dacd184-024a-4f3d-9b32-a7235017f96b",
+        "sha256": "42e5f44503d9d2f6bd566db2d15bd586cd8896e7de8eb855ec6fa7a91fa9cf89",
+        "created": "2025-08-10T17:17:07.373Z",
+        "duration": 7.444,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "i was going to ask leonard to do it but he seemed a bit emotionally unstable and you don't want someone like that operating heavy machinery",
+                        "confidence": 0.9989052,
+                        "words": [
+                            {
+                                "word": "i",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.977084
+                            },
+                            {
+                                "word": "was",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.998338
+                            },
+                            {
+                                "word": "going",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9981775
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.48,
+                                "end": 0.71999997,
+                                "confidence": 0.99941576
+                            },
+                            {
+                                "word": "ask",
+                                "start": 0.71999997,
+                                "end": 1.04,
+                                "confidence": 0.9996568
+                            },
+                            {
+                                "word": "leonard",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.8673219
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.9994042
+                            },
+                            {
+                                "word": "do",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.9995511
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.87225807
+                            },
+                            {
+                                "word": "but",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9991973
+                            },
+                            {
+                                "word": "he",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.9989135
+                            },
+                            {
+                                "word": "seemed",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.9982613
+                            },
+                            {
+                                "word": "a",
+                                "start": 2.56,
+                                "end": 2.6399999,
+                                "confidence": 0.9962057
+                            },
+                            {
+                                "word": "bit",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.9996475
+                            },
+                            {
+                                "word": "emotionally",
+                                "start": 2.96,
+                                "end": 3.46,
+                                "confidence": 0.99551505
+                            },
+                            {
+                                "word": "unstable",
+                                "start": 3.6,
+                                "end": 4.1,
+                                "confidence": 0.74617356
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.9969964
+                            },
+                            {
+                                "word": "you",
+                                "start": 4.3199997,
+                                "end": 4.48,
+                                "confidence": 0.99892944
+                            },
+                            {
+                                "word": "don't",
+                                "start": 4.48,
+                                "end": 4.72,
+                                "confidence": 0.999737
+                            },
+                            {
+                                "word": "want",
+                                "start": 4.72,
+                                "end": 4.96,
+                                "confidence": 0.99934846
+                            },
+                            {
+                                "word": "someone",
+                                "start": 4.96,
+                                "end": 5.2799997,
+                                "confidence": 0.9989052
+                            },
+                            {
+                                "word": "like",
+                                "start": 5.2799997,
+                                "end": 5.52,
+                                "confidence": 0.99962676
+                            },
+                            {
+                                "word": "that",
+                                "start": 5.52,
+                                "end": 5.8399997,
+                                "confidence": 0.999866
+                            },
+                            {
+                                "word": "operating",
+                                "start": 5.8399997,
+                                "end": 6.24,
+                                "confidence": 0.9985928
+                            },
+                            {
+                                "word": "heavy",
+                                "start": 6.24,
+                                "end": 6.48,
+                                "confidence": 0.99550337
+                            },
+                            {
+                                "word": "machinery",
+                                "start": 6.48,
+                                "end": 6.98,
+                                "confidence": 0.98843825
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

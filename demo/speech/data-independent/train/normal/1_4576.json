@@ -1,0 +1,250 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "4ce9c318-daf8-44af-9aa4-c051a48f81e6",
+        "sha256": "d592e2def8f2ac63040ab28cf7bd5bee7fc971dc05350a8d23a884448b01d136",
+        "created": "2025-08-10T17:14:36.337Z",
+        "duration": 12.073375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "bernadette dared me to tell a dirty story the miller's tale by chaucer is the dirtiest story i know it would have been hidden in sock drawers if people in the fourteenth century had worn socks",
+                        "confidence": 0.9983291,
+                        "words": [
+                            {
+                                "word": "bernadette",
+                                "start": 0.56,
+                                "end": 1.06,
+                                "confidence": 0.9971018
+                            },
+                            {
+                                "word": "dared",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.99931467
+                            },
+                            {
+                                "word": "me",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.99797016
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.9936073
+                            },
+                            {
+                                "word": "tell",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.99967885
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.99900985
+                            },
+                            {
+                                "word": "dirty",
+                                "start": 1.92,
+                                "end": 2.24,
+                                "confidence": 0.9998597
+                            },
+                            {
+                                "word": "story",
+                                "start": 2.24,
+                                "end": 2.74,
+                                "confidence": 0.99078476
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.9953459
+                            },
+                            {
+                                "word": "miller's",
+                                "start": 3.04,
+                                "end": 3.36,
+                                "confidence": 0.7498461
+                            },
+                            {
+                                "word": "tale",
+                                "start": 3.36,
+                                "end": 3.6799998,
+                                "confidence": 0.5922222
+                            },
+                            {
+                                "word": "by",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.9982224
+                            },
+                            {
+                                "word": "chaucer",
+                                "start": 3.84,
+                                "end": 4.24,
+                                "confidence": 0.9957861
+                            },
+                            {
+                                "word": "is",
+                                "start": 4.24,
+                                "end": 4.4,
+                                "confidence": 0.9994904
+                            },
+                            {
+                                "word": "the",
+                                "start": 4.4,
+                                "end": 4.48,
+                                "confidence": 0.9993987
+                            },
+                            {
+                                "word": "dirtiest",
+                                "start": 4.48,
+                                "end": 4.96,
+                                "confidence": 0.9987196
+                            },
+                            {
+                                "word": "story",
+                                "start": 4.96,
+                                "end": 5.2799997,
+                                "confidence": 0.99960595
+                            },
+                            {
+                                "word": "i",
+                                "start": 5.2799997,
+                                "end": 5.44,
+                                "confidence": 0.9989649
+                            },
+                            {
+                                "word": "know",
+                                "start": 5.44,
+                                "end": 5.94,
+                                "confidence": 0.99870086
+                            },
+                            {
+                                "word": "it",
+                                "start": 6.96,
+                                "end": 7.12,
+                                "confidence": 0.97471786
+                            },
+                            {
+                                "word": "would",
+                                "start": 7.12,
+                                "end": 7.2799997,
+                                "confidence": 0.9994777
+                            },
+                            {
+                                "word": "have",
+                                "start": 7.2799997,
+                                "end": 7.52,
+                                "confidence": 0.77125394
+                            },
+                            {
+                                "word": "been",
+                                "start": 7.52,
+                                "end": 7.68,
+                                "confidence": 0.999049
+                            },
+                            {
+                                "word": "hidden",
+                                "start": 7.68,
+                                "end": 7.9199996,
+                                "confidence": 0.99939513
+                            },
+                            {
+                                "word": "in",
+                                "start": 7.9199996,
+                                "end": 8.16,
+                                "confidence": 0.9990957
+                            },
+                            {
+                                "word": "sock",
+                                "start": 8.16,
+                                "end": 8.4,
+                                "confidence": 0.9935133
+                            },
+                            {
+                                "word": "drawers",
+                                "start": 8.4,
+                                "end": 8.72,
+                                "confidence": 0.9978441
+                            },
+                            {
+                                "word": "if",
+                                "start": 8.72,
+                                "end": 8.8,
+                                "confidence": 0.9821675
+                            },
+                            {
+                                "word": "people",
+                                "start": 8.8,
+                                "end": 9.04,
+                                "confidence": 0.99916613
+                            },
+                            {
+                                "word": "in",
+                                "start": 9.04,
+                                "end": 9.2,
+                                "confidence": 0.9844579
+                            },
+                            {
+                                "word": "the",
+                                "start": 9.2,
+                                "end": 9.28,
+                                "confidence": 0.9992859
+                            },
+                            {
+                                "word": "fourteenth",
+                                "start": 9.28,
+                                "end": 9.679999,
+                                "confidence": 0.9983291
+                            },
+                            {
+                                "word": "century",
+                                "start": 9.679999,
+                                "end": 10.0,
+                                "confidence": 0.992413
+                            },
+                            {
+                                "word": "had",
+                                "start": 10.0,
+                                "end": 10.16,
+                                "confidence": 0.9980584
+                            },
+                            {
+                                "word": "worn",
+                                "start": 10.16,
+                                "end": 10.48,
+                                "confidence": 0.9995377
+                            },
+                            {
+                                "word": "socks",
+                                "start": 10.48,
+                                "end": 10.98,
+                                "confidence": 0.9961479
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c7b0d3ed-651e-4f54-8ccb-8887f7195dc2",
+        "sha256": "ee2a80d81bc165559ac6d56485e479fbcca582672d576df34984292e27624c36",
+        "created": "2025-08-10T16:48:22.468Z",
+        "duration": 2.5063126,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "was that place the sun",
+                        "confidence": 0.96813107,
+                        "words": [
+                            {
+                                "word": "was",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.96813107
+                            },
+                            {
+                                "word": "that",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9980894
+                            },
+                            {
+                                "word": "place",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.9984238
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.36,
+                                "end": 1.68,
+                                "confidence": 0.6025085
+                            },
+                            {
+                                "word": "sun",
+                                "start": 1.68,
+                                "end": 2.1799998,
+                                "confidence": 0.8969313
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

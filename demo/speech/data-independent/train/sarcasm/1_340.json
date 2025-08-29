@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "fcbe5453-27eb-4038-8975-c65fdd3870be",
+        "sha256": "5fca0bfa5ccebbfa890882321a79a233523bc71e7140cf374a67f282ef6b70e4",
+        "created": "2025-08-10T17:08:33.430Z",
+        "duration": 4.9266877,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh sure cut the foreigner in half there's a billion more where he came from",
+                        "confidence": 0.9862299,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.84670043
+                            },
+                            {
+                                "word": "sure",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.9298036
+                            },
+                            {
+                                "word": "cut",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.978534
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.96,
+                                "end": 1.04,
+                                "confidence": 0.83022183
+                            },
+                            {
+                                "word": "foreigner",
+                                "start": 1.04,
+                                "end": 1.4399999,
+                                "confidence": 0.63643765
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.4399999,
+                                "end": 1.52,
+                                "confidence": 0.97586864
+                            },
+                            {
+                                "word": "half",
+                                "start": 1.52,
+                                "end": 1.68,
+                                "confidence": 0.94117296
+                            },
+                            {
+                                "word": "there's",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.99727416
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.8399999,
+                                "end": 2.0,
+                                "confidence": 0.9984127
+                            },
+                            {
+                                "word": "billion",
+                                "start": 2.0,
+                                "end": 2.24,
+                                "confidence": 0.9862299
+                            },
+                            {
+                                "word": "more",
+                                "start": 2.24,
+                                "end": 2.3999999,
+                                "confidence": 0.9951933
+                            },
+                            {
+                                "word": "where",
+                                "start": 2.3999999,
+                                "end": 2.56,
+                                "confidence": 0.99088293
+                            },
+                            {
+                                "word": "he",
+                                "start": 2.56,
+                                "end": 2.72,
+                                "confidence": 0.99824774
+                            },
+                            {
+                                "word": "came",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.9996911
+                            },
+                            {
+                                "word": "from",
+                                "start": 2.8799999,
+                                "end": 3.3799999,
+                                "confidence": 0.9973131
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

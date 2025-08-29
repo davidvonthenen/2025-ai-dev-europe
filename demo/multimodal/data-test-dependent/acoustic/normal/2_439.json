@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "5f8f9157-6824-492d-95da-b2d1b2fa260c",
+        "sha256": "cc091d769e5574adc5c370d1fd65825a768ae8ab07dfd08566720654ee947151",
+        "created": "2025-08-10T16:56:20.429Z",
+        "duration": 2.708,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "twenty one hours you're a hero",
+                        "confidence": 0.9963268,
+                        "words": [
+                            {
+                                "word": "twenty",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.8886872
+                            },
+                            {
+                                "word": "one",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.99816567
+                            },
+                            {
+                                "word": "hours",
+                                "start": 0.79999995,
+                                "end": 1.3,
+                                "confidence": 0.93272567
+                            },
+                            {
+                                "word": "you're",
+                                "start": 1.5999999,
+                                "end": 1.92,
+                                "confidence": 0.8701633
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.9979335
+                            },
+                            {
+                                "word": "hero",
+                                "start": 2.08,
+                                "end": 2.58,
+                                "confidence": 0.9963268
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

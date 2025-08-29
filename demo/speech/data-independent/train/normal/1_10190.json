@@ -1,0 +1,214 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "816e4da5-6a3c-428a-8d8e-be396b339ecb",
+        "sha256": "7c85d955a5a31c6cde47df14f08a4b4c170aa1bc9f351428ec70f96b864ee522",
+        "created": "2025-08-10T17:15:51.128Z",
+        "duration": 8.446688,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "that i've given up string theory i'm struggling to find my next area of focus so in your professional opinion which of these areas do you think is the most",
+                        "confidence": 0.99645865,
+                        "words": [
+                            {
+                                "word": "that",
+                                "start": 0.08,
+                                "end": 0.16,
+                                "confidence": 0.8905874
+                            },
+                            {
+                                "word": "i've",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.9868022
+                            },
+                            {
+                                "word": "given",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.99828905
+                            },
+                            {
+                                "word": "up",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9973252
+                            },
+                            {
+                                "word": "string",
+                                "start": 0.79999995,
+                                "end": 1.12,
+                                "confidence": 0.96653306
+                            },
+                            {
+                                "word": "theory",
+                                "start": 1.12,
+                                "end": 1.52,
+                                "confidence": 0.9795611
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.99645865
+                            },
+                            {
+                                "word": "struggling",
+                                "start": 1.76,
+                                "end": 2.24,
+                                "confidence": 0.9984289
+                            },
+                            {
+                                "word": "to",
+                                "start": 2.24,
+                                "end": 2.32,
+                                "confidence": 0.9985856
+                            },
+                            {
+                                "word": "find",
+                                "start": 2.32,
+                                "end": 2.56,
+                                "confidence": 0.99916637
+                            },
+                            {
+                                "word": "my",
+                                "start": 2.56,
+                                "end": 2.6399999,
+                                "confidence": 0.9933351
+                            },
+                            {
+                                "word": "next",
+                                "start": 2.6399999,
+                                "end": 2.96,
+                                "confidence": 0.99678195
+                            },
+                            {
+                                "word": "area",
+                                "start": 2.96,
+                                "end": 3.28,
+                                "confidence": 0.9991099
+                            },
+                            {
+                                "word": "of",
+                                "start": 3.28,
+                                "end": 3.4399998,
+                                "confidence": 0.9815941
+                            },
+                            {
+                                "word": "focus",
+                                "start": 3.4399998,
+                                "end": 3.76,
+                                "confidence": 0.97520554
+                            },
+                            {
+                                "word": "so",
+                                "start": 3.76,
+                                "end": 4.26,
+                                "confidence": 0.54230845
+                            },
+                            {
+                                "word": "in",
+                                "start": 4.48,
+                                "end": 4.64,
+                                "confidence": 0.88487405
+                            },
+                            {
+                                "word": "your",
+                                "start": 4.64,
+                                "end": 4.7999997,
+                                "confidence": 0.9992429
+                            },
+                            {
+                                "word": "professional",
+                                "start": 4.7999997,
+                                "end": 5.2999997,
+                                "confidence": 0.99802727
+                            },
+                            {
+                                "word": "opinion",
+                                "start": 5.44,
+                                "end": 5.94,
+                                "confidence": 0.9879911
+                            },
+                            {
+                                "word": "which",
+                                "start": 6.24,
+                                "end": 6.48,
+                                "confidence": 0.99668026
+                            },
+                            {
+                                "word": "of",
+                                "start": 6.48,
+                                "end": 6.64,
+                                "confidence": 0.9945333
+                            },
+                            {
+                                "word": "these",
+                                "start": 6.64,
+                                "end": 6.96,
+                                "confidence": 0.9959715
+                            },
+                            {
+                                "word": "areas",
+                                "start": 6.96,
+                                "end": 7.3599997,
+                                "confidence": 0.99700075
+                            },
+                            {
+                                "word": "do",
+                                "start": 7.3599997,
+                                "end": 7.52,
+                                "confidence": 0.9959162
+                            },
+                            {
+                                "word": "you",
+                                "start": 7.52,
+                                "end": 7.6,
+                                "confidence": 0.9990584
+                            },
+                            {
+                                "word": "think",
+                                "start": 7.6,
+                                "end": 7.8399997,
+                                "confidence": 0.99783283
+                            },
+                            {
+                                "word": "is",
+                                "start": 7.8399997,
+                                "end": 7.9199996,
+                                "confidence": 0.9901438
+                            },
+                            {
+                                "word": "the",
+                                "start": 7.9199996,
+                                "end": 8.0,
+                                "confidence": 0.992462
+                            },
+                            {
+                                "word": "most",
+                                "start": 8.0,
+                                "end": 8.446688,
+                                "confidence": 0.99740595
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a6e34c30-f883-4de0-b202-a53bf13760aa",
+        "sha256": "21890e2462f03bccd42d4859c9bef1d4255f1cb8101c5d69ba07638bdd324c2a",
+        "created": "2025-08-10T16:44:18.234Z",
+        "duration": 2.297375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "lawrence of arabia",
+                        "confidence": 0.9595151,
+                        "words": [
+                            {
+                                "word": "lawrence",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.71948475
+                            },
+                            {
+                                "word": "of",
+                                "start": 0.39999998,
+                                "end": 0.64,
+                                "confidence": 0.996633
+                            },
+                            {
+                                "word": "arabia",
+                                "start": 0.64,
+                                "end": 1.14,
+                                "confidence": 0.9595151
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

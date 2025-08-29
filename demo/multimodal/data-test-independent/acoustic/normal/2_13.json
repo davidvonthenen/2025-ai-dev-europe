@@ -1,0 +1,76 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "9cc7d8f3-b464-46c7-b34e-3097edebb2bd",
+        "sha256": "9e65ad06d8a69794a4c4e0530eb0978b401c38cb316deec224122b150f01b561",
+        "created": "2025-08-10T16:59:16.005Z",
+        "duration": 2.473375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "alright let's do it come on okay",
+                        "confidence": 0.9916756,
+                        "words": [
+                            {
+                                "word": "alright",
+                                "start": 0.16,
+                                "end": 0.32,
+                                "confidence": 0.48251194
+                            },
+                            {
+                                "word": "let's",
+                                "start": 0.32,
+                                "end": 0.48,
+                                "confidence": 0.9970695
+                            },
+                            {
+                                "word": "do",
+                                "start": 0.48,
+                                "end": 0.79999995,
+                                "confidence": 0.9996308
+                            },
+                            {
+                                "word": "it",
+                                "start": 0.79999995,
+                                "end": 0.88,
+                                "confidence": 0.9570246
+                            },
+                            {
+                                "word": "come",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.9602112
+                            },
+                            {
+                                "word": "on",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.9916756
+                            },
+                            {
+                                "word": "okay",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.9959289
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

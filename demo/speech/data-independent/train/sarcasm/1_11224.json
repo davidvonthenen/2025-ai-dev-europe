@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a30bac72-816f-46b4-ac52-4c69e7762826",
+        "sha256": "bc333b9b6b7efadfb34d0c1edcb07328514fd6d27cd8336767bb96be835c321b",
+        "created": "2025-08-10T17:11:44.257Z",
+        "duration": 9.982688,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "and here i am in the trap you just keep talking i'm gonna chew my leg off",
+                        "confidence": 0.9882901,
+                        "words": [
+                            {
+                                "word": "and",
+                                "start": 1.04,
+                                "end": 1.36,
+                                "confidence": 0.9520805
+                            },
+                            {
+                                "word": "here",
+                                "start": 1.36,
+                                "end": 1.52,
+                                "confidence": 0.98343396
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.52,
+                                "end": 1.5999999,
+                                "confidence": 0.99505085
+                            },
+                            {
+                                "word": "am",
+                                "start": 1.5999999,
+                                "end": 1.8399999,
+                                "confidence": 0.9992126
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.8399999,
+                                "end": 1.92,
+                                "confidence": 0.98622537
+                            },
+                            {
+                                "word": "the",
+                                "start": 1.92,
+                                "end": 2.08,
+                                "confidence": 0.98610234
+                            },
+                            {
+                                "word": "trap",
+                                "start": 2.08,
+                                "end": 2.58,
+                                "confidence": 0.9882901
+                            },
+                            {
+                                "word": "you",
+                                "start": 5.6,
+                                "end": 5.92,
+                                "confidence": 0.9441716
+                            },
+                            {
+                                "word": "just",
+                                "start": 5.92,
+                                "end": 6.16,
+                                "confidence": 0.9950597
+                            },
+                            {
+                                "word": "keep",
+                                "start": 6.16,
+                                "end": 6.3199997,
+                                "confidence": 0.99881196
+                            },
+                            {
+                                "word": "talking",
+                                "start": 6.3199997,
+                                "end": 6.64,
+                                "confidence": 0.81950295
+                            },
+                            {
+                                "word": "i'm",
+                                "start": 6.64,
+                                "end": 6.7999997,
+                                "confidence": 0.99914324
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 6.7999997,
+                                "end": 7.04,
+                                "confidence": 0.96345
+                            },
+                            {
+                                "word": "chew",
+                                "start": 7.04,
+                                "end": 7.2799997,
+                                "confidence": 0.9827864
+                            },
+                            {
+                                "word": "my",
+                                "start": 7.2799997,
+                                "end": 7.44,
+                                "confidence": 0.99963
+                            },
+                            {
+                                "word": "leg",
+                                "start": 7.44,
+                                "end": 7.6,
+                                "confidence": 0.9994241
+                            },
+                            {
+                                "word": "off",
+                                "start": 7.6,
+                                "end": 8.1,
+                                "confidence": 0.99544466
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

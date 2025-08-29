@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "b83d4528-1f0e-4c80-9b50-3eaa0fb1bd2d",
+        "sha256": "f9ead92c8d306b25fe93050b9f7e5e3cbe4e78ec91149fe9124fcdcd3eb36001",
+        "created": "2025-08-10T16:50:20.150Z",
+        "duration": 2.2386875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh you say someone's name in it they turn around",
+                        "confidence": 0.9315943,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.7382326
+                            },
+                            {
+                                "word": "you",
+                                "start": 0.48,
+                                "end": 0.56,
+                                "confidence": 0.898314
+                            },
+                            {
+                                "word": "say",
+                                "start": 0.56,
+                                "end": 0.88,
+                                "confidence": 0.9315943
+                            },
+                            {
+                                "word": "someone's",
+                                "start": 0.88,
+                                "end": 1.1999999,
+                                "confidence": 0.99783623
+                            },
+                            {
+                                "word": "name",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.98983216
+                            },
+                            {
+                                "word": "in",
+                                "start": 1.36,
+                                "end": 1.4399999,
+                                "confidence": 0.2843616
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.4399999,
+                                "end": 1.5999999,
+                                "confidence": 0.77150905
+                            },
+                            {
+                                "word": "they",
+                                "start": 1.5999999,
+                                "end": 1.68,
+                                "confidence": 0.9634106
+                            },
+                            {
+                                "word": "turn",
+                                "start": 1.68,
+                                "end": 1.8399999,
+                                "confidence": 0.95549303
+                            },
+                            {
+                                "word": "around",
+                                "start": 1.8399999,
+                                "end": 2.2386875,
+                                "confidence": 0.84180367
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

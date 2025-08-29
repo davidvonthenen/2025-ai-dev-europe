@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "1df3a0a4-71a1-46b7-a451-06a5c8b7d419",
+        "sha256": "1905985e8e08a279cdb166fb3c7eb9d4bf3c2a87a15c5a49ba2bc1002f38d0db",
+        "created": "2025-08-10T16:55:08.334Z",
+        "duration": 2.665375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "shannon this is what you're having for thanksgiving dinner",
+                        "confidence": 0.9966951,
+                        "words": [
+                            {
+                                "word": "shannon",
+                                "start": 0.16,
+                                "end": 0.48,
+                                "confidence": 0.5293115
+                            },
+                            {
+                                "word": "this",
+                                "start": 0.48,
+                                "end": 0.64,
+                                "confidence": 0.99137664
+                            },
+                            {
+                                "word": "is",
+                                "start": 0.64,
+                                "end": 0.71999997,
+                                "confidence": 0.9960437
+                            },
+                            {
+                                "word": "what",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9995981
+                            },
+                            {
+                                "word": "you're",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.9986732
+                            },
+                            {
+                                "word": "having",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.9997849
+                            },
+                            {
+                                "word": "for",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.99798596
+                            },
+                            {
+                                "word": "thanksgiving",
+                                "start": 1.52,
+                                "end": 2.0,
+                                "confidence": 0.9873037
+                            },
+                            {
+                                "word": "dinner",
+                                "start": 2.0,
+                                "end": 2.5,
+                                "confidence": 0.9966951
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

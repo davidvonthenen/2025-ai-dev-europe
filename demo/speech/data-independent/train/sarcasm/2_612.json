@@ -1,0 +1,94 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "cab84a1b-1ec6-4cab-93a5-04c721a40be0",
+        "sha256": "94b97f4f1578959e964fbe0466e83134513e218e4cbf9fd762b2692ab7182605",
+        "created": "2025-08-10T16:42:35.573Z",
+        "duration": 4.1781874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "don't know rose maybe mary poppins has an italian cousin",
+                        "confidence": 0.9986278,
+                        "words": [
+                            {
+                                "word": "don't",
+                                "start": 0.08,
+                                "end": 0.32,
+                                "confidence": 0.99938226
+                            },
+                            {
+                                "word": "know",
+                                "start": 0.32,
+                                "end": 0.82,
+                                "confidence": 0.8564505
+                            },
+                            {
+                                "word": "rose",
+                                "start": 1.1999999,
+                                "end": 1.28,
+                                "confidence": 0.9800123
+                            },
+                            {
+                                "word": "maybe",
+                                "start": 1.28,
+                                "end": 1.78,
+                                "confidence": 0.9954536
+                            },
+                            {
+                                "word": "mary",
+                                "start": 1.8399999,
+                                "end": 2.1599998,
+                                "confidence": 0.9777905
+                            },
+                            {
+                                "word": "poppins",
+                                "start": 2.1599998,
+                                "end": 2.6399999,
+                                "confidence": 0.9994631
+                            },
+                            {
+                                "word": "has",
+                                "start": 2.6399999,
+                                "end": 2.8,
+                                "confidence": 0.9986278
+                            },
+                            {
+                                "word": "an",
+                                "start": 2.8,
+                                "end": 3.04,
+                                "confidence": 0.9997192
+                            },
+                            {
+                                "word": "italian",
+                                "start": 3.04,
+                                "end": 3.52,
+                                "confidence": 0.9988431
+                            },
+                            {
+                                "word": "cousin",
+                                "start": 3.52,
+                                "end": 4.02,
+                                "confidence": 0.95195115
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,136 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7aec32bd-1702-4a85-8e58-b13d9d6cfca2",
+        "sha256": "c9cfdf24bccbe93924983f4c6538bf649be099bb7c2a8590e09271453810efd3",
+        "created": "2025-08-10T17:05:31.155Z",
+        "duration": 4.2866874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh we don't need to talk about that anymore leonard covered it pretty well in the car",
+                        "confidence": 0.99885154,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.9110719
+                            },
+                            {
+                                "word": "we",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.9938192
+                            },
+                            {
+                                "word": "don't",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.9997402
+                            },
+                            {
+                                "word": "need",
+                                "start": 0.48,
+                                "end": 0.59999996,
+                                "confidence": 0.98184055
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.59999996,
+                                "end": 0.71999997,
+                                "confidence": 0.9940953
+                            },
+                            {
+                                "word": "talk",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.99950457
+                            },
+                            {
+                                "word": "about",
+                                "start": 0.96,
+                                "end": 1.1999999,
+                                "confidence": 0.9994815
+                            },
+                            {
+                                "word": "that",
+                                "start": 1.1999999,
+                                "end": 1.4399999,
+                                "confidence": 0.99903893
+                            },
+                            {
+                                "word": "anymore",
+                                "start": 1.4399999,
+                                "end": 1.9399999,
+                                "confidence": 0.99405855
+                            },
+                            {
+                                "word": "leonard",
+                                "start": 2.0,
+                                "end": 2.32,
+                                "confidence": 0.974448
+                            },
+                            {
+                                "word": "covered",
+                                "start": 2.32,
+                                "end": 2.6399999,
+                                "confidence": 0.9995234
+                            },
+                            {
+                                "word": "it",
+                                "start": 2.6399999,
+                                "end": 2.8799999,
+                                "confidence": 0.99910754
+                            },
+                            {
+                                "word": "pretty",
+                                "start": 2.8799999,
+                                "end": 3.1999998,
+                                "confidence": 0.99885154
+                            },
+                            {
+                                "word": "well",
+                                "start": 3.1999998,
+                                "end": 3.4399998,
+                                "confidence": 0.9996376
+                            },
+                            {
+                                "word": "in",
+                                "start": 3.4399998,
+                                "end": 3.6,
+                                "confidence": 0.9991592
+                            },
+                            {
+                                "word": "the",
+                                "start": 3.6,
+                                "end": 3.6799998,
+                                "confidence": 0.99883443
+                            },
+                            {
+                                "word": "car",
+                                "start": 3.6799998,
+                                "end": 4.18,
+                                "confidence": 0.9986882
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

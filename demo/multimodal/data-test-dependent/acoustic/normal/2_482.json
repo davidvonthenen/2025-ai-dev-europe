@@ -1,0 +1,154 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "a2e4ed82-68b6-47ce-b394-ebefc63134c6",
+        "sha256": "c6cf744eca0a65fddf56613d646247f10e1e654c14cfdcd40044deb84a306637",
+        "created": "2025-08-10T16:59:02.602Z",
+        "duration": 6.548,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "stop being such a wuss and get those off and you come with us and watch naked girls dance around",
+                        "confidence": 0.99543035,
+                        "words": [
+                            {
+                                "word": "stop",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.63765925
+                            },
+                            {
+                                "word": "being",
+                                "start": 0.71999997,
+                                "end": 0.96,
+                                "confidence": 0.9971138
+                            },
+                            {
+                                "word": "such",
+                                "start": 0.96,
+                                "end": 1.28,
+                                "confidence": 0.99937576
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.28,
+                                "end": 1.76,
+                                "confidence": 0.99870586
+                            },
+                            {
+                                "word": "wuss",
+                                "start": 1.76,
+                                "end": 2.08,
+                                "confidence": 0.96822613
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.08,
+                                "end": 2.58,
+                                "confidence": 0.83842725
+                            },
+                            {
+                                "word": "get",
+                                "start": 2.8799999,
+                                "end": 3.04,
+                                "confidence": 0.87214917
+                            },
+                            {
+                                "word": "those",
+                                "start": 3.04,
+                                "end": 3.28,
+                                "confidence": 0.9974573
+                            },
+                            {
+                                "word": "off",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.741422
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.52,
+                                "end": 3.6799998,
+                                "confidence": 0.99783945
+                            },
+                            {
+                                "word": "you",
+                                "start": 3.6799998,
+                                "end": 3.84,
+                                "confidence": 0.99543035
+                            },
+                            {
+                                "word": "come",
+                                "start": 3.84,
+                                "end": 4.0,
+                                "confidence": 0.99123013
+                            },
+                            {
+                                "word": "with",
+                                "start": 4.0,
+                                "end": 4.16,
+                                "confidence": 0.9935116
+                            },
+                            {
+                                "word": "us",
+                                "start": 4.16,
+                                "end": 4.3199997,
+                                "confidence": 0.99972445
+                            },
+                            {
+                                "word": "and",
+                                "start": 4.3199997,
+                                "end": 4.4,
+                                "confidence": 0.6775651
+                            },
+                            {
+                                "word": "watch",
+                                "start": 4.4,
+                                "end": 4.72,
+                                "confidence": 0.9992694
+                            },
+                            {
+                                "word": "naked",
+                                "start": 4.72,
+                                "end": 5.04,
+                                "confidence": 0.9852186
+                            },
+                            {
+                                "word": "girls",
+                                "start": 5.04,
+                                "end": 5.3599997,
+                                "confidence": 0.99837273
+                            },
+                            {
+                                "word": "dance",
+                                "start": 5.3599997,
+                                "end": 5.6,
+                                "confidence": 0.99880576
+                            },
+                            {
+                                "word": "around",
+                                "start": 5.6,
+                                "end": 6.1,
+                                "confidence": 0.98100865
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

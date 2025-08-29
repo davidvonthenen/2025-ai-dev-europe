@@ -1,0 +1,130 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "c4b59cee-f974-433e-a2a0-16077877a8ec",
+        "sha256": "cdbb0db93f993ae11c41f693c7466aee439e0b891c75ff8265733dfb7022eb25",
+        "created": "2025-08-10T16:43:50.250Z",
+        "duration": 4.689,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "no no she's gonna sit here where it's a hundred and twelve degrees and eat enchiladas",
+                        "confidence": 0.99869376,
+                        "words": [
+                            {
+                                "word": "no",
+                                "start": 0.16,
+                                "end": 0.24,
+                                "confidence": 0.8168055
+                            },
+                            {
+                                "word": "no",
+                                "start": 0.24,
+                                "end": 0.39999998,
+                                "confidence": 0.8980694
+                            },
+                            {
+                                "word": "she's",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.992787
+                            },
+                            {
+                                "word": "gonna",
+                                "start": 0.48,
+                                "end": 0.88,
+                                "confidence": 0.9101265
+                            },
+                            {
+                                "word": "sit",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.999448
+                            },
+                            {
+                                "word": "here",
+                                "start": 1.04,
+                                "end": 1.28,
+                                "confidence": 0.99945825
+                            },
+                            {
+                                "word": "where",
+                                "start": 1.28,
+                                "end": 1.52,
+                                "confidence": 0.9882009
+                            },
+                            {
+                                "word": "it's",
+                                "start": 1.52,
+                                "end": 1.76,
+                                "confidence": 0.9993173
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.76,
+                                "end": 1.8399999,
+                                "confidence": 0.99102205
+                            },
+                            {
+                                "word": "hundred",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.9994986
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.08,
+                                "end": 2.24,
+                                "confidence": 0.9976489
+                            },
+                            {
+                                "word": "twelve",
+                                "start": 2.24,
+                                "end": 2.56,
+                                "confidence": 0.99930286
+                            },
+                            {
+                                "word": "degrees",
+                                "start": 2.56,
+                                "end": 2.96,
+                                "confidence": 0.99869376
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.96,
+                                "end": 3.12,
+                                "confidence": 0.9754955
+                            },
+                            {
+                                "word": "eat",
+                                "start": 3.12,
+                                "end": 3.36,
+                                "confidence": 0.99917513
+                            },
+                            {
+                                "word": "enchiladas",
+                                "start": 3.36,
+                                "end": 3.86,
+                                "confidence": 0.99889374
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

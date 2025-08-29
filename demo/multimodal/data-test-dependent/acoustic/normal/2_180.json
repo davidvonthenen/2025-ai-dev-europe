@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "6dec420d-56ef-40e4-b5be-b4e745dc5512",
+        "sha256": "1c45c2365f02e896ef547069d224377516af11327c59196bdddf979a7ced5cfe",
+        "created": "2025-08-10T16:59:44.176Z",
+        "duration": 1.62,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "that ought to do it",
+                        "confidence": 0.9949025,
+                        "words": [
+                            {
+                                "word": "that",
+                                "start": 0.16,
+                                "end": 0.39999998,
+                                "confidence": 0.81398827
+                            },
+                            {
+                                "word": "ought",
+                                "start": 0.39999998,
+                                "end": 0.48,
+                                "confidence": 0.99693394
+                            },
+                            {
+                                "word": "to",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.9949025
+                            },
+                            {
+                                "word": "do",
+                                "start": 1.12,
+                                "end": 1.37,
+                                "confidence": 0.9991021
+                            },
+                            {
+                                "word": "it",
+                                "start": 1.37,
+                                "end": 1.62,
+                                "confidence": 0.9932194
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

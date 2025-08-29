@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f9f52dae-6818-4cd0-a5cb-fcb1df8e0aca",
+        "sha256": "05044d4be08ae2f012823f6967cbd55261789d66abb24a3459e05b16f714ee88",
+        "created": "2025-08-10T16:54:10.038Z",
+        "duration": 1.108,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "cover yourself up",
+                        "confidence": 0.80257916,
+                        "words": [
+                            {
+                                "word": "cover",
+                                "start": 0.08,
+                                "end": 0.39999998,
+                                "confidence": 0.47842902
+                            },
+                            {
+                                "word": "yourself",
+                                "start": 0.39999998,
+                                "end": 0.65,
+                                "confidence": 0.99222916
+                            },
+                            {
+                                "word": "up",
+                                "start": 0.65,
+                                "end": 1.108,
+                                "confidence": 0.80257916
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

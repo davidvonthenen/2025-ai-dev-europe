@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "61c6bce1-cc50-4862-924d-75abc503eb9f",
+        "sha256": "7c18ece05f9d03f01aca168d7d8c24e91c7da2f982615dd83cb5f5c35a7ad3e5",
+        "created": "2025-08-10T17:00:02.761Z",
+        "duration": 2.8146875,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "oh the cleansing works you're right",
+                        "confidence": 0.9751452,
+                        "words": [
+                            {
+                                "word": "oh",
+                                "start": 0.39999998,
+                                "end": 0.56,
+                                "confidence": 0.7457912
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.56,
+                                "end": 0.71999997,
+                                "confidence": 0.9113907
+                            },
+                            {
+                                "word": "cleansing",
+                                "start": 0.71999997,
+                                "end": 1.1999999,
+                                "confidence": 0.9892647
+                            },
+                            {
+                                "word": "works",
+                                "start": 1.1999999,
+                                "end": 1.52,
+                                "confidence": 0.97910213
+                            },
+                            {
+                                "word": "you're",
+                                "start": 1.52,
+                                "end": 1.8399999,
+                                "confidence": 0.93566763
+                            },
+                            {
+                                "word": "right",
+                                "start": 1.8399999,
+                                "end": 2.34,
+                                "confidence": 0.9751452
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

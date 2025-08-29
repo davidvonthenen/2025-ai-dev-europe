@@ -1,0 +1,124 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "f259a591-1a86-418e-94eb-53270978f8f1",
+        "sha256": "84a3caece0b0277717e4cb2ad6f04e01bc537218de945bfdc00562516ee6e9f7",
+        "created": "2025-08-10T17:15:12.483Z",
+        "duration": 7.1735625,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "yeah well bernadette's a little under the weather and my mom's kinda under my dentist",
+                        "confidence": 0.9961642,
+                        "words": [
+                            {
+                                "word": "yeah",
+                                "start": 0.24,
+                                "end": 0.48,
+                                "confidence": 0.99538004
+                            },
+                            {
+                                "word": "well",
+                                "start": 0.48,
+                                "end": 0.98,
+                                "confidence": 0.9966883
+                            },
+                            {
+                                "word": "bernadette's",
+                                "start": 1.04,
+                                "end": 1.54,
+                                "confidence": 0.9882058
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.76,
+                                "end": 2.0,
+                                "confidence": 0.8404762
+                            },
+                            {
+                                "word": "little",
+                                "start": 2.0,
+                                "end": 2.3999999,
+                                "confidence": 0.99369675
+                            },
+                            {
+                                "word": "under",
+                                "start": 2.3999999,
+                                "end": 2.72,
+                                "confidence": 0.99931574
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.72,
+                                "end": 2.8799999,
+                                "confidence": 0.99938095
+                            },
+                            {
+                                "word": "weather",
+                                "start": 2.8799999,
+                                "end": 3.28,
+                                "confidence": 0.93162686
+                            },
+                            {
+                                "word": "and",
+                                "start": 3.28,
+                                "end": 3.52,
+                                "confidence": 0.9988932
+                            },
+                            {
+                                "word": "my",
+                                "start": 3.52,
+                                "end": 3.76,
+                                "confidence": 0.9996283
+                            },
+                            {
+                                "word": "mom's",
+                                "start": 3.76,
+                                "end": 4.26,
+                                "confidence": 0.9961642
+                            },
+                            {
+                                "word": "kinda",
+                                "start": 4.48,
+                                "end": 4.88,
+                                "confidence": 0.81451255
+                            },
+                            {
+                                "word": "under",
+                                "start": 4.88,
+                                "end": 5.2,
+                                "confidence": 0.9860204
+                            },
+                            {
+                                "word": "my",
+                                "start": 5.2,
+                                "end": 5.44,
+                                "confidence": 0.9995685
+                            },
+                            {
+                                "word": "dentist",
+                                "start": 5.44,
+                                "end": 5.94,
+                                "confidence": 0.9991714
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

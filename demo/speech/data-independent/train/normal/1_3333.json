@@ -1,0 +1,88 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "7f32fc3d-e048-4e6b-93b3-8dcc41710ee9",
+        "sha256": "e349dab5c587b186859cb6af10173ceb2238b53cfd8be4c75f694d1770ba4442",
+        "created": "2025-08-10T17:12:04.584Z",
+        "duration": 2.4306874,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "okay i got a bum to pick with you",
+                        "confidence": 0.9955556,
+                        "words": [
+                            {
+                                "word": "okay",
+                                "start": 0.64,
+                                "end": 1.04,
+                                "confidence": 0.554741
+                            },
+                            {
+                                "word": "i",
+                                "start": 1.04,
+                                "end": 1.1999999,
+                                "confidence": 0.9955556
+                            },
+                            {
+                                "word": "got",
+                                "start": 1.1999999,
+                                "end": 1.36,
+                                "confidence": 0.95142514
+                            },
+                            {
+                                "word": "a",
+                                "start": 1.36,
+                                "end": 1.4399999,
+                                "confidence": 0.9963257
+                            },
+                            {
+                                "word": "bum",
+                                "start": 1.4399999,
+                                "end": 1.68,
+                                "confidence": 0.97223794
+                            },
+                            {
+                                "word": "to",
+                                "start": 1.68,
+                                "end": 1.76,
+                                "confidence": 0.9982444
+                            },
+                            {
+                                "word": "pick",
+                                "start": 1.76,
+                                "end": 1.92,
+                                "confidence": 0.99830663
+                            },
+                            {
+                                "word": "with",
+                                "start": 1.92,
+                                "end": 2.1599998,
+                                "confidence": 0.9984705
+                            },
+                            {
+                                "word": "you",
+                                "start": 2.1599998,
+                                "end": 2.4306874,
+                                "confidence": 0.9735702
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

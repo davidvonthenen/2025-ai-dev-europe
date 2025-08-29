@@ -1,0 +1,160 @@
+{
+    "metadata": {
+        "transaction_key": "deprecated",
+        "request_id": "e81d0ab4-e174-4fbc-ae43-fb1298c960cc",
+        "sha256": "c1dd5f9aad4131f34d55fd57ad1116e72d5202e4667ccb80f85227712ef45fc4",
+        "created": "2025-08-10T17:13:55.389Z",
+        "duration": 9.513375,
+        "channels": 1,
+        "models": [
+            "1abfe86b-e047-4eed-858a-35e5625b41ee"
+        ],
+        "model_info": {
+            "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+                "name": "2-general-nova",
+                "version": "2024-01-06.5664",
+                "arch": "nova-2"
+            }
+        }
+    },
+    "results": {
+        "channels": [
+            {
+                "alternatives": [
+                    {
+                        "transcript": "you've got the moon and the trees and elizabeth mcnulty who apparently died when she was the same age i am",
+                        "confidence": 0.99702907,
+                        "words": [
+                            {
+                                "word": "you've",
+                                "start": 0.39999998,
+                                "end": 0.71999997,
+                                "confidence": 0.7765467
+                            },
+                            {
+                                "word": "got",
+                                "start": 0.71999997,
+                                "end": 0.88,
+                                "confidence": 0.9997346
+                            },
+                            {
+                                "word": "the",
+                                "start": 0.88,
+                                "end": 1.04,
+                                "confidence": 0.99947613
+                            },
+                            {
+                                "word": "moon",
+                                "start": 1.04,
+                                "end": 1.54,
+                                "confidence": 0.99325246
+                            },
+                            {
+                                "word": "and",
+                                "start": 1.8399999,
+                                "end": 2.08,
+                                "confidence": 0.8489513
+                            },
+                            {
+                                "word": "the",
+                                "start": 2.08,
+                                "end": 2.32,
+                                "confidence": 0.99950194
+                            },
+                            {
+                                "word": "trees",
+                                "start": 2.32,
+                                "end": 2.8,
+                                "confidence": 0.99467295
+                            },
+                            {
+                                "word": "and",
+                                "start": 2.8,
+                                "end": 3.3,
+                                "confidence": 0.8692004
+                            },
+                            {
+                                "word": "elizabeth",
+                                "start": 4.0,
+                                "end": 4.48,
+                                "confidence": 0.9780302
+                            },
+                            {
+                                "word": "mcnulty",
+                                "start": 4.48,
+                                "end": 4.98,
+                                "confidence": 0.85661507
+                            },
+                            {
+                                "word": "who",
+                                "start": 5.12,
+                                "end": 5.62,
+                                "confidence": 0.9988167
+                            },
+                            {
+                                "word": "apparently",
+                                "start": 5.92,
+                                "end": 6.3999996,
+                                "confidence": 0.9455423
+                            },
+                            {
+                                "word": "died",
+                                "start": 6.3999996,
+                                "end": 6.64,
+                                "confidence": 0.9927862
+                            },
+                            {
+                                "word": "when",
+                                "start": 6.64,
+                                "end": 6.7999997,
+                                "confidence": 0.99949
+                            },
+                            {
+                                "word": "she",
+                                "start": 6.7999997,
+                                "end": 6.8799996,
+                                "confidence": 0.99985135
+                            },
+                            {
+                                "word": "was",
+                                "start": 6.8799996,
+                                "end": 7.04,
+                                "confidence": 0.999479
+                            },
+                            {
+                                "word": "the",
+                                "start": 7.04,
+                                "end": 7.2,
+                                "confidence": 0.9990681
+                            },
+                            {
+                                "word": "same",
+                                "start": 7.2,
+                                "end": 7.3599997,
+                                "confidence": 0.9998766
+                            },
+                            {
+                                "word": "age",
+                                "start": 7.3599997,
+                                "end": 7.68,
+                                "confidence": 0.99945515
+                            },
+                            {
+                                "word": "i",
+                                "start": 7.68,
+                                "end": 7.7599998,
+                                "confidence": 0.9464578
+                            },
+                            {
+                                "word": "am",
+                                "start": 7.7599998,
+                                "end": 8.26,
+                                "confidence": 0.99702907
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
