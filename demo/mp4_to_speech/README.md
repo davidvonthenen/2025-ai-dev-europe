@@ -1,10 +1,10 @@
 # Extracting Tabular Acoustic/Speech Data from Video
 
-This will extract Acoustic/Speech from video in `csv` format and place the generated `csv` files inside the source folder.
+This will extract Acoustic/Speech from `mp4` video to `csv` format. The generated `csv` files are created inside the source folder.
 
 ## Prerequisites
 
-Have only tested on MacOS, but should also work on most favors of Linux.
+I have only tested on MacOS, but should also work on most favors of Linux.
 
 Using:
 
@@ -69,6 +69,6 @@ This will create csv files for each` wav` in the following directories:
 - data/GOLDENGIRLS/sarcasm
 - data/GOLDENGIRLS/normal
 
-You only need the `csv` files. To save disk space, you can delete `mp4` videos in each of the 6 directories above.
+You only need the `csv` files. To save disk space, you can delete `mp4` videos, `json` transcription results, and `wav` files in each of the 6 directories above.
 
 Copy this processed dataset into the `speech` directory located one level/directory up.

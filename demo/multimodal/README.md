@@ -1,6 +1,6 @@
 # Running Inference for Multimodel
 
-This will run inference using the Acoustic and Landmark checkpoints along the remaining `test` file pairs for accuracy.
+This will run inference using the Acoustic and Landmark checkpoints along the remaining `test` file pairs (notice we need pairs) for accuracy.
 
 ## Prerequisites
 
@@ -44,7 +44,7 @@ Alternate Download:
 https://drive.google.com/file/d/175RLdNZGmUIYIXFo2MpaZq5wNkKbnvjs/view?usp=drive_link
 
 
-Take a look at `DOWNLOAD_MULTIMODAL_DATASET_README.txt` in this directory for other options. However, this session and results used the dataset provided above.
+Take a look at `DOWNLOAD_MULTIMODAL_DATASET_README.txt` in this directory for other options. This session and results used the dataset provided above.
 
 ## Copy The PTH CheckPoints From Facial and Speech
 
@@ -66,7 +66,7 @@ https://drive.google.com/file/d/1uNy4LELKKkyfSu9dVAArY6xk5z8yx_DZ/view?usp=drive
 
 ## Running Inference Using TEST Folder
 
-To loop through each file in the `test` folder to predict what the classification is (`normal` vs `sarcasm`), run the following command:
+To loop through each pair of files in the `test` folder to predict what the classification is (`normal` vs `sarcasm`), run the following command:
 
 ```bash
 python predict.py
