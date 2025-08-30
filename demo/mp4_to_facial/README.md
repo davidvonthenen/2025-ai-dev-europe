@@ -1,10 +1,9 @@
 # Extracting Tabular Facial Landmark Data from Video
 
-This will extract Facial Landmarks using dlib from video in `csv` format and place the generated `csv` files inside the source folder.
+This will extract Facial Landmarks using dlib from `mp4` video to `csv` format. The generated `csv` files are created inside the source folder.
 
 ## Prerequisites
-
-Have only tested on MacOS, but should also work on most favors of Linux.
+I have only tested on MacOS, but should also work on most favors of Linux.
 
 Using:
 

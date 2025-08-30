@@ -50,7 +50,7 @@ Take a look at `DOWNLOAD_PROCESSED_SPEECH_DATASET_README.txt` in this directory 
 
 You must place your extracted `csv` Acoustic/Speech data in a folder named `data`.
 
-> If you don't have a crazy GPU, this could take some time (My Macbook m2 took about 24+ hours). If you don't want to wait, take a look at using a GPU Cloud Service.
+> If you don't have a crazy GPU, this could take some time (My Macbook m2 took about 24+ hours). If you don't want to wait, take a look at using a GPU Cloud Service. Otherwise, you can download the model I had trained below.
 
 To train the model:
 
@@ -58,7 +58,7 @@ To train the model:
 python train-which_with_words.py
 ```
 
-## (Optional) If You Train Your Own Model, Download Mine
+## (Optional) If You Don't/Can't Train The Model On Your Own Model, Download Mine Below Instead
 
 If you haven't training your own models, you can download the `DEPENDENT` checkpoint I have trained here:
 

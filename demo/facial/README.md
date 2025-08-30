@@ -28,7 +28,7 @@ pip install -r requirements.txt
 For more information on what type of model you are trying to generate (`DEPENDENT` vs `INDEPENDENT`), check out the original MuStARD PDF paper in the `docs` folder at the root of this repo. This will require organizing this data to their specification. 
 
 
-The `EASIER` alternative is to use one of the pre-organized datasets below. If you are unsure, just select `DEPENDENT`.
+The `EASIER` alternative is to use one of the pre-organized datasets below. If you are unsure which to use, just select `DEPENDENT`.
 
 Speaker `DEPENDENT` - Processed for Facial:
 https://drive.google.com/file/d/11t5fMDFTXjEyBdFTC9cFBcet1dNozaW6/view?usp=drive_link
@@ -44,13 +44,13 @@ Alternate Download:
 https://drive.google.com/file/d/1JtGCpOy5J2trXkdCrc60bfJJLD3EwMwG/view?usp=drive_link
 
 
-Take a look at `DOWNLOAD_PROCESSED_FACIAL_DATASET_README.txt` in this directory for other options. However, this session and results used the dataset provided above.
+Take a look at `DOWNLOAD_PROCESSED_FACIAL_DATASET_README.txt` in this directory for other options. This session and results used the datasets provided above.
 
 ## Training The Model
 
 You must place your extracted `csv` Facial Landmark data in a folder named `data`.
 
-> If you don't have a crazy GPU, this could take some time (My Macbook m2 took about 12+ hours). If you don't want to wait, take a look at using a GPU Cloud Service.
+> If you don't have a crazy GPU (H100), this could take some time (My Macbook m1 took about 12+ hours). If you don't want to wait, take a look at using a GPU Cloud Service. Otherwise, you can download the model I had trained below.
 
 To train the model:
 
@@ -58,7 +58,7 @@ To train the model:
 python train_best_buckets.py
 ```
 
-## (Optional) If You Train Your Own Model, Download Mine
+## (Optional) If You Don't/Can't Train The Model On Your Own Model, Download Mine Below Instead
 
 If you haven't training your own models, you can download the `DEPENDENT` checkpoint I have trained here:
 
